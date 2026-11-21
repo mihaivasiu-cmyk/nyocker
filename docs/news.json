@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-20T11:40:15Z",
+ "updated": "2026-11-21T19:15:59Z",
  "items": [
   {
    "id": "dyms-final-invitation",
@@ -8,6 +8,13 @@
    "source": "New music",
    "url": "https://decolonizeyourmind.bandcamp.com/album/a-final-invitation-to-an-uncompromising-acrobatic-beam",
    "date": "2026-11-24T00:00:00Z"
+  },
+  {
+   "id": "fb1ff8f1f73b",
+   "title": "Tízmillió forintot fordít Józsefváros a szerhasználókat segítő programokra",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/tizmillio-forintot-fordit-jozsefvaros-a-szerhasznalokat-segito-programokra/",
+   "date": "2026-11-21T05:55:00Z"
   },
   {
    "id": "cc2e0d7e4c13",
@@ -414,13 +421,6 @@
    "source": "24.hu",
    "url": "https://24.hu/belfold/2026/11/03/jozsefvaros-golgota-ter-tinik-rablas/",
    "date": "2026-11-03T11:24:08Z"
-  },
-  {
-   "id": "23adb25fc2b1",
-   "title": "More green space, more rainwater retained on site: Redevelopment of the Baross utca parking area begins",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/more-green-space-more-rainwater-retained-on-site-redevelopment-of-the-baross-utca-parking-area-begins/",
-   "date": "2026-11-03T11:01:37Z"
   }
  ]
 }

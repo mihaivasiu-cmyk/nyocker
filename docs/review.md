@@ -4,6 +4,8 @@ Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
 - [ ] Ezek a települések lettek a Virágos Magyarország verseny idei győztesei — agroinform.hu (2026-11-21) <https://www.agroinform.hu/gazdaelet/ezek-a-telepulesek-lettek-a-viragos-magyarorszag-verseny-idei-gyoztesei-108484-001> `a8515fd12073`
+- [ ] Csíkszéki fődíjasa is van a Virágos Magyarország idei versenyének — szekelyhon.ro (2026-11-21) <https://szekelyhon.ro/aktualis/csikszek/csikszeki-fodijasa-is-van-a-viragos-magyarorszag-idei-versenyenek> `c0427845926a`
+- [ ] Békéscsaba és Paloznak kapta Magyar Péter különdíját a virágos települések versenyén — hirklikk.hu (2026-11-21) <https://hirklikk.hu/kozelet/bekescsaba-es-paloznak-kapta-magyar-peter-kulondijat-a-viragos-telepulesek-versenyen/459892> `c48d9215c86b`
 - [ ] Kihirdették a Virágos Magyarország verseny 2026-os nyerteseit – A Balaton-régióból Alsóörs fődíjas, Paloznak és Balatonudvari különdíjas lett — hirbalaton.hu (2026-11-20) <https://www.hirbalaton.hu/kihirdettek-a-viragos-magyarorszag-verseny-2026-os-nyerteseit-a-balaton-regiobol-alsoors-fodijas-paloznak-es-balatonudvari-kulondijas-lett/> `3b4ec6f91915`
 - [ ] Virágos Magyarország: itt van a győztesek listája — egerszegihirek.hu (2026-11-20) <https://www.egerszegihirek.hu/belfold/viragos-magyarorszag-itt-van-a-gyoztesek-listaja> `d2cb82923f18`
 - [ ] Virágos Magyarország: itt a győztesek listája — Infostart (2026-11-20) <https://infostart.hu/belfold/2026/11/20/viragos-magyarorszag-itt-a-gyoztesek-listaja> `d8be8c15cbb0`

@@ -31,6 +31,25 @@ fn main() {
             }
         }
     }
+    // Archive and present-day photos (fetched by pipeline/fetch_archive.py, not committed), plus a list of
+    // the ones present, so the gallery only shows pictures that made it into this build.
+    let photos = data.join("photos");
+    fs::create_dir_all(&photos).expect("create web/data/photos");
+    let mut present = Vec::new();
+    for entry in fs::read_dir(&assets).expect("read Assets.xcassets").flatten() {
+        let name = entry.file_name().to_string_lossy().into_owned();
+        if let Some(id) = name.strip_suffix(".imageset") {
+            if id.starts_with("archive-") || id.starts_with("photo-") {
+                let jpg = format!("{id}.jpg");
+                if fs::copy(entry.path().join(&jpg), photos.join(&jpg)).is_ok() {
+                    present.push(format!("\"{id}\""));
+                }
+            }
+        }
+    }
+    present.sort();
+    fs::write(photos.join("index.json"), format!("[{}]\n", present.join(","))).expect("write photos/index.json");
+
     for (from, to) in files {
         let from = repo.join(from);
         println!("cargo:rerun-if-changed={}", from.display());

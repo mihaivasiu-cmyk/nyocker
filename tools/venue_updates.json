@@ -1,13 +1,29 @@
 {
  "anton": {
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026. It is still mapped at Bródy Sándor utca 23/A, but one listing at that address shows a different, closed business."
   }
  },
  "apricot": {
   "profile": {
-   "status": "open"
-  }
+   "happens": [
+    "Speciality coffee",
+    "Homemade cakes",
+    "Barista courses and cuppings"
+   ],
+   "hours": [
+    "Monday–Friday 7:00–17:00",
+    "Saturday 8:00–16:00",
+    "Sunday closed"
+   ],
+   "hoursNote": "Published on Apricot's own site.",
+   "status": "open",
+   "statusNote": "Its own site lists current hours and 2026 offers.",
+   "website": "https://www.apricotcoffee.hu/"
+  },
+  "sources": "Apricot Coffee (official)",
+  "verifiedAt": "23 November 2026"
  },
  "aurora": {
   "profile": {
@@ -23,7 +39,8 @@
  },
  "brody": {
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026: no current official page found."
   }
  },
  "corvinrip": {
@@ -54,8 +71,15 @@
  },
  "cozy": {
   "profile": {
-   "status": "open"
-  }
+   "happens": [
+    "Speciality coffee and cake",
+    "Pottery workshops from 14:00"
+   ],
+   "status": "open",
+   "statusNote": "Opened in March 2025 (We Love Budapest, July 2025)."
+  },
+  "sources": "We Love Budapest",
+  "verifiedAt": "23 November 2026"
  },
  "csarnok": {
   "profile": {
@@ -77,13 +101,23 @@
  },
  "fecske": {
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026: its website shows no details."
   }
  },
  "fofoto": {
   "profile": {
-   "status": "open"
-  }
+   "happens": [
+    "Café",
+    "Photography gallery",
+    "Analogue photo shop"
+   ],
+   "status": "open",
+   "statusNote": "Its own site is current in 2026 and describes the café, gallery and analogue photo shop.",
+   "website": "https://fofoto.hu/"
+  },
+  "sources": "Főfotó (official), We Love Budapest",
+  "verifiedAt": "23 November 2026"
  },
  "fuvesz": {
   "lines": [
@@ -129,7 +163,7 @@
  "gizmo": {
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not found in any current listing on 23 November 2026. It may have closed."
   }
  },
  "golya": {
@@ -165,8 +199,25 @@
  },
  "grund": {
   "profile": {
-   "status": "open"
-  }
+   "happens": [
+    "Bar and grill",
+    "Big garden",
+    "Football on the big screen",
+    "Laser tag and party rooms"
+   ],
+   "hours": [
+    "Monday–Tuesday 8:00–00:00",
+    "Wednesday 8:00–01:00",
+    "Thursday–Saturday 8:00–04:00",
+    "Sunday 10:00–00:00"
+   ],
+   "hoursNote": "Published on A Grund's own site.",
+   "status": "open",
+   "statusNote": "Its own site lists match screenings for November 2026.",
+   "website": "https://agrund.hu/"
+  },
+  "sources": "A Grund (official)",
+  "verifiedAt": "23 November 2026"
  },
  "grundkert": {
   "profile": {
@@ -176,8 +227,24 @@
  },
  "hintalo": {
   "profile": {
-   "status": "open"
-  }
+   "happens": [
+    "Cocktails and craft beer",
+    "Exhibitions by local artists, changing about twice a month",
+    "Live music and vinyl sets"
+   ],
+   "hours": [
+    "Monday–Wednesday 17:00–01:00",
+    "Thursday 17:00–02:00",
+    "Friday–Saturday 17:00–03:00",
+    "Sunday 17:00–01:00"
+   ],
+   "hoursNote": "Published on Hintaló's own site.",
+   "status": "open",
+   "statusNote": "Its own site lists current hours and the 2025 cocktail menu.",
+   "website": "https://www.hintalobar.com/"
+  },
+  "sources": "Hintaló (official)",
+  "verifiedAt": "23 November 2026"
  },
  "horvath": {
   "profile": {
@@ -226,7 +293,8 @@
  },
  "kazan": {
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026: no current schedule found for Kazán itself."
   }
  },
  "keleti": {
@@ -281,12 +349,19 @@
  },
  "kerge": {
   "profile": {
-   "status": "open"
-  }
+   "happens": [
+    "Concerts"
+   ],
+   "status": "open",
+   "statusNote": "Its own public calendar lists concerts from 24 November 2026."
+  },
+  "sources": "Kerge Kulturklub's public calendar",
+  "verifiedAt": "23 November 2026"
  },
  "kiskina": {
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "An area, not one restaurant: the Chinese shops and eateries along Kőbányai út that locals call Kicsi Kína."
   }
  },
  "kislumen": {
@@ -353,25 +428,33 @@
  "konfekcio": {
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not re-confirmed on 23 November 2026. Older listings put the shop on Víg utca, not József utca."
   }
  },
  "kraken": {
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not re-confirmed on 23 November 2026. Listings give József körút 31/a."
   }
  },
  "kupsus": {
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not re-confirmed on 23 November 2026. The address, Bródy Sándor utca 23/b, matches older gallery listings."
   }
  },
  "kv": {
   "profile": {
-   "status": "open"
-  }
+   "happens": [
+    "Speciality coffee",
+    "Sandwiches",
+    "Small terrace on Kőfaragó utca"
+   ],
+   "status": "open",
+   "statusNote": "Opened in autumn 2025 (We Love Budapest, October 2025)."
+  },
+  "sources": "We Love Budapest",
+  "verifiedAt": "23 November 2026"
  },
  "lumen": {
   "lines": [
@@ -452,7 +535,7 @@
  "prater": {
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not re-confirmed on 23 November 2026: no current official page found."
   }
  },
  "raid": {
@@ -469,7 +552,8 @@
  },
  "susuka": {
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026: no current official page found."
   }
  },
  "szabo": {
@@ -549,13 +633,20 @@
  },
  "typo": {
   "profile": {
-   "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
-  }
+   "happens": [
+    "Vintage clothes",
+    "Shoes, bags and accessories"
+   ],
+   "status": "open",
+   "statusNote": "The former Typo Showroom reopened as Momoko Vintage in winter 2025 (We Love Budapest)."
+  },
+  "sources": "We Love Budapest, Funzine",
+  "verifiedAt": "23 November 2026"
  },
  "zsir": {
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026. Its address is Kiss József utca 16, in a cellar between Népszínház utca and Rákóczi út."
   }
  }
 }

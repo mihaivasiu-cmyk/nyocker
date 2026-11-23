@@ -563,7 +563,7 @@
    ]
   },
   {
-   "a": "József körút",
+   "a": "József körút 31/a",
    "c": "bar",
    "d": "Craft beer spot loved by locals. Do not release it.",
    "discover": "kraken",
@@ -577,14 +577,14 @@
    ]
   },
   {
-   "a": "Népszínház utca",
+   "a": "Kiss József utca 16",
    "c": "bar",
    "d": "Full name: Fővárosi Kulipintyó. A small local pub with no interest in your brunch plans.",
    "discover": "zsir",
    "events": "https://www.facebook.com/zsirkulipintyo/events",
    "id": "zsir",
-   "lat": 47.4961606,
-   "lon": 19.0710165,
+   "lat": 47.4954068,
+   "lon": 19.0754471,
    "n": "Zsír"
   },
   {
@@ -647,7 +647,7 @@
    ]
   },
   {
-   "a": "Corvin negyed",
+   "a": "Nagytemplom utca 30",
    "c": "club",
    "d": "Huge pub with swings, many rooms and a mulberry tree the owners rescued from the chop.",
    "discover": "grund",
@@ -674,14 +674,14 @@
    ]
   },
   {
-   "a": "Baross utca",
+   "a": "Baross utca 10",
    "c": "art",
    "d": "Café, gallery and analogue photo hub in a former flat. Develops film and regrettable friendships.",
    "discover": "fofoto",
    "events": "https://fofoto.hu/",
    "id": "fofoto",
-   "lat": 47.489385,
-   "lon": 19.068733,
+   "lat": 47.4897022,
+   "lon": 19.06407,
    "n": "Főfoto Café & Bar",
    "aliases": [
     "Főfotó",
@@ -788,7 +788,7 @@
    ]
   },
   {
-   "a": "Bródy Sándor utca, near Gutenberg tér",
+   "a": "Bródy Sándor utca 23/A",
    "c": "eat",
    "d": "Own pastries, own sourdough. Arrive early, leave heavier.",
    "discover": "anton",
@@ -1101,6 +1101,161 @@
     "Keleti pályaudvar",
     "Keleti Railway Station"
    ]
+  }
+ ],
+ "photos": [
+  {
+   "caption": "The Wenckheim Palace, home of the Central Library.",
+   "credit": "Dimitris Kamaras / Wikimedia Commons",
+   "id": "p01",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Metropolitan_Ervin_Szab%C3%B3_Library_(Wenckheim_Palace),_Budapest_(33594809230).jpg",
+   "spot": "szabo",
+   "when": "2017"
+  },
+  {
+   "caption": "The palace's rounded corner on Szabó Ervin tér.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p02",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Szab%C3%B3_Ervin_t%C3%A9r_1.,_kerek_rizal%C3%ADt_c%C3%ADmerrel,_r%C3%B3mai_p%C3%A1nc%C3%A9llal_%C3%A9s_koron%C3%A1val,_2018_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "szabo",
+   "when": "2018"
+  },
+  {
+   "caption": "The ornamental garden and sunbathing mound in Teleki tér park.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p03",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%ADszkert_csobog%C3%B3val_%C3%A9s_a_napoz%C3%B3domb,_Teleki_Park,_2016_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "teleki",
+   "when": "2016"
+  },
+  {
+   "caption": "The Junk Man statue by Attila Mészáros (2014).",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p04",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%93szeres_(M%C3%A9sz%C3%A1ros_Attila,_2014)._-_2016_Magdolna_negyed.jpg",
+   "spot": "teleki",
+   "when": "2016"
+  },
+  {
+   "caption": "László Teleki's statue by Attila Mészáros.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p05",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_L%C3%A1szl%C3%B3_Teleki_by_Attila_Meszaros,_2016_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "teleki",
+   "when": "2016"
+  },
+  {
+   "caption": "The Chime pavilion sculpture on Horváth Mihály tér.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p06",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chime,_Horv%C3%A1th_Mih%C3%A1ly_Square,_2016_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "horvath",
+   "when": "2016"
+  },
+  {
+   "caption": "The Fazekas Mihály school on the square.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p07",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fazekas_Mih%C3%A1ly_Gyakorl%C3%B3iskola,_2016_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "horvath",
+   "when": "2016"
+  },
+  {
+   "caption": "Houses 5/A, 5/B and 6 on Mátyás tér.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p08",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:6,_5_B_and_5_A,_M%C3%A1ty%C3%A1s_Square,_2016_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "matyas",
+   "when": "2016"
+  },
+  {
+   "caption": "The Magda courtyard at Mátyás tér 4.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p09",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Magda_udvar,_jobb._-_M%C3%A1ty%C3%A1s_t%C3%A9r,_2016_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "matyas",
+   "when": "2016"
+  },
+  {
+   "caption": "The entrance to ELTE's Botanical Garden.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p10",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ELTE_F%C3%BCv%C3%A9szkert,_2018_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "fuvesz",
+   "when": "2018"
+  },
+  {
+   "caption": "A wild rose in the Botanical Garden.",
+   "credit": "Mukteshwaraiyya / Wikimedia Commons",
+   "id": "p11",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wild_rose_bush_in_botanical_gardens,_district_VIII,_budapest,_hungary.jpg",
+   "spot": "fuvesz",
+   "when": "2024"
+  },
+  {
+   "caption": "Keleti station.",
+   "credit": "Wizzard / Wikimedia Commons",
+   "id": "p12",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Keleti_p%C3%A1lyaudvar_03.jpg",
+   "spot": "keleti",
+   "when": "2008"
+  },
+  {
+   "caption": "Blaha Lujza tér.",
+   "credit": "Fred Romero / Wikimedia Commons",
+   "id": "p13",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Budapest_-_Blaha_Lujza_t%C3%A9r_(24567717408).jpg",
+   "spot": "blaha",
+   "when": "2017"
+  },
+  {
+   "caption": "The Csorgó fountain by Dániel Fekete on Blaha Lujza tér.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p14",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blaha_Lujza_Platz,_Brunnen_von_D%C3%A1niel_Fekete,_2024_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "blaha",
+   "when": "2024"
+  },
+  {
+   "caption": "The building at Bródy Sándor utca 2.",
+   "credit": "Christo / Wikimedia Commons",
+   "id": "p15",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Br%C3%B3dy_S%C3%A1ndor_utca_2.jpg",
+   "spot": "brody",
+   "when": "2025"
+  },
+  {
+   "caption": "The corner house at József körút 31/a.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p16",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sarokh%C3%A1z._-_Budapest,_Palotanegyed,_J%C3%B3zsef_k%C3%B6r%C3%BAt_31-A.JPG",
+   "spot": "kraken",
+   "when": "2016"
+  },
+  {
+   "caption": "Horánszky utca 5, Lumen's building.",
+   "credit": "Globetrotter19 / Wikimedia Commons",
+   "id": "p17",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hor%C3%A1nszky_utca_5,_2018_J%C3%B3zsefv%C3%A1ros.jpg",
+   "spot": "lumen",
+   "when": "2018"
   }
  ]
 }

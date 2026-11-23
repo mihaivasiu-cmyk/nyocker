@@ -409,6 +409,39 @@ async function walk(spot, start) {
   drawCard();
 }
 
+/* ---------- Photos (GalleryPhoto and PhotoViewer in Swift) ---------- */
+
+// Filled from data/photos/index.json: the photos that were fetched into this build.
+let photoFiles = new Set();
+fetch("data/photos/index.json").then((r) => r.json()).then((list) => { photoFiles = new Set(list); }).catch(() => {});
+
+/** Archive photos (oldest first), then present-day ones, for one spot. */
+function gallery(spot) {
+  const old = (content.archive || []).filter((p) => p.spot === spot.id)
+    .map((p) => ({ image: `archive-${p.id}`, caption: p.story, when: p.when, credit: `${p.credit} · ${p.license}`, page: p.page }));
+  const now = (content.photos || []).filter((p) => p.spot === spot.id)
+    .map((p) => ({ image: `photo-${p.id}`, caption: p.caption, when: p.when, credit: `${p.credit} · ${p.license}`, page: p.page }));
+  return [...old, ...now].filter((p) => photoFiles.has(p.image));
+}
+
+function viewPhoto(p) {
+  const box = document.createElement("div");
+  box.className = "lightbox";
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-label", p.caption);
+  box.innerHTML = `<button class="close" aria-label="Close">✕</button><img src="data/photos/${esc(p.image)}.jpg" alt="${esc(p.caption)}">
+    <div class="cap"><div>${esc(p.caption)}</div><small>${esc(p.when)} · ${esc(p.credit)}</small>
+    ${https(p.page) ? `<button class="link">Photo and licence ↗</button>` : ""}</div>`;
+  const close = () => { box.remove(); document.removeEventListener("keydown", onKey); };
+  const onKey = (e) => { if (e.key === "Escape") close(); };
+  box.querySelector(".close").onclick = close;
+  box.querySelector(".link")?.addEventListener("click", () => openOutside(p.page));
+  box.onclick = (e) => { if (e.target === box) close(); };
+  document.addEventListener("keydown", onKey);
+  document.body.append(box);
+  box.querySelector(".close").focus();
+}
+
 /* ---------- Discover (DiscoverScreen in Swift) ---------- */
 
 function showDiscover(spot) {
@@ -455,6 +488,10 @@ function showDiscover(spot) {
       ${profile.accessibility ? fact("Access", profile.accessibility) : ""}${profile.hoursNote ? `<div class="en">${esc(profile.hoursNote)}</div>` : ""}
       <div class="en" style="font-weight:600">${page.verifiedAt ? `Checked ${esc(page.verifiedAt)}. Hours, prices and whether a place is open can change.`
         : "Hours, prices and whether a place is open can change. This page has not had a fresh operational check."}</div></div></div>` : "";
+  const shots = gallery(spot);
+  const photoRow = shots.length ? `<div class="d-section">${label("Photos")}<div class="d-gallery">${shots.map((p, i) =>
+      `<button class="d-shot" data-shot="${i}" aria-label="${esc(p.when)}: ${esc(p.caption)}"><img src="data/photos/${esc(p.image)}.jpg" alt="" loading="lazy">
+      <small>${esc(p.when)}</small></button>`).join("")}</div></div>` : "";
   const picks = heardHere(spot);
   const radio = picks.length ? `<div class="d-section">${label("On Rádió Nyócker")}${picks.map(({ i, r, note }) => `<div class="d-pick">
       <span class="d-disc" style="background:${esc(r.color)}" aria-hidden="true"></span>
@@ -487,7 +524,7 @@ function showDiscover(spot) {
         ? `<div class="num" aria-label="Rule ${i + 1}">${numerals[i]}</div>` : st.ornament ? `<div class="orn" aria-hidden="true">${orn}</div>` : '<div class="bullet"></div>'}<div>${line(l)}</div></div></div>${art(i)}`).join("")}
       ${profile.happens?.length ? `<div class="d-section">${label("What happens here")}<div class="paper">${profile.happens.map((h) =>
         `<div class="rule" style="margin:4px 0"><div class="bullet" style="width:8px;height:8px"></div><div class="hu">${esc(h)}</div></div>`).join("")}</div></div>` : ""}
-      ${comingUp}${practical}${radio}${news}
+      ${photoRow}${comingUp}${practical}${radio}${news}
       ${page.closing ? `<div class="closing"><div style="opacity:.6;font-size:22px">${orn}</div><div class="hu">${esc(page.closing.text)}</div>
         ${page.closing.english ? `<div class="en">${esc(page.closing.english)}</div>` : ""}
         ${page.closing.note ? `<div class="tiny">${esc(page.closing.note)}</div>` : ""}</div>` : ""}
@@ -509,6 +546,7 @@ function showDiscover(spot) {
   // Most news sites refuse to be shown inside other apps, so stories open in the browser.
   body.querySelectorAll("[data-out]").forEach((b) => { b.onclick = () => openOutside(b.dataset.out); });
   body.querySelectorAll("[data-play]").forEach((b) => { b.onclick = () => { closeSheet(); play(+b.dataset.play); }; });
+  body.querySelectorAll("[data-shot]").forEach((b) => { b.onclick = () => viewPhoto(shots[+b.dataset.shot]); });
   body.querySelectorAll("[data-near]").forEach((b) => { b.onclick = () => { const next = spotById(b.dataset.near); select(next); showDiscover(next); }; });
 }
 

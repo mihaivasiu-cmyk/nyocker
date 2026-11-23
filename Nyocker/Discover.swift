@@ -133,6 +133,7 @@ struct DiscoverScreen: View {
     let directions: () -> Void
     let openSpot: (Spot) -> Void
     @State private var reading: URL?
+    @State private var viewing: GalleryPhoto?
     @State private var listing = false
     @EnvironmentObject private var eventFeed: EventStore
     @Environment(\.theme) private var theme
@@ -241,6 +242,7 @@ struct DiscoverScreen: View {
     /// What ties the place to the rest of Nyócker: events, practical facts, radio, news, neighbours.
     @ViewBuilder private var districtSections: some View {
         Group {
+            if gallery.count > 1 { photoGallery }
             if !upcoming.isEmpty || !spot.regulars.isEmpty { comingUp }
             if hasPractical { practicalCard }
             if !spot.heardHere.isEmpty { onTheRadio }
@@ -492,6 +494,33 @@ struct DiscoverScreen: View {
     }
 
     /// Radio picks by artists who have played here. Play closes the page so the player shows.
+    /// The hero already shows one archive photo; the gallery is worth showing from two pictures up.
+    private var gallery: [GalleryPhoto] { GalleryPhoto.of(spot.id) }
+
+    private var photoGallery: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            sectionTitle("Photos")
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 10) {
+                    ForEach(gallery) { photo in
+                        Button { viewing = photo } label: {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Image(photo.image).resizable().scaledToFill()
+                                    .frame(width: 200, height: 150).clipped()
+                                    .clipShape(card)
+                                Text(photo.when).font(.system(size: 11, weight: .semibold, design: .monospaced))
+                                    .foregroundStyle(text.opacity(0.85))
+                            }
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("\(photo.when): \(photo.caption)")
+                    }
+                }
+            }
+        }
+        .sheet(item: $viewing) { PhotoViewer(photo: $0) }
+    }
+
     private var onTheRadio: some View {
         VStack(alignment: .leading, spacing: 10) {
             sectionTitle("On Rádió Nyócker")
@@ -652,6 +681,38 @@ struct ArchiveHero: View {
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+}
+
+/// One gallery photo, full size, with its caption and credit.
+struct PhotoViewer: View {
+    let photo: GalleryPhoto
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.openURL) private var openURL
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack {
+                Spacer()
+                Button("Done") { dismiss() }.font(.headline).foregroundStyle(.white).padding()
+            }
+            Spacer(minLength: 0)
+            Image(photo.image).resizable().scaledToFit()
+                .accessibilityLabel(photo.caption)
+            Spacer(minLength: 0)
+            VStack(alignment: .leading, spacing: 6) {
+                Text(photo.caption).font(.system(.body, design: .serif)).foregroundStyle(.white)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("\(photo.when) · \(photo.creditLine)").font(.system(size: 11, design: .monospaced))
+                    .foregroundStyle(Color(hex: 0xB5B8BC))
+                if let link = photo.link {
+                    Button("Photo and licence") { openURL(link) }.font(.footnote.weight(.semibold))
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(18)
+        }
+        .background(Color.black.ignoresSafeArea())
     }
 }
 

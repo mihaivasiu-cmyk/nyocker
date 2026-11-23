@@ -41,7 +41,8 @@
   "numbered": true,
   "place": "BRÓDY SÁNDOR UTCA 23/A",
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026. It is still mapped at Bródy Sándor utca 23/A, but one listing at that address shows a different, closed business."
   },
   "sources": "We Love Budapest, Wanderlog",
   "style": {
@@ -96,9 +97,22 @@
   "numbered": true,
   "place": "BRÓDY SÁNDOR UTCA 17",
   "profile": {
-   "status": "open"
+   "happens": [
+    "Speciality coffee",
+    "Homemade cakes",
+    "Barista courses and cuppings"
+   ],
+   "hours": [
+    "Monday–Friday 7:00–17:00",
+    "Saturday 8:00–16:00",
+    "Sunday closed"
+   ],
+   "hoursNote": "Published on Apricot's own site.",
+   "status": "open",
+   "statusNote": "Its own site lists current hours and 2026 offers.",
+   "website": "https://www.apricotcoffee.hu/"
   },
-  "sources": "We Love Budapest, Offbeat Budapest, Go Specialty Coffee",
+  "sources": "Apricot Coffee (official)",
   "style": {
    "caps": true,
    "corner": 2,
@@ -112,7 +126,8 @@
    "tilt": 0
   },
   "subtitle": "Specialty coffee, house blend",
-  "title": "Apricot Coffee"
+  "title": "Apricot Coffee",
+  "verifiedAt": "23 November 2026"
  },
  "aurora": {
   "closing": {
@@ -255,7 +270,8 @@
   "numbered": true,
   "place": "BRÓDY SÁNDOR UTCA 2",
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026: no current official page found."
   },
   "sources": "Audiala",
   "style": {
@@ -374,7 +390,12 @@
   "numbered": true,
   "place": "VAS UTCA · NEXT TO BIHARY WATCHES",
   "profile": {
-   "status": "open"
+   "happens": [
+    "Speciality coffee and cake",
+    "Pottery workshops from 14:00"
+   ],
+   "status": "open",
+   "statusNote": "Opened in March 2025 (We Love Budapest, July 2025)."
   },
   "sources": "We Love Budapest",
   "style": {
@@ -388,7 +409,8 @@
    "tilt": 0
   },
   "subtitle": "Ceramics workshop and specialty café",
-  "title": "Cozy Studio & Café"
+  "title": "Cozy Studio & Café",
+  "verifiedAt": "23 November 2026"
  },
  "csarnok": {
   "closing": {
@@ -498,7 +520,8 @@
   "numbered": true,
   "place": "MIKSZÁTH KÁLMÁN TÉR · BAROSS UTCA",
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026: its website shows no details."
   },
   "sources": "Offbeat Budapest, We Love Budapest",
   "style": {
@@ -558,9 +581,16 @@
   "numbered": true,
   "place": "BAROSS UTCA · ABOVE FECSKE",
   "profile": {
-   "status": "open"
+   "happens": [
+    "Café",
+    "Photography gallery",
+    "Analogue photo shop"
+   ],
+   "status": "open",
+   "statusNote": "Its own site is current in 2026 and describes the café, gallery and analogue photo shop.",
+   "website": "https://fofoto.hu/"
   },
-  "sources": "We Love Budapest",
+  "sources": "Főfotó (official), We Love Budapest",
   "style": {
    "caps": false,
    "corner": 12,
@@ -574,7 +604,8 @@
    "tilt": 0
   },
   "subtitle": "Café, gallery, lab and photo shop",
-  "title": "Főfoto"
+  "title": "Főfoto",
+  "verifiedAt": "23 November 2026"
  },
  "fuvesz": {
   "closing": {
@@ -700,7 +731,7 @@
   "place": "SOMOGYI BÉLA UTCA",
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not found in any current listing on 23 November 2026. It may have closed."
   },
   "style": {
    "caps": false,
@@ -843,9 +874,24 @@
   "numbered": true,
   "place": "NAGY TEMPLOM UTCA 30 · CORVIN",
   "profile": {
-   "status": "open"
+   "happens": [
+    "Bar and grill",
+    "Big garden",
+    "Football on the big screen",
+    "Laser tag and party rooms"
+   ],
+   "hours": [
+    "Monday–Tuesday 8:00–00:00",
+    "Wednesday 8:00–01:00",
+    "Thursday–Saturday 8:00–04:00",
+    "Sunday 10:00–00:00"
+   ],
+   "hoursNote": "Published on A Grund's own site.",
+   "status": "open",
+   "statusNote": "Its own site lists match screenings for November 2026.",
+   "website": "https://agrund.hu/"
   },
-  "sources": "We Love Budapest, Budapest by Locals",
+  "sources": "A Grund (official)",
   "style": {
    "caps": false,
    "corner": 10,
@@ -859,7 +905,8 @@
    "tilt": -1
   },
   "subtitle": "A huge pub with a tree inside",
-  "title": "A Grund"
+  "title": "A Grund",
+  "verifiedAt": "23 November 2026"
  },
  "grundkert": {
   "closing": {
@@ -948,9 +995,23 @@
   "numbered": true,
   "place": "BACSÓ BÉLA UTCA 15",
   "profile": {
-   "status": "open"
+   "happens": [
+    "Cocktails and craft beer",
+    "Exhibitions by local artists, changing about twice a month",
+    "Live music and vinyl sets"
+   ],
+   "hours": [
+    "Monday–Wednesday 17:00–01:00",
+    "Thursday 17:00–02:00",
+    "Friday–Saturday 17:00–03:00",
+    "Sunday 17:00–01:00"
+   ],
+   "hoursNote": "Published on Hintaló's own site.",
+   "status": "open",
+   "statusNote": "Its own site lists current hours and the 2025 cocktail menu.",
+   "website": "https://www.hintalobar.com/"
   },
-  "sources": "We Love Budapest, Lonely Planet, jozsefvaros.hu",
+  "sources": "Hintaló (official)",
   "style": {
    "caps": true,
    "corner": 0,
@@ -964,7 +1025,8 @@
    "tilt": 0
   },
   "subtitle": "The rocking-horse bar",
-  "title": "Hintaló Iszoda"
+  "title": "Hintaló Iszoda",
+  "verifiedAt": "23 November 2026"
  },
  "horvath": {
   "closing": {
@@ -1205,7 +1267,8 @@
   "numbered": true,
   "place": "ORCZY ÚT 46-48",
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026: no current schedule found for Kazán itself."
   },
   "sources": "Cooperative City, Eastern Daze",
   "style": {
@@ -1414,10 +1477,16 @@
   "numbered": true,
   "place": "ALFÖLDI UTCA 2 · JÓZSEFVÁROS",
   "profile": {
-   "status": "open"
+   "happens": [
+    "Concerts"
+   ],
+   "status": "open",
+   "statusNote": "Its own public calendar lists concerts from 24 November 2026."
   },
+  "sources": "Kerge Kulturklub's public calendar",
   "subtitle": "The Kerge Society's decree",
-  "title": "Kerge Egylet Rendelete"
+  "title": "Kerge Egylet Rendelete",
+  "verifiedAt": "23 November 2026"
  },
  "kiskina": {
   "closing": {
@@ -1458,7 +1527,8 @@
   "numbered": true,
   "place": "KŐBÁNYAI ÚT · GANZ-MÁVAG SITE",
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "An area, not one restaurant: the Chinese shops and eateries along Kőbányai út that locals call Kicsi Kína."
   },
   "sources": "We Love Budapest, Budapest Times",
   "style": {
@@ -1668,7 +1738,7 @@
   "place": "JÓZSEF UTCA 16",
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not re-confirmed on 23 November 2026. Older listings put the shop on Víg utca, not József utca."
   },
   "sources": "We Love Budapest, Time Out",
   "style": {
@@ -1727,7 +1797,7 @@
   "place": "JÓZSEF KÖRÚT 31/A",
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not re-confirmed on 23 November 2026. Listings give József körút 31/a."
   },
   "sources": "XpatLoop, Daily News Hungary, Budapest by Locals",
   "style": {
@@ -1777,7 +1847,7 @@
   "place": "BRÓDY SÁNDOR UTCA 23/B",
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not re-confirmed on 23 November 2026. The address, Bródy Sándor utca 23/b, matches older gallery listings."
   },
   "sources": "XpatLoop, Rolling in Budapest, HVG",
   "style": {
@@ -1832,7 +1902,13 @@
   "numbered": true,
   "place": "VAS UTCA & KŐFARAGÓ UTCA",
   "profile": {
-   "status": "open"
+   "happens": [
+    "Speciality coffee",
+    "Sandwiches",
+    "Small terrace on Kőfaragó utca"
+   ],
+   "status": "open",
+   "statusNote": "Opened in autumn 2025 (We Love Budapest, October 2025)."
   },
   "sources": "We Love Budapest",
   "style": {
@@ -1846,7 +1922,8 @@
    "tilt": 0
   },
   "subtitle": "Coffee by day, bar by night",
-  "title": "kv the coffee shop"
+  "title": "kv the coffee shop",
+  "verifiedAt": "23 November 2026"
  },
  "lumen": {
   "closing": {
@@ -2154,7 +2231,7 @@
   "place": "PRÁTER UTCA 9",
   "profile": {
    "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "statusNote": "Not re-confirmed on 23 November 2026: no current official page found."
   },
   "sources": "XpatLoop, We Love Budapest, Lufthansa, Wanderlog",
   "style": {
@@ -2307,7 +2384,8 @@
   "numbered": true,
   "place": "NAGY FUVAROS UTCA 12",
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026: no current official page found."
   },
   "sources": "We Love Budapest, Intravel",
   "style": {
@@ -2631,10 +2709,14 @@
   "numbered": true,
   "place": "KRÚDY GYULA UTCA",
   "profile": {
-   "status": "unconfirmed",
-   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+   "happens": [
+    "Vintage clothes",
+    "Shoes, bags and accessories"
+   ],
+   "status": "open",
+   "statusNote": "The former Typo Showroom reopened as Momoko Vintage in winter 2025 (We Love Budapest)."
   },
-  "sources": "We Love Budapest, Time Out",
+  "sources": "We Love Budapest, Funzine",
   "style": {
    "caps": false,
    "corner": 20,
@@ -2646,7 +2728,8 @@
    "tilt": -2
   },
   "subtitle": "Formerly Typo Showroom",
-  "title": "Momoko Vintage"
+  "title": "Momoko Vintage",
+  "verifiedAt": "23 November 2026"
  },
  "zsir": {
   "closing": {
@@ -2687,7 +2770,8 @@
   "numbered": true,
   "place": "KISS JÓZSEF UTCA · NÉPSZÍNHÁZ UTCA",
   "profile": {
-   "status": "open"
+   "status": "open",
+   "statusNote": "Not re-confirmed on 23 November 2026. Its address is Kiss József utca 16, in a cellar between Népszínház utca and Rákóczi út."
   },
   "sources": "We Love Budapest, HVG, Wanderlog",
   "style": {

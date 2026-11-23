@@ -6,3 +6,4 @@ build/
 xcuserdata/
 target/
 Nyocker/Assets.xcassets/archive-*.imageset/
+Nyocker/Assets.xcassets/photo-*.imageset/

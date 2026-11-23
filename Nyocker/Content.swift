@@ -169,11 +169,49 @@ struct RadioPick: Identifiable {
     var id: String { release.id }
 }
 
+/// A present-day photo of a spot, freely licensed (Wikimedia Commons). The file is fetched at
+/// build time by pipeline/fetch_archive.py from pipeline/photo_sources.json.
+struct VenuePhoto: Decodable, Identifiable {
+    let id: String
+    let spot: String
+    let caption: String
+    let when: String
+    let credit: String
+    let license: String
+    let page: String
+
+    var image: String { "photo-\(id)" }
+}
+
+/// One picture in a venue's gallery: an archive photo or a present-day one.
+struct GalleryPhoto: Identifiable {
+    let id: String
+    let image: String
+    let caption: String
+    let when: String
+    let creditLine: String
+    let link: URL?
+
+    /// Archive photos first (oldest to newest), then present-day ones. Only pictures that are in the app.
+    static func of(_ spot: String) -> [GalleryPhoto] {
+        let old = Content.shared.archive.filter { $0.spot == spot }.map {
+            GalleryPhoto(id: $0.image, image: $0.image, caption: $0.story, when: $0.when, creditLine: $0.creditLine, link: $0.link)
+        }
+        let new = Content.shared.photos.filter { $0.spot == spot }.map {
+            GalleryPhoto(id: $0.image, image: $0.image, caption: $0.caption, when: $0.when,
+                         creditLine: "\($0.credit) · \($0.license)",
+                         link: URL(string: $0.page).flatMap { $0.scheme == "https" ? $0 : nil })
+        }
+        return (old + new).filter { UIImage(named: $0.image) != nil }
+    }
+}
+
 struct Content: Decodable {
     let spots: [Spot]
     let events: [QuestEvent]
     let radio: [Release]
     let archive: [ArchivePhoto]
+    let photos: [VenuePhoto]
 
     static let shared: Content = {
         let url = Bundle.main.url(forResource: "content", withExtension: "json")!

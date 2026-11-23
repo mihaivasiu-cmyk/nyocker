@@ -1,4 +1,5 @@
 [
  {"venue": "A Grund", "spot": "grund", "url": "https://agrund.hu/events/?ical=1"},
- {"venue": "Kerge Kulturklub", "spot": "kerge", "url": "https://calendar.google.com/calendar/ical/zsirkulipintyo%40gmail.com/public/basic.ics"}
+ {"venue": "Kerge Kulturklub", "spot": "kerge", "url": "https://calendar.google.com/calendar/ical/zsirkulipintyo%40gmail.com/public/basic.ics"},
+ {"venue": "Kék Ló", "type": "sheet", "url_env": "KEKLO_SHEET"}
 ]

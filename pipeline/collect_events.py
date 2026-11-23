@@ -3,8 +3,9 @@
 
 Events come from pipeline/events.csv, the list people edit by hand, and from any
 calendar feeds in pipeline/event_feeds.json (a Google Calendar's iCal address works;
-a private one goes in a repository secret named by the feed's url_env). Set EVENTS_SHEET_URL to a published
-Google Sheet CSV to read the list from there instead.
+a private one goes in a repository secret named by the feed's url_env). A feed with
+"type": "sheet" is a venue's own booking spreadsheet with one tab per month (see parse_month).
+Set EVENTS_SHEET_URL to a published Google Sheet CSV to read the list from there instead.
 
 Do not add sources that forbid automated collection. Facebook and Concert Budapest
 both do, so anything from them goes into the list by hand, with a link to the original.
@@ -17,6 +18,7 @@ import json
 import os
 import pathlib
 import re
+import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
 
@@ -256,6 +258,72 @@ def parse_calendar(text, venue, spot="", now=None):
     return events
 
 
+MONTHS = ["Január", "Február", "Március", "Április", "Május", "Június",
+          "Július", "Augusztus", "Szeptember", "Október", "November", "December"]
+# Rows that are someone's private booking, not a public night.
+PRIVATE = re.compile(r"sz[üu]l[ei]t[ée]s|sz[üu]linap|priv[áa]t|z[áa]rtk[öo]r|foglal", re.I)
+URL = re.compile(r"https://\S+")
+
+
+def month_tabs(now, months=3):
+    """(year, month, tab name) for this month and the next ones: "November 2026", "Január 2027"."""
+    year, month = now.astimezone(BUDAPEST).year, now.astimezone(BUDAPEST).month
+    for _ in range(months):
+        yield year, month, f"{MONTHS[month - 1]} {year}"
+        year, month = (year + 1, 1) if month == 12 else (year, month + 1)
+
+
+def sheet_tab_url(sheet, tab):
+    """CSV of one tab of a Google Sheet, from the sheet's address (…/spreadsheets/d/<id>/…)."""
+    sheet_id = re.search(r"/spreadsheets/d/([\w-]+)", sheet).group(1)
+    return (f"https://docs.google.com/spreadsheets/d/{sheet_id}/gviz/tq?tqx=out:csv&sheet="
+            + urllib.parse.quote(tab))
+
+
+def parse_month(text, venue, year, month, spot=""):
+    """One month's tab of a venue's booking sheet. The first row names the month and the columns
+    ("Program", "…Event link", "Jegyszedés", "Kapunyitás", "Showtime"); then one row per day, the day of the
+    month in the first column. Only the public part is read: the day, the programme, the event
+    link and the time. Empty days and private bookings are left out. Google answers a tab that
+    doesn't exist with another tab, so a sheet whose header names a different month gives nothing."""
+    rows = list(csv.reader(io.StringIO(text)))
+    if not rows or len(rows[0]) < 3 or not rows[0][1].strip().casefold().startswith(MONTHS[month - 1][:3].casefold()):
+        return []
+    head = [h.strip().casefold() for h in rows[0]]
+
+    def column(*names):
+        return next((i for i, h in enumerate(head) for n in names if n in h), None)
+
+    program, link_col = column("program"), column("event link")
+    # showtime, else doors, else when the ticket desk opens
+    times = [c for c in (column("showtime"), column("kapunyitás"), column("jegyszedés")) if c is not None]
+    events = []
+    for row in rows[1:]:
+        cells = row + [""] * (len(head) - len(row))
+        if not cells[0].strip().isdigit() or program is None:
+            continue
+        text_cell = cells[program].strip()
+        if not text_cell or PRIVATE.search(text_cell):
+            continue
+        try:
+            day = dt.date(year, month, int(cells[0]))
+        except ValueError:
+            continue
+        links = URL.findall(text_cell) or (URL.findall(cells[link_col]) if link_col is not None and not URL.sub("", cells[link_col]).strip() else [])
+        # "Karaokedd / note for the staff": the programme is the part before the slash
+        title = URL.sub("", text_cell).split("/")[0].strip(" ,;-")
+        if not title:
+            continue
+        clock = next((m.group(0) for c in times if (m := re.search(r"\b\d{1,2}:\d{2}\b", cells[c]))), "00:00")
+        start = dt.datetime.combine(day, dt.time.fromisoformat(clock.zfill(5)), BUDAPEST)
+        events.append(make_event(title, venue, start, f"sheet:{venue}", spot, links[0] if links else ""))
+        # A second night in the link column ("kaius leppah https://fb.me/…") is its own event.
+        second = URL.sub("", cells[link_col]).strip(" ,;-") if link_col is not None else ""
+        if second and URL.search(cells[link_col]) and not PRIVATE.search(second):
+            events.append(make_event(second, venue, start, f"sheet:{venue}", spot, URL.findall(cells[link_col])[0]))
+    return events
+
+
 def parse_stamp(raw, tzid=None):
     try:
         zone = ZoneInfo(tzid) if tzid else BUDAPEST
@@ -293,12 +361,18 @@ def run(now, get=fetch, docs=ROOT / "docs", pipeline=ROOT / "pipeline", sheet=No
         if not url:
             report["sources"][name] = f"skipped: set {feed.get('url_env', 'url')}"
             continue
+        sheet_feed = feed.get("type") == "sheet"
         try:
-            found = parse_calendar(get(url), name, feed.get("spot", ""), now)
+            if sheet_feed:
+                found = [e for y, m, tab in month_tabs(now)
+                         for e in parse_month(get(sheet_tab_url(url, tab)), name, y, m, feed.get("spot", ""))]
+            else:
+                found = parse_calendar(get(url), name, feed.get("spot", ""), now)
             events += found
             report["sources"][name] = len(found)
         except Exception as error:
-            events += [e for e in previous["items"] if e["source"] == f"calendar:{name}"]
+            kind = "sheet" if sheet_feed else "calendar"
+            events += [e for e in previous["items"] if e["source"] == f"{kind}:{name}"]
             report["sources"][name] = f"failed: {type(error).__name__}"
 
     today = now.astimezone(BUDAPEST).date().isoformat()

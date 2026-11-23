@@ -30,6 +30,8 @@ jobs:
       - name: Collect events
         env:
           EVENTS_SHEET_URL: ${{ vars.EVENTS_SHEET_URL }}
+          # Kék Ló's booking sheet: kept out of the repository, it also holds contacts and fees
+          KEKLO_SHEET: ${{ secrets.KEKLO_SHEET }}
         run: python pipeline/collect_events.py
       - name: Publish changes
         run: |

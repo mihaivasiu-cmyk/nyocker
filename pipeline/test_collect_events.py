@@ -127,6 +127,36 @@ class Events(unittest.TestCase):
         self.assertIn("2026-12-04", starts)
         self.assertLessEqual(max(starts), "2027-03-02")
 
+    def test_booking_sheet_reads_only_public_nights(self):
+        head = '"","November ","Program ","Main info Event link","contact","gázsi","Jegyszedés","Kapunyitás","Showtime"\n'
+        nov = head + (
+            '"3","kedd","Karaokedd","","","","","",""\n'
+            '"6","péntek","Savaló x keklo","https://fb.me/e/1","06301234567","70-30","22:00","",""\n'
+            '"10","kedd","Karaokedd/ Vikinek a szuletesnapja","","","","","",""\n'
+            '"14","szombat","Depart https://fb.me/e/2","kaius leppah https://fb.me/e/3","","","","",""\n'
+            '"27","péntek","Massalhangzok buli","","","","20:00","20:00","21:00"\n'
+            '"30","hétfő","","","","","","",""\n'
+            '"","","Okt 24 mostnost (cz)","","","","","",""\n'
+        )
+        other = '" ","Program"\n"május 1.",""\n'  # Google's answer for a tab that doesn't exist
+        self.write("", [{"venue": "Kék Ló", "type": "sheet", "url": "https://docs.google.com/spreadsheets/d/abc/edit"}])
+        seen = []
+        self.run_it(lambda url: seen.append(url) or (nov if "November%202026" in url else other))
+        self.assertIn("/d/abc/gviz/tq?tqx=out:csv&sheet=November%202026", seen[0])
+        self.assertTrue(any("Janu%C3%A1r%202027" in u for u in seen))
+        got = [(e["start"], e["title"], e.get("link", "")) for e in self.items()]
+        self.assertEqual(got, [
+            ("2026-11-03T00:00+01:00", "Karaokedd", ""),
+            ("2026-11-06T22:00+01:00", "Savaló x keklo", "https://fb.me/e/1"),
+            ("2026-11-14T00:00+01:00", "Depart", "https://fb.me/e/2"),
+            ("2026-11-14T00:00+01:00", "kaius leppah", "https://fb.me/e/3"),
+            ("2026-11-27T21:00+01:00", "Massalhangzok buli", ""),
+        ])
+        published = json.dumps(self.items())
+        self.assertNotIn("0630", published)
+        self.assertNotIn("70-30", published)
+        self.assertEqual(self.items()[0]["source"], "sheet:Kék Ló")
+
     def test_private_calendar_address_comes_from_a_secret(self):
         self.write("", [{"venue": "Kerge", "spot": "kerge", "url_env": "TEST_KERGE_ICS"}])
         report = self.run_it(lambda url: CAL)

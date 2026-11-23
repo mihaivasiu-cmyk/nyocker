@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-23T10:09:22Z",
+ "updated": "2026-11-23T10:25:32Z",
  "items": [
   {
    "id": "dyms-final-invitation",
@@ -8,6 +8,13 @@
    "source": "New music",
    "url": "https://decolonizeyourmind.bandcamp.com/album/a-final-invitation-to-an-uncompromising-acrobatic-beam",
    "date": "2026-11-24T00:00:00Z"
+  },
+  {
+   "id": "0cf39ab46464",
+   "title": "JIT klub- Miért foglalkozunk nőügyekkel Józsefvárosban?",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/jit-klub-miert-foglalkozunk-nougyekkel-jozsefvarosban/",
+   "date": "2026-11-23T10:24:16Z"
   },
   {
    "id": "ee0693a77409",
@@ -423,16 +430,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/rendkivuli-zarvatartas-az-ugyfelszolgalati-irodan/",
    "date": "2026-11-04T11:02:28Z"
-  },
-  {
-   "id": "6420274b5182",
-   "title": "Újra Teleki Zsibi!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/ujra-teleki-zsibi/",
-   "date": "2026-11-04T10:44:07Z",
-   "spots": [
-    "teleki"
-   ]
   }
  ]
 }

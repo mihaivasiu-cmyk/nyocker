@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-22T01:19:37Z",
+ "updated": "2026-11-23T10:09:25Z",
  "items": [
   {
    "id": "26c6ad8718b2",
@@ -15,6 +15,14 @@
    "title": "Kerényi Robi & Gyárfás Attila",
    "venue": "Kerge Kulturklub",
    "start": "2026-11-25T20:30+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "b5211d950e3f",
+   "title": "Open Jam with Muftaking",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-11-26T10:30+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },

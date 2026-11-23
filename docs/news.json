@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-21T19:15:59Z",
+ "updated": "2026-11-23T10:09:22Z",
  "items": [
   {
    "id": "dyms-final-invitation",
@@ -8,6 +8,20 @@
    "source": "New music",
    "url": "https://decolonizeyourmind.bandcamp.com/album/a-final-invitation-to-an-uncompromising-acrobatic-beam",
    "date": "2026-11-24T00:00:00Z"
+  },
+  {
+   "id": "ee0693a77409",
+   "title": "Ritka berepülés lassította a forgalmat Józsefvárosban",
+   "source": "Telex",
+   "url": "https://telex.hu/belfold/2026/11/23/egereszolyv-jozsefvarosi-rendeszet-kozterulet-felugyelok",
+   "date": "2026-11-23T07:29:46Z"
+  },
+  {
+   "id": "5e56480e1a28",
+   "title": "A városi eső nyomában",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/a-varosi-eso-nyomaban/",
+   "date": "2026-11-22T16:00:00Z"
   },
   {
    "id": "fb1ff8f1f73b",
@@ -419,20 +433,6 @@
    "spots": [
     "teleki"
    ]
-  },
-  {
-   "id": "372705ce70db",
-   "title": "A civilek javaslatai alakítják Józsefváros új civil stratégiáját – beszámoló a 12. Civil Fórumról",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/a-civilek-javaslatai-alakitjak-jozsefvaros-uj-civil-strategiajat-beszamolo-a-12-civil-forumrol/",
-   "date": "2026-11-04T08:10:00Z"
-  },
-  {
-   "id": "f757d6a2e0e6",
-   "title": "17 éves fiú rabolt ki két tinit a Józsefvárosban",
-   "source": "24.hu",
-   "url": "https://24.hu/belfold/2026/11/03/jozsefvaros-golgota-ter-tinik-rablas/",
-   "date": "2026-11-03T11:24:08Z"
   }
  ]
 }

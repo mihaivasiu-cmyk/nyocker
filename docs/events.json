@@ -1,7 +1,14 @@
 {
  "version": 1,
- "updated": "2026-11-23T10:09:25Z",
+ "updated": "2026-11-23T21:36:12Z",
  "items": [
+  {
+   "id": "e458506b155f",
+   "title": "Karaokedd",
+   "venue": "Kék Ló",
+   "start": "2026-11-24T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
   {
    "id": "26c6ad8718b2",
    "title": "Alex torres",
@@ -36,12 +43,64 @@
    "note": "November 27-én, (pénteken) 20:00-tól 22:00-ig újra moldvai és balkáni táncdallamokkal érkezünk! Ambrus Bonifác - furulya, kaval, trombita Albert János - furulya, kaval, szaxofon Veres Vilmos -…"
   },
   {
+   "id": "385e03bec43c",
+   "title": "Massalhangzok buli",
+   "venue": "Kék Ló",
+   "start": "2026-11-27T21:00+01:00",
+   "source": "sheet:Kék Ló",
+   "link": "https://fb.me/e/6zwOSzhXl"
+  },
+  {
+   "id": "fc7ef5887913",
+   "title": "Gyphop",
+   "venue": "Kék Ló",
+   "start": "2026-11-28T00:00+01:00",
+   "source": "sheet:Kék Ló",
+   "link": "https://fb.me/e/28jYrFeWqA"
+  },
+  {
+   "id": "14360742dd04",
+   "title": "Freejazz",
+   "venue": "Kék Ló",
+   "start": "2026-11-29T00:00+01:00",
+   "source": "sheet:Kék Ló",
+   "link": "https://www.facebook.com/share/1Fbv39Pwe1/?mibextid=wwXIfr"
+  },
+  {
+   "id": "ab1837debe8e",
+   "title": "Totàl trash debüt",
+   "venue": "Kék Ló",
+   "start": "2026-11-30T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "06ae009d790e",
+   "title": "Sorbonne sexual",
+   "venue": "Kék Ló",
+   "start": "2026-12-03T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "9a772dc01be6",
+   "title": "Savalo 2",
+   "venue": "Kék Ló",
+   "start": "2026-12-04T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "735f459f0146",
    "title": "Cserga táncház",
    "venue": "Kerge Kulturklub",
    "start": "2026-12-04T23:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "c1734aa6f722",
+   "title": "Kraviar, Elavult; after mad4mat",
+   "venue": "Kék Ló",
+   "start": "2026-12-05T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "6415d61cc6fe",
@@ -52,12 +111,26 @@
    "spot": "kerge"
   },
   {
+   "id": "dbe8cc74dd16",
+   "title": "Dj spacecowboy",
+   "venue": "Kék Ló",
+   "start": "2026-12-11T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "fb95144553cf",
    "title": "Gyimesi",
    "venue": "Kerge Kulturklub",
    "start": "2026-12-11T20:30+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "003b1077bd24",
+   "title": "Freetek buli zsoter szabolcs",
+   "venue": "Kék Ló",
+   "start": "2026-12-12T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "17f1b55426b0",
@@ -68,12 +141,68 @@
    "spot": "kerge"
   },
   {
+   "id": "d4f9689356b0",
+   "title": "Ben dover",
+   "venue": "Kék Ló",
+   "start": "2026-12-18T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "2ae514a6b969",
+   "title": "Kaius leppah",
+   "venue": "Kék Ló",
+   "start": "2026-12-19T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "5e5debf6f2fe",
    "title": "Rézeleje",
    "venue": "Kerge Kulturklub",
    "start": "2026-12-19T16:30+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "3f8a28eae41e",
+   "title": "Ceruza zuzmo buli",
+   "venue": "Kék Ló",
+   "start": "2026-12-25T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "2e960c474012",
+   "title": "Beton jungle ceruza",
+   "venue": "Kék Ló",
+   "start": "2026-12-26T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "10b45c44e941",
+   "title": "Kanada kaosz szilveszter",
+   "venue": "Kék Ló",
+   "start": "2026-12-31T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "fede24943a67",
+   "title": "Savalo 3",
+   "venue": "Kék Ló",
+   "start": "2027-01-08T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "918d4101ed1e",
+   "title": "Savatar",
+   "venue": "Kék Ló",
+   "start": "2027-01-15T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "b74fae6ce808",
+   "title": "Goa Night with Toge,Oleg,Lissza",
+   "venue": "Kék Ló",
+   "start": "2027-01-16T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "1ef1d8d04c0a",

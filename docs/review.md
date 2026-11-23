@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Borsodi településekre figyelt fel az ország! Megvizsgálták őket, jött is a hatalmas megtiszteltetés — boon.hu (2026-11-22) <https://www.boon.hu/helyi-kozelet/2026/11/viragos-magyarorszag-borsod-encs-sarospatak> `488436da0ccf`
 - [ ] Nem hétköznapi ragadozót kerülgettek az autósok Józsefvárosban: a kerületi rendészeknek kellett beavatkozniuk – fotók — hirnavigator.hu (2026-11-22) <https://hirnavigator.hu/hir/11055752-nem-hetkoznapi-ragadozot-kerulgettek-az-autosok-jozsefvarosban-a-keruleti-rendeszeknek-kellett-beavatkozniuk-fotok> `fa9f2c9946a7`
 - [ ] Sérült egerészölyv okozott fennakadást Józsefvárosban, különleges mentőakció lett a vége — Index (2026-11-22) <https://index.hu/belfold/2026/11/23/jozsefvaros-kozterulet-felugyelok-serult-egereszolyv-magyar-madarmentok-alapitvany-fovarosi-allat-es-novenykert/> `11dcb02d443b`
 - [ ] Csődveszély, milliárdos hiányok, adóemelések: egyre több magyar önkormányzat kerül bajba – Dunaújváros már a fizetésképtelenség határán — Világgazdaság (2026-11-22) <https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/onkormanyzatok-csodveszely-fizeteskeptelen-dunaujvaros> `7e0c62c9b5e1`

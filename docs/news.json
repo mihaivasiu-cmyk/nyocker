@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-23T10:25:32Z",
+ "updated": "2026-11-23T21:36:04Z",
  "items": [
   {
    "id": "dyms-final-invitation",
@@ -10,11 +10,25 @@
    "date": "2026-11-24T00:00:00Z"
   },
   {
+   "id": "1de81a7e0af6",
+   "title": "November 23-tól újra nyitva van a Ludovika Uszoda",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/november-23-tol-ujra-nyitva-van-a-ludovika-uszoda/",
+   "date": "2026-11-23T15:25:02Z"
+  },
+  {
    "id": "0cf39ab46464",
    "title": "JIT klub- Miért foglalkozunk nőügyekkel Józsefvárosban?",
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/jit-klub-miert-foglalkozunk-nougyekkel-jozsefvarosban/",
    "date": "2026-11-23T10:24:16Z"
+  },
+  {
+   "id": "cace9682e209",
+   "title": "Egerészölyvet mentettek a közteresek",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/egereszolyvet-mentettek-a-kozteresek/",
+   "date": "2026-11-23T09:19:00Z"
   },
   {
    "id": "ee0693a77409",
@@ -413,23 +427,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/telen-is-var-a-danko-klub/",
    "date": "2026-11-04T13:41:10Z"
-  },
-  {
-   "id": "2deb8465adfd",
-   "title": "Teleki Zsibi is back!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/teleki-zsibi-is-back-2/",
-   "date": "2026-11-04T12:57:01Z",
-   "spots": [
-    "teleki"
-   ]
-  },
-  {
-   "id": "3815cd217f66",
-   "title": "Rendkívüli zárvatartás az Ügyfélszolgálati Irodán",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/rendkivuli-zarvatartas-az-ugyfelszolgalati-irodan/",
-   "date": "2026-11-04T11:02:28Z"
   }
  ]
 }

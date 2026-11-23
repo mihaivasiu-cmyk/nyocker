@@ -14,6 +14,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,7 +38,7 @@ def main() -> int:
                 continue
             raw = Path(tmp) / key
             try:
-                subprocess.run(["curl", "-fsSL", "--retry", "3", "--max-time", "90", "-A", UA, "-o", str(raw), url], check=True)
+                subprocess.run(["curl", "-fsSL", "--retry", "5", "--retry-delay", "10", "--max-time", "90", "-A", UA, "-o", str(raw), url], check=True)
                 folder.mkdir(exist_ok=True)
                 if shutil.which("convert"):
                     subprocess.run(["convert", f"{raw}[0]", "-resize", "1400x1400>", "-strip", "-interlace", "Plane",
@@ -48,6 +49,7 @@ def main() -> int:
                 (folder / "Contents.json").write_text(
                     '{"images":[{"filename":"%s.jpg","idiom":"universal"}],"info":{"author":"xcode","version":1}}\n' % name)
                 print("✓", key)
+                time.sleep(1)  # Wikimedia and Fortepan rate-limit bursts
             except subprocess.CalledProcessError as error:
                 failed.append(key)
                 print(f"✗ {key}: {error}", file=sys.stderr)

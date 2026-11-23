@@ -19,6 +19,8 @@ import re
 import urllib.request
 from zoneinfo import ZoneInfo
 
+import places
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BUDAPEST = ZoneInfo("Europe/Budapest")
 FIELDS = ("date", "time", "title", "venue", "spot", "link", "note")
@@ -135,7 +137,9 @@ def run(now, get=fetch, docs=ROOT / "docs", pipeline=ROOT / "pipeline", sheet=No
     for event in sorted(events, key=lambda e: e["source"] != "list"):  # The hand list wins a tie.
         if event["start"][:10] >= today:
             unique.setdefault(event["id"], event)
-    items = sorted(unique.values(), key=lambda e: e["start"])
+    # An event at a mapped venue gets the venue's page, even when the list left `spot` empty.
+    matcher = places.Matcher(places.load())
+    items = sorted((places.tag_event(e, matcher) for e in unique.values()), key=lambda e: e["start"])
 
     if items != previous.get("items"):
         path.write_text(json.dumps({

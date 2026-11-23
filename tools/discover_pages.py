@@ -2,6 +2,9 @@
 
 Facts were checked against the sources named on each page in November 2026.
 Edit the text here, then run: python3 tools/discover_pages.py
+
+Visitor facts (profile, verifiedAt) and later research live in tools/venue_updates.json.
+Each key there replaces the same key on the generated page, so a rerun never drops them.
 """
 import json
 from pathlib import Path
@@ -156,6 +159,13 @@ pages["grund"] = page("club", "NAGY TEMPLOM UTCA 30 · CORVIN", "A Grund", "A hu
      "Hosts the Grund Piac producers' and craft market."],
     [link("About the market", f"{WLB}/cikk/2023/3/23/gasztro-shopping-grund-termeloi-kezmuves-piac")],
     "We Love Budapest, Budapest by Locals")
+pages["turbina"] = page("club", "VAJDAHUNYAD UTCA 4", "Turbina", "Concert halls, gallery, courtyard pub",
+    "A multi-room underground culture complex that opened in autumn 2021, a few minutes' walk from Harminckettesek tere.",
+    ["Two concert halls, a two-room gallery, a bistro and a pub in the inner courtyard.",
+     "It closed in summer 2022 while its late-night permits were argued over, and reopened in March 2023.",
+     "Hét Hat Club and Decolonize Your Mind Society have both played here. Both are on Rádió Nyócker."],
+    [link("Website & programme", "https://turbinabudapest.hu/"), link("Read more", f"{WLB}/hely/turbina/")],
+    "Turbina (official), We Love Budapest, Telekom Spots")
 
 # Art
 pages["fofoto"] = page("art", "BAROSS UTCA · ABOVE FECSKE", "Főfoto", "Café, gallery, lab and photo shop",
@@ -386,5 +396,10 @@ missing = ids - pages.keys()
 assert not missing, f"no page for {missing}"
 extra = pages.keys() - ids
 assert not extra, f"page without a spot: {extra}"
+updates = json.loads((root / "tools/venue_updates.json").read_text(encoding="utf-8"))
+unknown = updates.keys() - pages.keys()
+assert not unknown, f"update for a page that doesn't exist: {unknown}"
+for key, fields in updates.items():
+    pages[key].update(fields)
 (root / "Nyocker/discover.json").write_text(json.dumps(pages, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 print(f"wrote {len(pages)} pages")

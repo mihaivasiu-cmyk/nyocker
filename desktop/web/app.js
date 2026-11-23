@@ -70,10 +70,45 @@ const https = (url) => typeof url === "string" && url.startsWith("https://");
 
 let content = { spots: [], events: [], radio: [] };
 let pages = {};
+/** The live feeds, kept so venue pages can show their events and news. */
+let liveEvents = [], liveNews = [];
 let found = new Set(store.get("found", []));
 let going = new Set(store.get("going", []));
 let filter = null, selected = null, trip = null, routeLine = null, me = null;
 const markers = {};
+
+const spotById = (id) => content.spots.find((s) => s.id === id);
+
+/** Operating, closed or historical. The Discover profile wins over the old map flag (venueStatus in Swift). */
+const STATUS = { open: "Open", temporarily_closed: "Temporarily closed", closed: "Permanently closed", historical: "Historical", unconfirmed: "Status unconfirmed" };
+function status(spot) {
+  const raw = pages[spot.discover]?.profile?.status;
+  if (STATUS[raw]) return raw;
+  if (spot.c === "lore") return "historical";
+  return spot.old ? "unconfirmed" : "open";
+}
+
+function metres(a, b) {
+  const rad = Math.PI / 180, dLat = (b.lat - a.lat) * rad, dLon = (b.lon - a.lon) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLon / 2) ** 2;
+  return 6371000 * 2 * Math.atan2(Math.sqrt(h), Math.sqrt(1 - h));
+}
+const walkLabel = (a, b) => { const m = metres(a, b); return m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(1)} km`; };
+const neighbours = (spot) => content.spots.filter((s) => s.id !== spot.id).sort((a, b) => metres(spot, a) - metres(spot, b)).slice(0, 3);
+
+const isUpcoming = (e) => { const today = new Date(); today.setHours(0, 0, 0, 0); return new Date(e.start) >= today; };
+/** Radio picks by artists who have played at this spot. */
+const heardHere = (spot) => content.radio.flatMap((r, i) => (r.heard || []).filter((h) => h.spot === spot.id).map((h) => ({ i, r, note: h.note })));
+
+/** Buttons that jump to a place on the map, used under stories and radio picks. */
+function placeChips(ids) {
+  const spots = (ids || []).map(spotById).filter(Boolean);
+  if (!spots.length) return "";
+  return `<div class="places">${spots.map((s) => `<button class="place-chip" data-spot="${esc(s.id)}" style="background:${CAT[s.c].hex};color:${s.c === "lore" ? "#fff" : "var(--ink)"}" aria-label="Open ${esc(s.n)} on the map">📍 ${esc(s.n)}</button>`).join("")}</div>`;
+}
+function wireChips(root) {
+  root.querySelectorAll(".place-chip").forEach((b) => { b.onclick = (e) => { e.stopPropagation(); showOnMap(b.dataset.spot); }; });
+}
 
 /** Opens outside the app, in the computer's own browser. */
 function openOutside(url) {
@@ -96,7 +131,7 @@ $("sheet").addEventListener("click", (e) => { if (e.target.id === "sheet") close
 /** A web page inside the app, like the iPhone's in-app Safari. */
 function openWeb(title, url) {
   const body = openSheet(`<div class="sheet-top web-top"><button class="sdone" id="wdone">Done</button><span>${esc(title)}</span>
-    <button class="sdone" id="wout" aria-label="Open in browser">↗</button></div><iframe src="${esc(url)}" title="${esc(title)}"></iframe>`);
+    <button class="sdone" id="wout" aria-label="Open in browser">↗</button></div><iframe src="${esc(url)}" title="${esc(title)}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>`);
   body.querySelector("#wdone").onclick = closeSheet;
   body.querySelector("#wout").onclick = () => openOutside(url);
 }
@@ -263,13 +298,14 @@ function drawCard() {
     <div class="addr">${esc(s.a)}</div>
     <div class="desc">${esc(s.d)}</div>
     ${s.src ? `<div class="src">Source: ${esc(s.src)}</div>` : ""}
-    ${s.old ? '<div class="src" style="color:var(--accent)">Older intel. Confirm before going.</div>' : ""}
+    <span class="status">${STATUS[status(s)]}</span>
+    ${status(s) !== "open" && page?.profile?.statusNote ? `<div class="src" style="color:var(--accent)">${esc(page.profile.statusNote)}</div>` : ""}
     <div class="btns">
       <button class="btn primary${isFound ? " done" : ""}" id="cfound">${isFound ? "Found it" : "Mark as found"}</button>
       <button class="btn outline" id="cwalk">🚶 Directions</button>
     </div>
     ${page || https(s.events) ? `<div class="btns">
-      ${page ? `<button class="btn brand" id="cdisc" style="--brand-bg:${esc(page.colors.brick)};--brand-ink:${esc(page.colors.paper)}">✨ Discover</button>` : ""}
+      ${page ? `<button class="btn brand" id="cdisc" style="--brand-bg:${esc(page.colors.brick)};--brand-ink:${esc(page.colors.paper)}">✨ Venue profile</button>` : ""}
       ${https(s.events) ? '<button class="btn raised" id="cevts">📅 Events</button>' : ""}
     </div>` : ""}`;
   $("cclose").onclick = () => select(null);
@@ -286,10 +322,21 @@ function drawCard() {
 $("listbtn").onclick = () => {
   const spots = content.spots.filter((s) => !filter || s.c === filter);
   const body = openSheet(`<div class="sheet-top"><b>${filter ? CAT[filter].title : "All spots"}</b><button class="sdone" id="ldone">Done</button></div>
-    <div class="sheet-scroll"><div class="list">${spots.map((s) =>
-      `<button class="li" data-id="${s.id}">${face(s, 30, false)}<span><b>${esc(s.n)}</b><small>${esc(s.a)}</small></span></button>`).join("")}</div></div>`);
+    <input class="search" id="lsearch" type="search" placeholder="Search names, streets, stories" aria-label="Search spots">
+    <div class="sheet-scroll"><div class="list" id="lrows"></div></div>`);
+  // The same fields SpotList searches in Swift.
+  const haystack = (s) => { const p = pages[s.discover]; return [s.n, s.a, s.d, p?.title, p?.subtitle, p?.intro?.text].join(" ").toLowerCase(); };
+  const draw = () => {
+    const q = body.querySelector("#lsearch").value.trim().toLowerCase();
+    const shown = q ? spots.filter((s) => haystack(s).includes(q)) : spots;
+    body.querySelector("#lrows").innerHTML = shown.length ? shown.map((s) =>
+      `<button class="li" data-id="${s.id}">${face(s, 30, false)}<span><b>${esc(s.n)}</b><small>${STATUS[status(s)]} · ${esc(s.a)}</small></span></button>`).join("")
+      : '<div class="fine" style="padding:12px 8px">Nothing matches that search.</div>';
+    body.querySelectorAll(".li").forEach((r) => { r.onclick = () => { closeSheet(); select(spotById(r.dataset.id)); }; });
+  };
+  body.querySelector("#lsearch").oninput = draw;
   body.querySelector("#ldone").onclick = closeSheet;
-  body.querySelectorAll(".li").forEach((r) => { r.onclick = () => { closeSheet(); select(content.spots.find((s) => s.id === r.dataset.id)); }; });
+  draw();
 };
 
 /* ---------- Walking directions, drawn on our own map ---------- */
@@ -363,7 +410,7 @@ async function walk(spot, start) {
 /* ---------- Discover (DiscoverScreen in Swift) ---------- */
 
 function showDiscover(spot) {
-  const page = pages[spot.discover], c = page.colors, cat = CAT[spot.c] || CAT.local;
+  const page = pages[spot.discover], c = page.colors, cat = CAT[spot.c] || CAT.local, profile = page.profile || {};
   const numerals = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
   const line = (l) => `<div class="hu">${esc(l.text)}</div>${l.english ? `<div class="en">${esc(l.english)}</div>` : ""}`;
   const art = (i) => (page.art || []).filter((a) => a.afterLine === i).map((a) => {
@@ -371,6 +418,35 @@ function showDiscover(spot) {
     return `<div class="art${a.leading ? "" : " right"}"><i aria-hidden="true" style="width:${a.image === "so" ? 115 : 137}px;transform:rotate(${a.tilt}deg);-webkit-mask-image:url(${img});mask-image:url(${img})"></i></div>`;
   }).join("");
   const links = (page.links || []).filter((l) => https(l.url));
+  const label = (t) => `<div class="label">${esc(t.toUpperCase())}</div>`;
+
+  // Everything that ties the place to the rest of Nyócker (DiscoverScreen.districtSections in Swift).
+  const upcoming = liveEvents.filter((e) => e.spot === spot.id && isUpcoming(e));
+  const regulars = content.events.filter((e) => e.spot === spot.id);
+  const row = (pill, title, detail, link) => `<button class="d-row" ${https(link) ? `data-open="${esc(link)}" data-title="${esc(title)}"` : "disabled"}>
+      <span class="d-pill">${esc(pill)}</span><b>${esc(title)}</b>${detail ? `<small>${esc(detail)}</small>` : ""}${https(link) ? "<small><u>Details ↗</u></small>" : ""}</button>`;
+  const comingUp = upcoming.length || regulars.length ? `<div class="d-section">${label("Coming up here")}
+      ${upcoming.map((e) => row(fmtWhen(e.start), e.title, e.note, e.link)).join("")}
+      ${regulars.map((e) => row(e.when, e.title, e.d, null)).join("")}</div>` : "";
+  const hours = profile.hours?.length ? profile.hours : null;
+  const fact = (t, v) => `<div class="fact"><small>${esc(t.toUpperCase())}</small><div>${esc(v).replace(/\n/g, "<br>")}</div></div>`;
+  const practical = hours || profile.admission || profile.accessibility ? `<div class="d-section">${label("Practical information")}<div class="paper">
+      ${hours ? fact("Opening hours", hours.join("\n")) : ""}${profile.admission ? fact("Admission", profile.admission) : ""}
+      ${profile.accessibility ? fact("Access", profile.accessibility) : ""}${profile.hoursNote ? `<div class="en">${esc(profile.hoursNote)}</div>` : ""}
+      <div class="en" style="font-weight:600">${page.verifiedAt ? `Checked ${esc(page.verifiedAt)}. Hours, prices and whether a place is open can change.`
+        : "Hours, prices and whether a place is open can change. This page has not had a fresh operational check."}</div></div></div>` : "";
+  const picks = heardHere(spot);
+  const radio = picks.length ? `<div class="d-section">${label("On Rádió Nyócker")}${picks.map(({ i, r, note }) => `<div class="d-pick">
+      <span class="d-disc" style="background:${esc(r.color)}" aria-hidden="true"></span>
+      <span><b>${esc(r.artist)}</b><small>${esc(r.release)}</small><small>${esc(note)}</small></span>
+      <button class="d-play" data-play="${i}" aria-label="Play ${esc(r.release)} by ${esc(r.artist)}">▶</button></div>`).join("")}</div>` : "";
+  const stories = liveNews.filter((n) => (n.spots || []).includes(spot.id) && https(n.url)).slice(0, 4);
+  const news = stories.length ? `<div class="d-section">${label("In the news")}${stories.map((n) =>
+      `<button class="d-row" data-out="${esc(n.url)}"><small>${esc(n.source.toUpperCase())}</small><b>${esc(n.title)}</b></button>`).join("")}</div>` : "";
+  const near = neighbours(spot);
+  const nearby = `<div class="d-section">${label("Nearby")}${near.map((o) => `<button class="d-near" data-near="${esc(o.id)}">
+      <span class="d-sym" aria-hidden="true">${CAT[o.c].sym}</span><span><b>${esc(o.n)}</b><small>${STATUS[status(o)]} · ${walkLabel(spot, o)}</small></span></button>`).join("")}</div>`;
+
   const body = openSheet(`<div class="sheet-scroll disc" style="--d-paper:${c.paper};--d-brick:${c.brick};--d-deep:${c.deep};--d-gold:${c.gold}">
     <button class="close" id="dclose" aria-label="Close">✕</button>
     ${page.hero && ART[page.hero] ? `<img class="hero" src="${ART[page.hero]}" alt="${esc(spot.n)} logo">`
@@ -380,26 +456,38 @@ function showDiscover(spot) {
         <div class="place">${esc(page.place)}</div>
         <h1>${esc(page.title)}</h1>
         <div class="subtitle">${esc(page.subtitle)}</div>
+        <div><span class="d-status">${STATUS[status(spot)].toUpperCase()}</span></div>
+        <div class="d-addr">${esc(spot.a)}</div>
+        ${profile.statusNote ? `<div class="d-addr" style="font-weight:400">${esc(profile.statusNote)}</div>` : ""}
         ${page.note ? `<div class="note"><div class="e">e</div><div>${esc(page.note)}</div></div>` : ""}
       </div>
       <div class="paper big">${line(page.intro)}</div>
-      ${page.listTitle ? `<div class="label">${esc(page.listTitle.toUpperCase())}</div>` : ""}
+      ${page.listTitle ? label(page.listTitle) : ""}
       ${page.lines.map((l, i) => `<div class="paper"><div class="rule">${page.numbered
         ? `<div class="num" aria-label="Rule ${i + 1}">${numerals[i]}</div>` : '<div class="bullet"></div>'}<div>${line(l)}</div></div></div>${art(i)}`).join("")}
+      ${profile.happens?.length ? `<div class="d-section">${label("What happens here")}<div class="paper">${profile.happens.map((h) =>
+        `<div class="rule" style="margin:4px 0"><div class="bullet" style="width:8px;height:8px"></div><div class="hu">${esc(h)}</div></div>`).join("")}</div></div>` : ""}
+      ${comingUp}${practical}${radio}${news}
       ${page.closing ? `<div class="closing"><div style="opacity:.6;font-size:22px">✶</div><div class="hu">${esc(page.closing.text)}</div>
         ${page.closing.english ? `<div class="en">${esc(page.closing.english)}</div>` : ""}
         ${page.closing.note ? `<div class="tiny">${esc(page.closing.note)}</div>` : ""}</div>` : ""}
+      ${nearby}
       <div>
         <div class="btns"><button class="btn d-paper" id="dwalk">🚶 Directions</button>
           ${https(spot.events) ? '<button class="btn d-deep" id="devts">📅 Events</button>' : ""}</div>
         ${links.map((l, i) => `<div class="btns"><button class="btn d-soft" data-link="${i}">↗ ${esc(l.title)}</button></div>`).join("")}
       </div>
-      ${page.sources ? `<div class="sources">Sources: ${esc(page.sources)}</div>` : ""}
+      ${page.sources ? `<div class="sources">Sources: ${esc(page.sources)}${page.verifiedAt ? `<br>Information checked: ${esc(page.verifiedAt)}` : ""}</div>` : ""}
     </div></div>`);
   body.querySelector("#dclose").onclick = closeSheet;
   body.querySelector("#dwalk").onclick = () => { closeSheet(); walk(spot); };
   body.querySelector("#devts")?.addEventListener("click", () => openWeb(`${spot.n} · Events`, spot.events));
   body.querySelectorAll("[data-link]").forEach((b) => { const l = links[b.dataset.link]; b.onclick = () => openWeb(l.title, l.url); });
+  body.querySelectorAll("[data-open]").forEach((b) => { b.onclick = () => openWeb(b.dataset.title, b.dataset.open); });
+  // Most news sites refuse to be shown inside other apps, so stories open in the browser.
+  body.querySelectorAll("[data-out]").forEach((b) => { b.onclick = () => openOutside(b.dataset.out); });
+  body.querySelectorAll("[data-play]").forEach((b) => { b.onclick = () => { closeSheet(); play(+b.dataset.play); }; });
+  body.querySelectorAll("[data-near]").forEach((b) => { b.onclick = () => { const next = spotById(b.dataset.near); select(next); showDiscover(next); }; });
 }
 
 /* ---------- Tabs ---------- */
@@ -411,9 +499,14 @@ for (const b of $("tabbar").children) {
     if (b.dataset.tab === "map") map.invalidateSize();
   };
 }
+/** Any tab can send you to a place: the map centres on it and its page opens, as on the iPhone. */
 function showOnMap(id) {
+  const spot = spotById(id);
+  if (!spot) return;
   $("tabbar").children[0].click();
-  select(content.spots.find((s) => s.id === id));
+  closeSheet();
+  select(spot);
+  if (pages[spot.discover]) showDiscover(spot);
 }
 
 /** The live feed, or the copy saved with the app if the network doesn't answer. */
@@ -438,15 +531,15 @@ function title(text, sub, refreshId) {
 
 async function drawEvents() {
   const live = await feed("events");
-  const today = new Date(); today.setHours(0, 0, 0, 0);
-  const upcoming = live.items.filter((e) => new Date(e.start) >= today);
+  liveEvents = live.items;
+  const upcoming = live.items.filter(isUpcoming);
   const card = (id, pill, pillColor, name, place, detail, spot, link) => {
     const isIn = going.has(id);
     return `<div class="item"><span class="pill" style="background:${esc(pillColor)}">${esc(pill)}</span>
       <h3>${esc(name)}</h3><div class="place2">${esc(place)}</div>${detail ? `<div class="detail">${esc(detail)}</div>` : ""}
       <div class="btns"><button class="btn primary${isIn ? " done" : ""}" data-going="${esc(id)}">${isIn ? "You're in" : "I'm in"}</button>
       ${https(link) ? `<button class="btn outline" data-open="${esc(link)}" data-title="${esc(name)}">Details</button>` : ""}
-      ${content.spots.some((s) => s.id === spot) ? `<button class="btn outline" data-spot="${esc(spot)}">On map</button>` : ""}</div></div>`;
+      ${spotById(spot) ? `<button class="btn outline" data-spot="${esc(spot)}">${pages[spotById(spot).discover] ? "Venue" : "On map"}</button>` : ""}</div></div>`;
   };
   $("screen-events").innerHTML = title("Quest board", live.live ? "Real dates from around the district." : "Offline. Showing saved events.", "erefresh")
     + (upcoming.length ? "" : `<div class="item fine" style="font-size:15px">No dated events right now. New ones land here as soon as they're posted.</div>`)
@@ -463,40 +556,92 @@ async function drawEvents() {
 
 async function drawNews() {
   const news = await feed("news");
+  liveNews = news.items;
   let status = news.live ? "Local news from the district." : "Offline. Showing saved stories.";
   if (news.live && news.updated) {
     const mins = Math.round((Date.now() - new Date(news.updated)) / 60000);
     status = `Updated ${mins < 60 ? mins + " min" : mins < 1440 ? Math.round(mins / 60) + " hr" : Math.round(mins / 1440) + " days"} ago`;
   }
   $("screen-news").innerHTML = title("The Nyócker Times", status, "nrefresh")
-    + news.items.filter((s) => https(s.url)).map((s) => `<button class="story" data-url="${esc(s.url)}">
+    + news.items.filter((s) => https(s.url)).map((s) => `<div class="story" role="button" tabindex="0" data-url="${esc(s.url)}">
       <div class="meta"><span>${esc(s.source)}</span><span>${esc(new Date(s.date).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))}</span></div>
-      <b>${esc(s.title)}</b></button>`).join("");
+      <b>${esc(s.title)}</b>${placeChips(s.spots)}</div>`).join("");
   $("nrefresh").onclick = drawNews;
+  wireChips($("screen-news"));
+  $("screen-news").querySelectorAll("[data-url]").forEach((b) => { b.onkeydown = (e) => { if (e.key === "Enter") openOutside(b.dataset.url); }; });
   // Most news sites refuse to be shown inside other apps, so stories open in the browser.
   $("screen-news").querySelectorAll("[data-url]").forEach((b) => { b.onclick = () => openOutside(b.dataset.url); });
 }
 
 let track = 0;
+function bandcampEmbedURL(release) {
+  const player = typeof release?.player === "string" ? release.player : "";
+  if (!/^(track|album)=\d+$/.test(player)) return null;
+  return `https://bandcamp.com/EmbeddedPlayer/${player}/size=large/bgcol=100e26/linkcol=ffd23f/tracklist=true/transparent=true/`;
+}
+
+/* ---------- The radio dock: one Bandcamp player for the whole app (RadioDock in Swift) ---------- */
+
+const station = { index: 0, active: false, expanded: false };
+
+/** Starts a release in the dock. The iframe stays in the page across tabs, so music keeps going on the map. */
+function play(i) {
+  const release = content.radio[i], embed = bandcampEmbedURL(release);
+  if (!embed) return;
+  const frame = $("dockframe");
+  if (!station.active || station.index !== i) frame.src = embed;
+  Object.assign(station, { index: i, active: true, expanded: true });
+  drawDock();
+  drawRadio();
+}
+function stopRadio() {
+  Object.assign(station, { active: false, expanded: false });
+  $("dockframe").src = "about:blank";
+  drawDock();
+  drawRadio();
+}
+function drawDock() {
+  const dock = $("dock"), now = content.radio[station.index];
+  dock.hidden = !station.active;
+  dock.classList.toggle("open", station.expanded);
+  $("app").classList.toggle("docked", station.active && !station.expanded);
+  if (!station.active) return;
+  $("dockbar").innerHTML = station.expanded
+    ? `<span class="dock-name"><b>${esc(now.artist)}</b><small>${esc(now.release)}</small></span>
+       <button class="sdone" id="dhide">Hide</button><button class="sdone" id="dstop" style="color:var(--muted)">Stop</button>`
+    : `<span class="d-disc" style="background:${esc(now.color)}" aria-hidden="true"></span>
+       <span class="dock-name"><b>${esc(now.artist)}</b><small>${esc(now.release)}</small></span>
+       <button class="dock-open" id="dopen" aria-label="Open player">Player</button><button class="x" id="dstop" aria-label="Stop radio">✕</button>`;
+  $("dhide")?.addEventListener("click", () => { station.expanded = false; drawDock(); });
+  $("dopen")?.addEventListener("click", () => { station.expanded = true; drawDock(); });
+  $("dstop").onclick = stopRadio;
+}
+
 function drawRadio() {
   const radio = content.radio, now = radio[track];
+  const playing = station.active && station.index === track;
   $("screen-radio").innerHTML = `<div class="title"><div><h2>Rádió Nyócker</h2></div><span class="fine" style="font-weight:700;margin-top:12px">8.8 FM</span></div>
     <div class="radio-card">
       <div class="now"><div class="vinyl" style="--label:${esc(now.color)}"></div>
         <div><div class="pick">Pick ${track + 1} of ${radio.length}</div><div class="name">${esc(now.artist)}</div><div class="fine">${esc(now.release)}</div></div></div>
       <div class="fine">${esc(now.meta)}</div>
-      <button class="btn primary" id="listen">▶ Listen</button>
+      ${now.heard?.length ? `<div><div class="heard-label">HEARD LIVE IN THE DISTRICT</div>
+        ${now.heard.map((h) => `<div class="heard">${esc(h.note)}${h.source ? ` (${esc(h.source)})` : ""}</div>`).join("")}
+        ${placeChips(now.heard.map((h) => h.spot))}</div>` : ""}
+      <button class="btn primary" id="listen">▶ ${playing ? "Now playing" : "Play in Nyócker"}</button>
       <div class="btns" style="margin:0"><button class="btn outline" id="prev">Previous</button><button class="btn outline" id="next">Next</button></div>
-      <div class="fine">Plays on the artist's own Bandcamp page, so streams and sales stay with them.</div>
+      <div class="fine">Official Bandcamp player · streams and purchases support the artist.</div>
     </div>
     <div class="subhead" style="font-size:17px;margin-top:4px">Playlist</div>
     ${radio.map((r, i) => `<button class="track${i === track ? " on" : ""}" data-i="${i}"><b style="font-size:15px">${String(i + 1).padStart(2, "0")}</b>
-      <span><b>${esc(r.artist)}</b><small>${esc(r.release)}</small></span></button>`).join("")}`;
+      <span><b>${esc(r.artist)}</b><small>${esc(r.release)}</small>${r.heard?.length
+        ? `<small class="venues">📍 ${esc(r.heard.map((h) => spotById(h.spot)?.n).filter(Boolean).join(", "))}</small>` : ""}</span>
+      ${station.active && station.index === i ? '<span class="wave" aria-label="Playing">♫</span>' : ""}</button>`).join("")}`;
   const step = (by) => { track = (track + by + radio.length) % radio.length; drawRadio(); };
   $("prev").onclick = () => step(-1);
   $("next").onclick = () => step(1);
-  $("listen").onclick = () => openWeb(`${now.artist} · ${now.release}`,
-    `https://bandcamp.com/EmbeddedPlayer/${now.player}/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=true/transparent=true/`);
+  $("listen").onclick = () => play(track);
+  wireChips($("screen-radio"));
   $("screen-radio").querySelectorAll("[data-i]").forEach((b) => { b.onclick = () => { track = +b.dataset.i; drawRadio(); }; });
 }
 

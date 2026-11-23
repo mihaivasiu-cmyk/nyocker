@@ -38,6 +38,7 @@ struct NyockerApp: App {
 
 struct RootView: View {
     let phase: DayPhase
+    @StateObject private var station = RadioStation()
     @State private var started = RootView.previewTab != nil
     @State private var tab: Tab = RootView.previewTab ?? .map
     @State private var selected: Spot?
@@ -59,21 +60,37 @@ struct RootView: View {
 
     var body: some View {
         if started {
-            TabView(selection: $tab) {
-                MapScreen(selected: $selected)
-                    .tabItem { Label("Map", systemImage: "map") }.tag(Tab.map)
-                EventsScreen { spot in
-                    selected = spot
-                    tab = .map
+            ZStack(alignment: .bottom) {
+                TabView(selection: $tab) {
+                    MapScreen(selected: $selected)
+                        .tabItem { Label("Map", systemImage: "map") }.tag(Tab.map)
+                    EventsScreen(showOnMap: show)
+                        .tabItem { Label("Events", systemImage: "calendar") }.tag(Tab.events)
+                    NewsScreen(showOnMap: show)
+                        .tabItem { Label("News", systemImage: "newspaper") }.tag(Tab.news)
+                    RadioScreen(showOnMap: show)
+                        .tabItem { Label("Radio", systemImage: "radio") }.tag(Tab.radio)
                 }
-                .tabItem { Label("Events", systemImage: "calendar") }.tag(Tab.events)
-                NewsScreen()
-                    .tabItem { Label("News", systemImage: "newspaper") }.tag(Tab.news)
-                RadioScreen()
-                    .tabItem { Label("Radio", systemImage: "radio") }.tag(Tab.radio)
+                if station.active {
+                    RadioDock(station: station)
+                        .padding(.bottom, station.expanded ? 49 : 49)
+                }
             }
+            .environmentObject(station)
         } else {
             StartScreen(phase: phase) { withAnimation { started = true } }
+        }
+    }
+
+    /// Any tab can send you to a place: the map centres on it and opens its page.
+    private func show(_ spot: Spot) {
+        tab = .map
+        if selected?.id == spot.id {
+            // Same spot again: clear first, so the map notices and reopens the page.
+            selected = nil
+            DispatchQueue.main.async { selected = spot }
+        } else {
+            selected = spot
         }
     }
 }

@@ -1,0 +1,696 @@
+{
+ "anton": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "apricot": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "aurora": {
+  "profile": {
+   "status": "closed",
+   "statusNote": "Closed on 29 March 2026, when the lease was not renewed. A closed cultural place still keeps its page."
+  }
+ },
+ "blaha": {
+  "profile": {
+   "status": "historical",
+   "statusNote": "Historical. It stays on the map because the story still belongs to the neighbourhood."
+  }
+ },
+ "brody": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "corvinrip": {
+  "lines": [
+   {
+    "text": "The district closed it in 2018."
+   },
+   {
+    "text": "Game over, no continues."
+   },
+   {
+    "text": "The original rooftop club on Blaha Lujza tér was closed by district authorities in July 2018."
+   },
+   {
+    "text": "After the closure, the Corvin Club team announced events at a new venue called TEREM; this was a relocation of the party series, not a reopening of the original rooftop location."
+   }
+  ],
+  "links": [
+   {
+    "title": "We Love Budapest: 2018 closure and relocation",
+    "url": "https://welovebudapest.com/en/article/2018/09/19/cult-budapest-party-spot-corvin-club-reopens-in-city-centre/"
+   },
+   {
+    "title": "Corvin Club archive",
+    "url": "https://www.corvinclub.hu/"
+   }
+  ],
+  "profile": {
+   "status": "closed",
+   "statusNote": "The original rooftop closed in July 2018. Later events moved to a different venue, which did not reopen this one."
+  },
+  "sources": "We Love Budapest, Corvin Club archive",
+  "verifiedAt": "23 November 2026"
+ },
+ "cozy": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "csarnok": {
+  "profile": {
+   "happens": [
+    "Fresh produce and meat",
+    "Everyday market stalls"
+   ],
+   "hours": [
+    "Monday 06:00–16:00",
+    "Tuesday–Friday 06:00–18:00",
+    "Saturday 06:00–13:00",
+    "Sunday closed"
+   ],
+   "hoursNote": "Published by the market operator on piaconline.hu. Closed on public holidays.",
+   "status": "open",
+   "website": "https://piaconline.hu/rakoczi-teri-vasarcsarnok/"
+  },
+  "verifiedAt": "23 November 2026"
+ },
+ "fecske": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "fofoto": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "fuvesz": {
+  "lines": [
+   {
+    "text": "More than 8,000 plant species."
+   },
+   {
+    "text": "It's the garden from The Paul Street Boys. The novel is why the old name Füvészkert stuck."
+   },
+   {
+    "text": "Ticketed. Roughly 9–17 in summer and 9–16 in winter."
+   },
+   {
+    "text": "Look out for the spring sakura festival and the rare Victoria water-lily night openings."
+   },
+   {
+    "text": "Official seasonal hours: 1 April–31 October, daily 09:00–17:00; 1 November–31 March, daily 09:00–16:00. Last entry is 30 minutes before closing."
+   },
+   {
+    "text": "The garden warns that events and filming can occasionally change public access; check its live visitor notice before travelling."
+   },
+   {
+    "text": "Published 2026 ticket prices include 2,200 Ft adult, 1,100 Ft student and 1,300 Ft pensioner admission; event pricing may differ."
+   }
+  ],
+  "links": [
+   {
+    "title": "Website",
+    "url": "https://www.fuveszkert.org/"
+   },
+   {
+    "title": "ELTE page",
+    "url": "https://www.elte.hu/fuveszkert"
+   },
+   {
+    "title": "Official opening hours & visitor information",
+    "url": "https://www.fuveszkert.org/nyitvatartas/"
+   },
+   {
+    "title": "Official 2026 ticket prices",
+    "url": "https://www.fuveszkert.org/arak/"
+   }
+  ],
+  "profile": {
+   "admission": "2026 published prices: 2,200 Ft adult, 1,100 Ft student, 1,300 Ft pensioner. Event pricing may differ.",
+   "happens": [
+    "Botanic garden",
+    "Greenhouses",
+    "Seasonal openings"
+   ],
+   "hours": [
+    "1 April–31 October: daily 09:00–17:00",
+    "1 November–31 March: daily 09:00–16:00",
+    "Last entry is 30 minutes before closing"
+   ],
+   "hoursNote": "Seasonal hours from the official visitor page. Events and filming can change public access.",
+   "status": "open",
+   "website": "https://www.fuveszkert.org/nyitvatartas/"
+  },
+  "sources": "ELTE Füvészkert (official), ELTE",
+  "verifiedAt": "23 November 2026"
+ },
+ "gizmo": {
+  "profile": {
+   "status": "unconfirmed",
+   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+  }
+ },
+ "golya": {
+  "lines": [
+   {
+    "text": "It started in 2013 on Bókay János utca and moved here in 2019, after the old landlord sold up."
+   },
+   {
+    "text": "The new home is about 1,200 m², renovated DIY style by a crowd of volunteers."
+   },
+   {
+    "text": "The programme runs from gigs and drag shows to board-game nights and conferences."
+   },
+   {
+    "text": "It shares the building with its sibling, Kazán Community House."
+   },
+   {
+    "text": "Gólya is cooperatively run: the venue describes a mix of bar, concert/event space, workshops and community activities, with cooperative ownership and shared work."
+   },
+   {
+    "text": "The move from Bókay János utca to Orczy út took place in 2019; the previous address is now a separate historical chapter of the venue."
+   }
+  ],
+  "links": [
+   {
+    "title": "Read more",
+    "url": "https://welovebudapest.com/en/venue/golya-presszo-1"
+   },
+   {
+    "title": "Cooperative City: how Gólya works",
+    "url": "https://cooperativecity.org/golya-collective-ownership-in-a-self-organised-social-and-cultural-centre/"
+   },
+   {
+    "title": "We Love Budapest: new venue",
+    "url": "https://welovebudapest.com/en/article/2019/11/29/alternative-music-haven-golya-reborn-deep-in-district-viii"
+   }
+  ],
+  "profile": {
+   "happens": [
+    "Bar",
+    "Concerts",
+    "Workshops",
+    "Community events"
+   ],
+   "status": "open"
+  },
+  "sources": "Gólya / Cooperative City, We Love Budapest",
+  "verifiedAt": "23 November 2026"
+ },
+ "grund": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "grundkert": {
+  "profile": {
+   "status": "historical",
+   "statusNote": "Cleared in January 2014 for Corvin Sétány housing. The garden is gone; the story stays."
+  }
+ },
+ "hintalo": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "horvath": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "humana": {
+  "lines": [
+   {
+    "text": "Near the end of a cycle, pieces can drop to a few hundred forints."
+   },
+   {
+    "text": "There's a sister shop at Astoria, on Károly körút."
+   },
+   {
+    "text": "Open daily 11–20, Sundays from 12."
+   },
+   {
+    "text": "Humana's current store directory lists the József körút 74 shop: Monday–Friday 10:00–19:00 and Saturday–Sunday 10:00–16:00. Check the store page before visiting, as hours can change."
+   }
+  ],
+  "links": [
+   {
+    "title": "Read more",
+    "url": "https://welovebudapest.com/en/venue/humana-vintage-butik-jozsef-korut-1/"
+   },
+   {
+    "title": "Official Humana store directory",
+    "url": "https://humanahasznaltruha.hu/boltjaink_/"
+   }
+  ],
+  "profile": {
+   "happens": [
+    "Vintage clothing"
+   ],
+   "hours": [
+    "Monday–Friday 10:00–19:00",
+    "Saturday–Sunday 10:00–16:00"
+   ],
+   "hoursNote": "From Humana's store directory, checked 23 November 2026. Confirm before you go, because hours change.",
+   "status": "open",
+   "website": "https://humanahasznaltruha.hu/boltjaink_/"
+  },
+  "sources": "Humana Hungary (official), Time Out",
+  "verifiedAt": "23 November 2026"
+ },
+ "isbn": {
+  "profile": {
+   "happens": [
+    "Art books, catalogues and zines",
+    "Exhibitions",
+    "Video screenings"
+   ],
+   "status": "open",
+   "statusNote": "ISBN's own website still lists the shop at Baross utca 42. It publishes no opening hours, so check before you go.",
+   "website": "https://www.isbnbooks.hu/en/"
+  },
+  "verifiedAt": "23 November 2026"
+ },
+ "kazan": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "keleti": {
+  "profile": {
+   "status": "historical",
+   "statusNote": "Historical. It stays on the map because the story still belongs to the neighbourhood."
+  }
+ },
+ "kerepesi": {
+  "lines": [
+   {
+    "text": "Run by the National Heritage Institute (NÖRI) since 2016. Burials still take place here."
+   },
+   {
+    "text": "QR codes on the major sculptures and the FiumeiGuide app tell you whose grave you're looking at."
+   },
+   {
+    "text": "Mausoleums can only be visited by appointment, with a guide."
+   },
+   {
+    "text": "The cemetery is a national memorial site, opened in 1849, and is free to visit during published opening hours."
+   },
+   {
+    "text": "Opening hours change by month: 07:00–20:00 in June and July, for example, and 07:30–17:00 in January, February, November and December."
+   },
+   {
+    "text": "NÖRI offers guided walks, including a 1.5–2 hour introduction to the cemetery and its major mausoleums. Mausoleums require advance arrangements."
+   },
+   {
+    "text": "Photography and filming require prior notification or permission under the site's visitor rules."
+   }
+  ],
+  "links": [
+   {
+    "title": "Official site",
+    "url": "https://fiumeiutisirkert.nori.gov.hu/en/home"
+   },
+   {
+    "title": "Official visitor information & opening hours",
+    "url": "https://www.fiumeiutisirkert.nori.gov.hu/latogatas"
+   },
+   {
+    "title": "Official guided walks",
+    "url": "https://www.fiumeiutisirkert.nori.gov.hu/sirkerti-setak/a-mauzoleumok-es-a-fiumei-uti-sirkert"
+   }
+  ],
+  "profile": {
+   "admission": "Free during published opening hours. Photography and filming need prior permission.",
+   "happens": [
+    "Cemetery visits",
+    "Guided walks",
+    "Mausoleum tours by arrangement"
+   ],
+   "hours": [
+    "Hours change by month",
+    "June and July: 07:00–20:00",
+    "January, February, November and December: 07:30–17:00"
+   ],
+   "hoursNote": "Monthly hours are published by NÖRI. Confirm the current month before you go.",
+   "status": "open",
+   "website": "https://www.fiumeiutisirkert.nori.gov.hu/latogatas"
+  },
+  "sources": "National Heritage Institute (NÖRI, official)",
+  "verifiedAt": "23 November 2026"
+ },
+ "kerge": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "kiskina": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "kislumen": {
+  "lines": [
+   {
+    "text": "It began as a café-gallery promoting contemporary photography, with a new exhibition every month."
+   },
+   {
+    "text": "Students by day. On summer evenings the terrace is close to impossible to get a seat on."
+   },
+   {
+    "text": "The square is named after writer Kálmán Mikszáth, who lived here. His limestone statue went up in 1960."
+   },
+   {
+    "text": "Official hours: Monday–Friday 08:00–23:00; weekends 10:00–23:00."
+   },
+   {
+    "text": "The venue's own history dates this Mikszáth tér location to 2008; it describes the place as a café and bar with a large terrace."
+   }
+  ],
+  "links": [
+   {
+    "title": "Read more",
+    "url": "https://welovebudapest.com/en/venue/kis-lumen-1/"
+   },
+   {
+    "title": "Official KisLumen page",
+    "url": "https://www.lumen.hu/kislumen"
+   }
+  ],
+  "profile": {
+   "happens": [
+    "Café",
+    "Bar",
+    "Terrace",
+    "Photography exhibitions"
+   ],
+   "hours": [
+    "Monday–Friday 08:00–23:00",
+    "Saturday–Sunday 10:00–23:00"
+   ],
+   "hoursNote": "Published by Lumen Budapest. Hours can change.",
+   "status": "open",
+   "website": "https://www.lumen.hu/kislumen"
+  },
+  "sources": "Lumen Budapest (official), We Love Budapest",
+  "verifiedAt": "23 November 2026"
+ },
+ "kk": {
+  "lines": [
+   {
+    "text": "Open to everyone, whether you study humanities, law or nothing at all."
+   },
+   {
+    "text": "Live music turns up regularly, alongside DJ nights."
+   },
+   {
+    "text": "In summer its little sibling, the TreffOrt Kert terrace, opens in the courtyard. Heavy rain sends everyone back down to the cellar."
+   },
+   {
+    "text": "The venue's current site presents Treffort as a café and community space by day, with Könyvtár Klub events and a courtyard garden in the warmer months."
+   },
+   {
+    "text": "Its published programme includes quizzes, film events, talks, live music, DJ sets and garden cinema."
+   }
+  ],
+  "links": [
+   {
+    "title": "Official Treffort Kert & Könyvtár Klub",
+    "url": "https://treffort.hu/"
+   }
+  ],
+  "profile": {
+   "happens": [
+    "Café by day",
+    "Quizzes, talks and film",
+    "Live music and DJ sets",
+    "Garden cinema in warmer months"
+   ],
+   "status": "open",
+   "website": "https://treffort.hu/"
+  },
+  "sources": "Treffort Kert & Könyvtár Klub (official), ELTE",
+  "verifiedAt": "23 November 2026"
+ },
+ "konfekcio": {
+  "profile": {
+   "status": "unconfirmed",
+   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+  }
+ },
+ "kraken": {
+  "profile": {
+   "status": "unconfirmed",
+   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+  }
+ },
+ "kupsus": {
+  "profile": {
+   "status": "unconfirmed",
+   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+  }
+ },
+ "kv": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "lumen": {
+  "lines": [
+   {
+    "text": "The Lumen story started on Mikszáth tér. This bigger room opened in 2017, when the square got too small for its crowd."
+   },
+   {
+    "text": "Jazz is a regular guest: free-improvisation nights and Budapest Jazzfest gigs have both played here."
+   },
+   {
+    "text": "A full kitchen, so the plants aren't the only thing being fed."
+   },
+   {
+    "text": "Official venue information: open daily 10:00–24:00 at Horánszky utca 5."
+   },
+   {
+    "text": "The venue describes itself as a café, pub, concert and event space, with a terrace and a continuous music programme."
+   }
+  ],
+  "links": [
+   {
+    "title": "Read more",
+    "url": "https://welovebudapest.com/en/article/2018/03/21/big-new-lumen-lures-with-fine-coffee-and-live-music/"
+   },
+   {
+    "title": "Official venue & programme",
+    "url": "https://www.lumen.hu/en/nagylumen"
+   }
+  ],
+  "profile": {
+   "happens": [
+    "Café and breakfast",
+    "Craft beer and wine",
+    "Live music",
+    "Events"
+   ],
+   "hours": [
+    "Daily 10:00–24:00"
+   ],
+   "hoursNote": "Published by Lumen Budapest for Horánszky utca 5. Hours can change.",
+   "status": "open",
+   "website": "https://www.lumen.hu/en/nagylumen"
+  },
+  "sources": "Lumen Budapest (official), We Love Budapest",
+  "verifiedAt": "23 November 2026"
+ },
+ "matyas": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "museum": {
+  "lines": [
+   {
+    "text": "The permanent show tells the district through objects and personal stories, not a timeline."
+   },
+   {
+    "text": "Its 38 topics were built from items and memories donated by residents."
+   },
+   {
+    "text": "Now and then it turns back into the old Jókai Café for Gypsy Music Café evenings."
+   },
+   {
+    "text": "Open Tue–Wed and Sat 10–18, Thu–Fri 13–19. Check before you go."
+   },
+   {
+    "text": "The museum says its district-history exhibition draws on objects, personal stories, family memories and buildings that have disappeared from the neighbourhood."
+   },
+   {
+    "text": "Official hours: Tuesday–Wednesday 10:00–18:00; Thursday–Friday 13:00–19:00; Saturday 10:00–18:00; Monday and Sunday closed."
+   }
+  ],
+  "links": [
+   {
+    "title": "Read more",
+    "url": "https://welovebudapest.com/hely/jozsefvarosi-muzeum/"
+   },
+   {
+    "title": "Official museum website & visitor information",
+    "url": "https://jozsefvarosimuzeum.hu/"
+   }
+  ],
+  "profile": {
+   "happens": [
+    "District-history exhibition",
+    "Gypsy Music Café evenings"
+   ],
+   "hours": [
+    "Tuesday–Wednesday 10:00–18:00",
+    "Thursday–Friday 13:00–19:00",
+    "Saturday 10:00–18:00",
+    "Monday and Sunday closed"
+   ],
+   "hoursNote": "Published by Józsefvárosi Múzeum. Hours can change.",
+   "status": "open",
+   "website": "https://jozsefvarosimuzeum.hu/"
+  },
+  "sources": "Józsefvárosi Múzeum (official), We Love Budapest",
+  "verifiedAt": "23 November 2026"
+ },
+ "oldgolya": {
+  "profile": {
+   "status": "historical",
+   "statusNote": "Historical. It stays on the map because the story still belongs to the neighbourhood."
+  }
+ },
+ "prater": {
+  "profile": {
+   "status": "unconfirmed",
+   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+  }
+ },
+ "raid": {
+  "profile": {
+   "status": "historical",
+   "statusNote": "Historical. It stays on the map because the story still belongs to the neighbourhood."
+  }
+ },
+ "sinkhole": {
+  "profile": {
+   "status": "historical",
+   "statusNote": "Historical. It stays on the map because the story still belongs to the neighbourhood."
+  }
+ },
+ "susuka": {
+  "profile": {
+   "status": "open"
+  }
+ },
+ "szabo": {
+  "profile": {
+   "admission": "Registration is free for a year (HUF 400 card fee). A day pass costs HUF 1,700. Borrowing from one library: HUF 8,400 a year.",
+   "happens": [
+    "Reading rooms in the Wenckheim Palace",
+    "Lending library",
+    "Talks and events"
+   ],
+   "hours": [
+    "Monday–Friday 10:00–20:00",
+    "Saturday 10:00–16:00",
+    "Sunday closed"
+   ],
+   "hoursNote": "Published by the Metropolitan Ervin Szabó Library for the Central Library. Holiday closures are announced on fszek.hu.",
+   "status": "open",
+   "website": "https://fszek.hu/en/central"
+  },
+  "verifiedAt": "23 November 2026"
+ },
+ "teleki": {
+  "lines": [
+   {
+    "text": "Zsibi days bring clothes, homeware, electronics, books and records, with music and food stalls."
+   },
+   {
+    "text": "2026 editions so far: 16 May and 4 July."
+   },
+   {
+    "text": "Market hall open Mon 7–16, Tue–Fri 7–17, Sat 6–14."
+   },
+   {
+    "text": "The park on the square was renovated together with residents, who formed an association to look after it."
+   },
+   {
+    "text": "Official market hours: Monday 07:00–16:00; Tuesday–Friday 07:00–17:00; Saturday 06:00–14:00; Sunday closed."
+   },
+   {
+    "text": "The operator lists step-free access at every market entrance, plus a market contact number and email."
+   }
+  ],
+  "links": [
+   {
+    "title": "Latest Zsibi",
+    "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/06/summer-treasure-hunt-at-teleki-market/"
+   },
+   {
+    "title": "Official market information & opening hours",
+    "url": "https://jgk.hu/piac/"
+   }
+  ],
+  "profile": {
+   "accessibility": "The operator lists step-free access at every market entrance.",
+   "happens": [
+    "Market hall",
+    "Teleki Zsibi flea market",
+    "Food stalls"
+   ],
+   "hours": [
+    "Monday 07:00–16:00",
+    "Tuesday–Friday 07:00–17:00",
+    "Saturday 06:00–14:00",
+    "Sunday closed"
+   ],
+   "hoursNote": "Published by the market operator. Hours can change.",
+   "status": "open",
+   "website": "https://jgk.hu/piac/"
+  },
+  "sources": "Józsefvárosi Gazdálkodási Központ / Teleki téri Piac (official), Józsefváros",
+  "verifiedAt": "23 November 2026"
+ },
+ "tigris": {
+  "profile": {
+   "status": "historical",
+   "statusNote": "Historical. It stays on the map because the story still belongs to the neighbourhood."
+  }
+ },
+ "turbina": {
+  "profile": {
+   "happens": [
+    "Concerts",
+    "DJ nights",
+    "Exhibitions",
+    "Workshops",
+    "Courtyard pub"
+   ],
+   "status": "open",
+   "statusNote": "Turbina's own site lists upcoming events for December 2026.",
+   "website": "https://turbinabudapest.hu/"
+  },
+  "verifiedAt": "23 November 2026"
+ },
+ "typo": {
+  "profile": {
+   "status": "unconfirmed",
+   "statusNote": "Older intel. Whether this is still operating was not re-checked on 23 November 2026."
+  }
+ },
+ "zsir": {
+  "profile": {
+   "status": "open"
+  }
+ }
+}

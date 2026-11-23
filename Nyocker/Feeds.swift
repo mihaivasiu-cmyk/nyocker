@@ -32,6 +32,16 @@ struct LiveEvent: Codable, Identifiable {
     }
 }
 
+extension FeedStore where Item == LiveEvent {
+    /// Dated events from today on. The feed drops past events too, but a phone may hold an old copy.
+    var upcoming: [LiveEvent] {
+        let today = Calendar.current.startOfDay(for: Date())
+        return feed.items.filter { $0.date.map { $0 >= today } ?? false }
+    }
+
+    func upcoming(at spot: String) -> [LiveEvent] { upcoming.filter { $0.spot == spot } }
+}
+
 struct EventsScreen: View {
     @EnvironmentObject private var progress: Progress
     @EnvironmentObject private var events: EventStore
@@ -39,11 +49,7 @@ struct EventsScreen: View {
     @State private var reading: URL?
     let showOnMap: (Spot) -> Void
 
-    /// The feed drops past events too, but a phone may be holding an old copy.
-    private var upcoming: [LiveEvent] {
-        let today = Calendar.current.startOfDay(for: Date())
-        return events.feed.items.filter { $0.date.map { $0 >= today } ?? false }
-    }
+    private var upcoming: [LiveEvent] { events.upcoming }
 
     private var status: String {
         events.offline ? "Offline. Showing saved events." : "Real dates from around the district."
@@ -114,8 +120,10 @@ struct EventsScreen: View {
                 if let link {
                     Button("Details") { reading = link }.buttonStyle(OutlineButton())
                 }
-                if let spot = Content.shared.spots.first(where: { $0.id == spot }) {
-                    Button("On map") { showOnMap(spot) }.buttonStyle(OutlineButton())
+                if let spot = Spot.find(spot) {
+                    Button(spot.discoverPage == nil ? "On map" : "Venue") { showOnMap(spot) }
+                        .buttonStyle(OutlineButton())
+                        .accessibilityLabel("Open \(spot.n)")
                 }
             }
             .padding(.top, 8)

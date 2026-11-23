@@ -6,6 +6,10 @@ struct Story: Codable, Identifiable {
     let source: String
     let url: String
     let date: String
+    /// Map spots the headline names. Added by the news pipeline.
+    let spots: [String]?
+
+    var places: [Spot] { (spots ?? []).compactMap { Spot.find($0) } }
 
     var link: URL? {
         guard let link = URL(string: url), link.scheme == "https" else { return nil }
@@ -94,6 +98,7 @@ struct NewsScreen: View {
     @EnvironmentObject private var news: NewsStore
     @Environment(\.theme) private var theme
     @State private var reading: URL?
+    let showOnMap: (Spot) -> Void
 
     private var status: String {
         if news.offline { return "Offline. Showing saved stories." }
@@ -121,23 +126,28 @@ struct NewsScreen: View {
                     .accessibilityLabel("Refresh news")
                 }
                 ForEach(news.feed.items) { story in
-                    Button { reading = story.link } label: {
-                        VStack(alignment: .leading, spacing: 5) {
-                            HStack {
-                                Text(story.source)
-                                Spacer()
-                                if let date = story.published {
-                                    Text(date, format: .dateTime.day().month(.abbreviated))
+                    VStack(alignment: .leading, spacing: 8) {
+                        Button { reading = story.link } label: {
+                            VStack(alignment: .leading, spacing: 5) {
+                                HStack {
+                                    Text(story.source)
+                                    Spacer()
+                                    if let date = story.published {
+                                        Text(date, format: .dateTime.day().month(.abbreviated))
+                                    }
                                 }
+                                .font(.caption.weight(.bold)).foregroundStyle(theme.muted)
+                                Text(story.title).font(.headline).foregroundStyle(theme.text)
+                                    .multilineTextAlignment(.leading)
                             }
-                            .font(.caption.weight(.bold)).foregroundStyle(theme.muted)
-                            Text(story.title).font(.headline).foregroundStyle(theme.text)
-                                .multilineTextAlignment(.leading)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                         }
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.horizontal, 16).padding(.vertical, 14)
-                        .background(theme.surface, in: RoundedRectangle(cornerRadius: 14))
+                        if !story.places.isEmpty {
+                            PlaceChips(spots: story.places, open: showOnMap)
+                        }
                     }
+                    .padding(.horizontal, 16).padding(.vertical, 14)
+                    .background(theme.surface, in: RoundedRectangle(cornerRadius: 14))
                 }
             }
             .padding(16)
@@ -149,4 +159,27 @@ struct NewsScreen: View {
 
 extension URL: Identifiable {
     public var id: String { absoluteString }
+}
+
+/// Small buttons that jump to a place on the map, used under stories and radio picks.
+struct PlaceChips: View {
+    @Environment(\.theme) private var theme
+    let spots: [Spot]
+    let open: (Spot) -> Void
+
+    var body: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                ForEach(spots) { spot in
+                    Button { open(spot) } label: {
+                        Label(spot.n, systemImage: "mappin.and.ellipse")
+                            .font(.footnote.weight(.bold)).foregroundStyle(spot.category.ink)
+                            .padding(.horizontal, 12).frame(minHeight: 36)
+                            .background(spot.category.color, in: Capsule())
+                    }
+                    .accessibilityLabel("Open \(spot.n) on the map")
+                }
+            }
+        }
+    }
 }

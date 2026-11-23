@@ -22,9 +22,13 @@ fi
 
 rm -rf "$OUT" && mkdir -p "$OUT"
 echo "▸ Archiving build ${BUILD_NUMBER}…"
+# Archived unsigned; the export below signs it with Apple's cloud-managed distribution
+# certificate. Signing here made every CI runner create a new development certificate,
+# and the account only holds a few.
 xcodebuild -project Nyocker.xcodeproj -scheme Nyocker -configuration Release \
   -destination 'generic/platform=iOS' -archivePath "$OUT/Nyocker.xcarchive" \
-  CURRENT_PROJECT_VERSION="$BUILD_NUMBER" "${AUTH[@]}" -quiet archive
+  CURRENT_PROJECT_VERSION="$BUILD_NUMBER" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+  CODE_SIGN_IDENTITY="" -quiet archive
 
 echo "▸ Uploading to App Store Connect…"
 xcodebuild -exportArchive -archivePath "$OUT/Nyocker.xcarchive" \

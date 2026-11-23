@@ -19,6 +19,8 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+import places
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 PIPELINE = ROOT / "pipeline"
@@ -232,6 +234,9 @@ def run(now, get=fetch, docs=DOCS, pipeline=PIPELINE):
     manual = json.loads(manual_path.read_text(encoding="utf-8")) if manual_path.exists() else []
     items = sorted(manual + [s for s in published if s["id"] not in {m["id"] for m in manual}],
                    key=lambda s: s["date"], reverse=True)[:MAX_ITEMS]
+    # Stories that name a place get a link to it on the map.
+    matcher = places.Matcher(places.load())
+    items = [places.tag_story(s, matcher) for s in items]
 
     # Only touch the timestamp when something changed, so idle runs make no commit.
     if items != previous.get("items"):

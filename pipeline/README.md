@@ -37,3 +37,15 @@ If a venue offers an iCal address, add it to `pipeline/event_feeds.json`.
 
 Open `docs/review.md` and change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 To remove a published story for good, add its link to `pipeline/blocked.txt`.
+
+## Link stories and events to places
+
+`places.py` tags each news story with the map spots its headline names (`spots`), and fills in
+an event's `spot` from its venue name when the list leaves it empty. Venue pages in the app then
+show those stories and events, and the News tab shows a button for each place.
+
+The names come from `aliases` on each spot in `Nyocker/content.json`. A name matches at the start
+of a word and must be written with a capital letter, so Hungarian endings work ("Gólyában",
+"Teleki téren") but the bird doesn't ("gólya"). Avoid aliases that are everyday words.
+
+After editing aliases, re-tag the saved feeds with `python3 pipeline/places.py`.

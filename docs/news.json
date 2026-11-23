@@ -119,7 +119,10 @@
    "title": "Magical Atmosphere at Horváth Mihály tér Józsefváros Bálaszín",
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/magical-atmosphere-at-horvath-mihaly-ter-jozsefvaros-balaszin/",
-   "date": "2026-11-17T08:25:11Z"
+   "date": "2026-11-17T08:25:11Z",
+   "spots": [
+    "horvath"
+   ]
   },
   {
    "id": "8aecf771665e",
@@ -140,7 +143,10 @@
    "title": "Térvarázs a Horváth Mihály téren- Józsefvárosi Bálaszín",
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/tervarazs-a-horvath-mihaly-teren-jozsefvarosi-balaszin/",
-   "date": "2026-11-13T07:28:17Z"
+   "date": "2026-11-13T07:28:17Z",
+   "spots": [
+    "horvath"
+   ]
   },
   {
    "id": "22ec41d81b8e",
@@ -392,7 +398,10 @@
    "title": "Teleki Zsibi is back!",
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/teleki-zsibi-is-back-2/",
-   "date": "2026-11-04T12:57:01Z"
+   "date": "2026-11-04T12:57:01Z",
+   "spots": [
+    "teleki"
+   ]
   },
   {
    "id": "3815cd217f66",
@@ -406,7 +415,10 @@
    "title": "Újra Teleki Zsibi!",
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/ujra-teleki-zsibi/",
-   "date": "2026-11-04T10:44:07Z"
+   "date": "2026-11-04T10:44:07Z",
+   "spots": [
+    "teleki"
+   ]
   },
   {
    "id": "372705ce70db",

@@ -25,6 +25,75 @@ struct Spot: Decodable, Identifiable, Hashable {
     var discoverPage: DiscoverPage? { discover.flatMap { DiscoverPage.all[$0] } }
     var coordinate: CLLocationCoordinate2D { .init(latitude: lat, longitude: lon) }
     var tag: String { when.map { "LORE / \($0)" } ?? category.tag }
+
+    /// Operating, closed, or historical. The Discover profile wins over the old map flag.
+    var venueStatus: VenueStatus {
+        if let raw = discoverPage?.profile?.status, let status = VenueStatus(rawValue: raw) {
+            return status
+        }
+        if category == .lore { return .historical }
+        if old == true { return .unconfirmed }
+        return .open
+    }
+
+    var statusNote: String? { discoverPage?.profile?.statusNote }
+
+    func metres(to other: Spot) -> Double {
+        let lat1 = lat * .pi / 180
+        let lat2 = other.lat * .pi / 180
+        let dLat = lat2 - lat1
+        let dLon = (other.lon - lon) * .pi / 180
+        let a = sin(dLat / 2) * sin(dLat / 2) + cos(lat1) * cos(lat2) * sin(dLon / 2) * sin(dLon / 2)
+        return 6_371_000 * 2 * atan2(sqrt(a), sqrt(1 - a))
+    }
+
+    func walkLabel(to other: Spot) -> String {
+        let metres = metres(to: other)
+        if metres < 1000 { return "\(Int(metres.rounded())) m" }
+        return String(format: "%.1f km", metres / 1000)
+    }
+
+    /// Radio picks by artists who have played here, with the line that says when.
+    var heardHere: [RadioPick] {
+        Content.shared.radio.enumerated().compactMap { index, release in
+            release.heard?.first { $0.spot == id }.map { RadioPick(index: index, release: release, note: $0.note) }
+        }
+    }
+
+    /// Recurring events that happen here.
+    var regulars: [QuestEvent] { Content.shared.events.filter { $0.spot == id } }
+
+    static func find(_ id: String?) -> Spot? {
+        guard let id else { return nil }
+        return Content.shared.spots.first { $0.id == id }
+    }
+
+    var neighbours: [Spot] {
+        Content.shared.spots
+            .filter { $0.id != id }
+            .sorted { metres(to: $0) < metres(to: $1) }
+            .prefix(3)
+            .map { $0 }
+    }
+}
+
+/// How a place sits in the district today. Closed and historical spots keep their pages.
+enum VenueStatus: String {
+    case open
+    case temporarilyClosed = "temporarily_closed"
+    case closed
+    case historical
+    case unconfirmed
+
+    var label: String {
+        switch self {
+        case .open: return "Open"
+        case .temporarilyClosed: return "Temporarily closed"
+        case .closed: return "Permanently closed"
+        case .historical: return "Historical"
+        case .unconfirmed: return "Status unconfirmed"
+        }
+    }
 }
 
 struct QuestEvent: Decodable, Identifiable {
@@ -71,15 +140,33 @@ struct ArchivePhoto: Decodable, Identifiable {
 }
 
 struct Release: Decodable, Identifiable {
+    /// A district venue where the artist has played, and a sourced line about it.
+    struct Heard: Decodable {
+        let spot: String
+        let note: String
+        let source: String?
+    }
+
     let artist: String
     let release: String
     let meta: String
     let color: String
     let url: String
     let player: String
+    let heard: [Heard]?
 
     var id: String { player }
+    var venues: [Spot] { (heard ?? []).compactMap { Spot.find($0.spot) } }
     var link: URL { URL(string: url)! }
+}
+
+/// A radio release with its place in the playlist, for playing it from elsewhere in the app.
+struct RadioPick: Identifiable {
+    let index: Int
+    let release: Release
+    let note: String
+
+    var id: String { release.id }
 }
 
 struct Content: Decodable {

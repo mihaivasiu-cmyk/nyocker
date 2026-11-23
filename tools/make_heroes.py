@@ -58,6 +58,7 @@ CARDS = {
     "kupsus": ("Ari Kupsus", "BRÓDY SÁNDOR UTCA 23/B", "GALÉRIA", "Crimson Text:italic 700", "picture", "art"),
     "cozy": ("cozy", "VAS UTCA", "STUDIO & CAFÉ", "Poppins:600", "stamp", "art"),
     "kazan": ("KAZÁN", "ORCZY ÚT 46-48", "KÖZÖSSÉGI HÁZ", "Anton:400", "stripes", "art"),
+    "turbina": ("TURBINA", "VAJDAHUNYAD UTCA 4", "KULTURÁLIS KÖZPONT", "Anton:400", "stripes", "club"),
     "kv": ("kv", "VAS UTCA & KŐFARAGÓ UTCA", "THE COFFEE SHOP", "Inter:900", "plain", "eat"),
     "anton": ("Anton", "BRÓDY SÁNDOR UTCA 23/A", "COFFEE & BAKERY", "Lora:700", "label", "eat"),
     "csarnok": ("Vásárcsarnok", "RÁKÓCZI TÉR · 1897", "MARKET HALL", "Cardo:700", "arch", "eat"),

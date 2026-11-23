@@ -376,7 +376,19 @@
    "player": "album=1053993976",
    "release": "Schengen Shuffle",
    "url": "https://hethatclub.bandcamp.com/album/schengen-shuffle",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "heard": [
+    {
+     "spot": "golya",
+     "note": "Among the first acts booked when Gólya reopened on Orczy út, September 2019.",
+     "source": "We Love Budapest"
+    },
+    {
+     "spot": "turbina",
+     "note": "Shared a Turbina bill with Nasip Kısmet, June 2023.",
+     "source": "Telekom Spots"
+    }
+   ]
   },
   {
    "artist": "Decolonize Your Mind Society",
@@ -385,7 +397,14 @@
    "player": "album=3484831750",
    "release": "A Second Invitation To An Uninterrupted Katabatic Lens",
    "url": "https://decolonizeyourmind.bandcamp.com/album/a-second-invitation-to-an-uninterrupted-katabatic-lens",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "heard": [
+    {
+     "spot": "turbina",
+     "note": "Played Turbina, 3 October 2024.",
+     "source": "Telekom Spots"
+    }
+   ]
   },
   {
    "artist": "Zakhorov",
@@ -421,7 +440,14 @@
    "player": "album=4124888280",
    "release": "The Overstory",
    "url": "https://bluesun.bandcamp.com/album/the-overstory",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "heard": [
+    {
+     "spot": "lumen",
+     "note": "Played Lumen, 21 October 2023.",
+     "source": "Telekom Spots"
+    }
+   ]
   },
   {
    "artist": "Jazzbois",
@@ -439,7 +465,19 @@
    "player": "album=547285191",
    "release": "Balkanouche",
    "url": "https://hethatclub.bandcamp.com/album/balkanouche",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "heard": [
+    {
+     "spot": "golya",
+     "note": "Among the first acts booked when Gólya reopened on Orczy út, September 2019.",
+     "source": "We Love Budapest"
+    },
+    {
+     "spot": "turbina",
+     "note": "Shared a Turbina bill with Nasip Kısmet, June 2023.",
+     "source": "Telekom Spots"
+    }
+   ]
   },
   {
    "artist": "Various artists",
@@ -461,7 +499,10 @@
    "id": "lumen",
    "lat": 47.492488,
    "lon": 19.067473,
-   "n": "Lumen"
+   "n": "Lumen",
+   "aliases": [
+    "Lumen"
+   ]
   },
   {
    "a": "Mikszáth Kálmán tér",
@@ -472,7 +513,11 @@
    "id": "kislumen",
    "lat": 47.490182,
    "lon": 19.066642,
-   "n": "Kis Lumen"
+   "n": "Kis Lumen",
+   "aliases": [
+    "Kis Lumen",
+    "KisLumen"
+   ]
   },
   {
    "a": "Bródy Sándor utca, start of the street",
@@ -483,7 +528,10 @@
    "id": "brody",
    "lat": 47.491974,
    "lon": 19.061685,
-   "n": "Bródy Italintézet"
+   "n": "Bródy Italintézet",
+   "aliases": [
+    "Bródy Italintézet"
+   ]
   },
   {
    "a": "Treffort Kert, ELTE",
@@ -494,7 +542,11 @@
    "id": "kk",
    "lat": 47.493407,
    "lon": 19.060745,
-   "n": "Könyvtár Klub"
+   "n": "Könyvtár Klub",
+   "aliases": [
+    "Könyvtár Klub",
+    "Treffort Kert"
+   ]
   },
   {
    "a": "Bacsó Béla utca 15",
@@ -505,7 +557,10 @@
    "id": "hintalo",
    "lat": 47.494834,
    "lon": 19.071812,
-   "n": "Hintaló Iszoda"
+   "n": "Hintaló Iszoda",
+   "aliases": [
+    "Hintaló Iszoda"
+   ]
   },
   {
    "a": "József körút",
@@ -516,7 +571,10 @@
    "lat": 47.493015,
    "lon": 19.07089,
    "n": "Krak'n Town",
-   "old": true
+   "old": true,
+   "aliases": [
+    "Krak'n Town"
+   ]
   },
   {
    "a": "Népszínház utca",
@@ -538,7 +596,10 @@
    "id": "susuka",
    "lat": 47.49348188502475,
    "lon": 19.07783126698837,
-   "n": "Susuka"
+   "n": "Susuka",
+   "aliases": [
+    "Susuka"
+   ]
   },
   {
    "a": "Alföldi utca 2",
@@ -549,7 +610,11 @@
    "id": "kerge",
    "lat": 47.494372,
    "lon": 19.079746,
-   "n": "Kerge Kulturklub"
+   "n": "Kerge Kulturklub",
+   "aliases": [
+    "Kerge Kulturklub",
+    "Kerge Egylet"
+   ]
   },
   {
    "a": "Orczy út 46-48",
@@ -560,7 +625,10 @@
    "id": "golya",
    "lat": 47.486632,
    "lon": 19.095021,
-   "n": "Gólya"
+   "n": "Gólya",
+   "aliases": [
+    "Gólya"
+   ]
   },
   {
    "a": "Auróra utca 11",
@@ -573,7 +641,10 @@
    "n": "R.I.P. Auróra",
    "old": true,
    "src": "We Love Budapest",
-   "when": "2014-2026"
+   "when": "2014-2026",
+   "aliases": [
+    "Auróra"
+   ]
   },
   {
    "a": "Corvin negyed",
@@ -584,7 +655,23 @@
    "id": "grund",
    "lat": 47.484862,
    "lon": 19.076042,
-   "n": "A Grund"
+   "n": "A Grund",
+   "aliases": [
+    "A Grund"
+   ]
+  },
+  {
+   "a": "Vajdahunyad utca 4",
+   "c": "club",
+   "d": "Underground culture complex since 2021: two concert halls, a gallery, a bistro and a courtyard pub. Shut in 2022 over late-night permits, back since March 2023.",
+   "discover": "turbina",
+   "id": "turbina",
+   "lat": 47.488867,
+   "lon": 19.073347,
+   "n": "Turbina",
+   "aliases": [
+    "Turbina"
+   ]
   },
   {
    "a": "Baross utca",
@@ -595,7 +682,11 @@
    "id": "fofoto",
    "lat": 47.489385,
    "lon": 19.068733,
-   "n": "Főfoto Café & Bar"
+   "n": "Főfoto Café & Bar",
+   "aliases": [
+    "Főfotó",
+    "Főfoto"
+   ]
   },
   {
    "a": "Baross utca 42",
@@ -607,7 +698,11 @@
    "lat": 47.489408,
    "lon": 19.068317,
    "n": "ISBN+",
-   "old": true
+   "old": true,
+   "aliases": [
+    "ISBN+",
+    "ISBN Books"
+   ]
   },
   {
    "a": "Bródy Sándor utca 23/b",
@@ -619,7 +714,11 @@
    "lat": 47.492916,
    "lon": 19.06799,
    "n": "Ari Kupsus Galéria",
-   "old": true
+   "old": true,
+   "aliases": [
+    "Ari Kupsus",
+    "Kupsus Galéria"
+   ]
   },
   {
    "a": "Vas utca",
@@ -629,7 +728,10 @@
    "id": "cozy",
    "lat": 47.4956861,
    "lon": 19.0657393,
-   "n": "Cozy Studio & Café"
+   "n": "Cozy Studio & Café",
+   "aliases": [
+    "Cozy Studio"
+   ]
   },
   {
    "a": "József körút 70",
@@ -640,7 +742,11 @@
    "id": "museum",
    "lat": 47.487386,
    "lon": 19.070639,
-   "n": "Józsefvárosi Múzeum"
+   "n": "Józsefvárosi Múzeum",
+   "aliases": [
+    "Józsefvárosi Múzeum",
+    "Józsefváros Museum"
+   ]
   },
   {
    "a": "Orczy út 46-48",
@@ -651,7 +757,11 @@
    "id": "kazan",
    "lat": 47.48635,
    "lon": 19.09545,
-   "n": "Kazán Közösségi Ház"
+   "n": "Kazán Közösségi Ház",
+   "aliases": [
+    "Kazán Közösségi Ház",
+    "Kazán Community House"
+   ]
   },
   {
    "a": "Kőfaragó utca and Vas utca",
@@ -672,7 +782,10 @@
    "id": "apricot",
    "lat": 47.492762,
    "lon": 19.066672,
-   "n": "Apricot Coffee"
+   "n": "Apricot Coffee",
+   "aliases": [
+    "Apricot Coffee"
+   ]
   },
   {
    "a": "Bródy Sándor utca, near Gutenberg tér",
@@ -682,7 +795,10 @@
    "id": "anton",
    "lat": 47.492848,
    "lon": 19.066142,
-   "n": "Anton Coffee & Bakery"
+   "n": "Anton Coffee & Bakery",
+   "aliases": [
+    "Anton Coffee"
+   ]
   },
   {
    "a": "Mikszáth Kálmán tér",
@@ -693,7 +809,10 @@
    "id": "fecske",
    "lat": 47.48985,
    "lon": 19.0668,
-   "n": "Fecske"
+   "n": "Fecske",
+   "aliases": [
+    "Fecske Presszó"
+   ]
   },
   {
    "a": "Rákóczi tér 7-9",
@@ -703,7 +822,13 @@
    "id": "csarnok",
    "lat": 47.4911,
    "lon": 19.0727,
-   "n": "Rákóczi téri vásárcsarnok"
+   "n": "Rákóczi téri vásárcsarnok",
+   "aliases": [
+    "Rákóczi téri vásárcsarnok",
+    "Rákóczi téri csarnok",
+    "Rákóczi téri piac",
+    "Rákóczi Square Market"
+   ]
   },
   {
    "a": "Kőbányai út, Ganz-MÁVAG side",
@@ -713,7 +838,10 @@
    "id": "kiskina",
    "lat": 47.488782,
    "lon": 19.094206,
-   "n": "Kiskína"
+   "n": "Kiskína",
+   "aliases": [
+    "Kiskína"
+   ]
   },
   {
    "a": "József körút 74",
@@ -724,7 +852,10 @@
    "lat": 47.48713,
    "lon": 19.070608,
    "n": "Humana Vintage",
-   "old": true
+   "old": true,
+   "aliases": [
+    "Humana Vintage"
+   ]
   },
   {
    "a": "Práter utca 9",
@@ -780,7 +911,14 @@
    "id": "teleki",
    "lat": 47.49405418967085,
    "lon": 19.083482854733568,
-   "n": "Teleki téri piac + Zsibi"
+   "n": "Teleki téri piac + Zsibi",
+   "aliases": [
+    "Teleki tér",
+    "Teleki téri",
+    "Teleki László tér",
+    "Teleki Square",
+    "Zsibi"
+   ]
   },
   {
    "a": "Szabó Ervin tér 1",
@@ -791,7 +929,13 @@
    "id": "szabo",
    "lat": 47.489411,
    "lon": 19.064459,
-   "n": "Szabó Ervin Library"
+   "n": "Szabó Ervin Library",
+   "aliases": [
+    "Szabó Ervin Könyvtár",
+    "Szabó Ervin tér",
+    "Szabó Ervin Library",
+    "Központi Könyvtár"
+   ]
   },
   {
    "a": "Horváth Mihály tér",
@@ -801,7 +945,10 @@
    "id": "horvath",
    "lat": 47.48917013430398,
    "lon": 19.07540049872087,
-   "n": "Horváth Mihály tér"
+   "n": "Horváth Mihály tér",
+   "aliases": [
+    "Horváth Mihály tér"
+   ]
   },
   {
    "a": "Mátyás tér",
@@ -811,7 +958,10 @@
    "id": "matyas",
    "lat": 47.4922,
    "lon": 19.0785,
-   "n": "Mátyás tér"
+   "n": "Mátyás tér",
+   "aliases": [
+    "Mátyás tér"
+   ]
   },
   {
    "a": "Illés utca",
@@ -822,7 +972,11 @@
    "id": "fuvesz",
    "lat": 47.4839691,
    "lon": 19.0852741,
-   "n": "Füvészkert"
+   "n": "Füvészkert",
+   "aliases": [
+    "Füvészkert",
+    "ELTE Botanical Garden"
+   ]
   },
   {
    "a": "Fiumei út",
@@ -832,7 +986,14 @@
    "id": "kerepesi",
    "lat": 47.495985,
    "lon": 19.084234,
-   "n": "Fiumei úti sírkert"
+   "n": "Fiumei úti sírkert",
+   "aliases": [
+    "Fiumei úti sírkert",
+    "Fiumei úti temető",
+    "Fiumei Road Cemetery",
+    "Kerepesi temető",
+    "Kerepesi Cemetery"
+   ]
   },
   {
    "a": "Karácsony Sándor utca",
@@ -880,7 +1041,10 @@
    "lon": 19.069,
    "n": "R.I.P. Corvin Club",
    "src": "Wikipedia HU, We Love Budapest",
-   "when": "2007-2018"
+   "when": "2007-2018",
+   "aliases": [
+    "Corvin Club"
+   ]
   },
   {
    "a": "Blaha Lujza tér",
@@ -892,7 +1056,11 @@
    "lon": 19.0704158,
    "n": "Blaha Speedrun: 505 Days",
    "src": "BKK, Telex",
-   "when": "10 DEC 2022"
+   "when": "10 DEC 2022",
+   "aliases": [
+    "Blaha Lujza tér",
+    "Blaha"
+   ]
   },
   {
    "a": "Bókay János utca",
@@ -928,7 +1096,11 @@
    "lon": 19.0837,
    "n": "Keleti, September 2015",
    "src": "Euronews, Middle East Eye",
-   "when": "4 SEPT 2015"
+   "when": "4 SEPT 2015",
+   "aliases": [
+    "Keleti pályaudvar",
+    "Keleti Railway Station"
+   ]
   }
  ]
 }

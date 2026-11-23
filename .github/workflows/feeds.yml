@@ -22,7 +22,9 @@ jobs:
           python-version: "3.12"
       - name: Test
         working-directory: pipeline
-        run: python -m unittest test_collect test_collect_events
+        run: python -m unittest test_collect test_collect_events test_places
+      - name: Check content
+        run: python tools/check_content.py
       - name: Collect news
         run: python pipeline/collect.py
       - name: Collect events

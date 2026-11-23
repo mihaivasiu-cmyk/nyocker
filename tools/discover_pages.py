@@ -2,6 +2,9 @@
 
 Facts were checked against the sources named on each page in November 2026.
 Edit the text here, then run: python3 tools/discover_pages.py
+
+Visitor facts (profile, verifiedAt) and later research live in tools/venue_updates.json.
+Each key there replaces the same key on the generated page, so a rerun never drops them.
 """
 import json
 from pathlib import Path
@@ -156,6 +159,13 @@ pages["grund"] = page("club", "NAGY TEMPLOM UTCA 30 · CORVIN", "A Grund", "A hu
      "Hosts the Grund Piac producers' and craft market."],
     [link("About the market", f"{WLB}/cikk/2023/3/23/gasztro-shopping-grund-termeloi-kezmuves-piac")],
     "We Love Budapest, Budapest by Locals")
+pages["turbina"] = page("club", "VAJDAHUNYAD UTCA 4", "Turbina", "Concert halls, gallery, courtyard pub",
+    "A multi-room underground culture complex that opened in autumn 2021, a few minutes' walk from Harminckettesek tere.",
+    ["Two concert halls, a two-room gallery, a bistro and a pub in the inner courtyard.",
+     "It closed in summer 2022 while its late-night permits were argued over, and reopened in March 2023.",
+     "Hét Hat Club and Decolonize Your Mind Society have both played here. Both are on Rádió Nyócker."],
+    [link("Website & programme", "https://turbinabudapest.hu/"), link("Read more", f"{WLB}/hely/turbina/")],
+    "Turbina (official), We Love Budapest, Telekom Spots")
 
 # Art
 pages["fofoto"] = page("art", "BAROSS UTCA · ABOVE FECSKE", "Főfoto", "Café, gallery, lab and photo shop",
@@ -426,6 +436,8 @@ STYLES = {
     # Clubs
     "golya": S("#F2EEE6", "#111111", "#FFFFFF", "#111111", "#E10600", "#E10600", "golya", "#FFFFFF", "circle",
                font="default", caps=True, corner=0, shadow="hard", frame=False, pattern="stripes", ornament="★", tilt=-2),
+    "turbina": S("#141414", "#F2F2F2", "#F2F2F2", "#141414", "#3DDC97", "#1F8A5B",
+                 font="default", caps=True, corner=0, shadow="hard", frame=False, pattern="stripes", ornament="▲", tilt=-1),
     "grund": S("#121212", "#FFE9A8", "#FFF6DA", "#1A1A1A", "#F5C542", "#8A6510", "grund", "#F5C542", "circle",
                font="default", caps=False, corner=10, shadow="soft", frame=False, pattern="dots", ornament="✺", tilt=-1),
     # Art
@@ -593,5 +605,17 @@ assert not extra, f"page without a spot: {extra}"
 missing_style = pages.keys() - STYLES.keys() - {"kerge"}
 assert not missing_style, f"no style for {missing_style}"
 (root / "pipeline/logos.json").write_text(json.dumps(LOGO_SOURCES, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+# Later research (tools/venue_updates.json): profile, verifiedAt and sources replace the
+# generated value; lines and links are added after the generated ones, so the page keeps both.
+updates = json.loads((root / "tools/venue_updates.json").read_text(encoding="utf-8"))
+unknown = updates.keys() - pages.keys()
+assert not unknown, f"update for a page that doesn't exist: {unknown}"
+for key, fields in updates.items():
+    for name, value in fields.items():
+        if name in ("lines", "links"):
+            have = pages[key].setdefault(name, [])
+            have += [item for item in value if item not in have]
+        else:
+            pages[key][name] = value
 (root / "Nyocker/discover.json").write_text(json.dumps(pages, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 print(f"wrote {len(pages)} pages")

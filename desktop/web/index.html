@@ -38,6 +38,12 @@
   <section class="screen scroll" id="screen-news" hidden></section>
   <section class="screen scroll" id="screen-radio" hidden></section>
 
+  <!-- The radio player lives outside the screens, so switching tabs never stops the music. -->
+  <div class="dock" id="dock" hidden>
+    <div class="dock-bar" id="dockbar"></div>
+    <iframe id="dockframe" title="Bandcamp player" src="about:blank" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+
   <nav class="tabbar" id="tabbar">
     <button data-tab="map" class="on"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 2.2 6 2v11.6l-6-2V6.2Z"/></svg>Map</button>
     <button data-tab="events"><svg viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3V2Zm12 7H5v10h14V9Z"/></svg>Events</button>

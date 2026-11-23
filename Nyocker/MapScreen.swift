@@ -5,6 +5,8 @@ import SwiftUI
 struct MapScreen: View {
     @EnvironmentObject private var progress: Progress
     @EnvironmentObject private var eventFeed: EventStore
+    @EnvironmentObject private var station: RadioStation
+    @EnvironmentObject private var news: NewsStore
     @Environment(\.theme) private var theme
     @Binding var selected: Spot?
     @State private var filter: Category?
@@ -46,9 +48,11 @@ struct MapScreen: View {
                 SpotCard(spot: spot, close: { selected = nil }, directions: { walk(to: spot) },
                          discover: spot.discoverPage == nil ? nil : { discovering = spot },
                          events: { openEvents(spot) })
+                    .padding(.bottom, dockSpace)
                     .transition(.move(edge: .bottom))
             } else if let trip {
                 RouteBar(trip: trip, end: { self.trip = nil }, open: { openInMaps(trip.spot) })
+                    .padding(.bottom, dockSpace)
                     .transition(.move(edge: .bottom))
             } else {
                 HStack {
@@ -61,6 +65,7 @@ struct MapScreen: View {
                     }
                 }
                 .padding(14)
+                .padding(.bottom, dockSpace)
             }
         }
         .animation(.easeOut(duration: 0.22), value: selected?.id)
@@ -70,6 +75,8 @@ struct MapScreen: View {
             guard let spot else { return }
             if let filter, filter != spot.category { self.filter = nil }
             focus = MapFocus(token: focus.token + 1, spot: spot)
+            // A pin opens the venue page, not only the short card underneath.
+            if spot.discoverPage != nil { discovering = spot }
         }
         .sheet(item: $events) { WebPage(url: $0).ignoresSafeArea() }
         .sheet(item: $spotEvents) { spot in
@@ -77,13 +84,21 @@ struct MapScreen: View {
         }
         .sheet(item: $discovering) { spot in
             if let page = spot.discoverPage {
-                DiscoverScreen(page: page, spot: spot) {
+                DiscoverScreen(page: page, spot: spot, nearby: spot.neighbours, directions: {
                     discovering = nil
                     selected = nil
                     // Let the sheet finish closing before the map moves.
                     DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { walk(to: spot) }
-                }
-                .environmentObject(eventFeed).environment(\.theme, theme)
+                }, openSpot: { next in
+                    selected = next
+                    discovering = next
+                })
+                .id(spot.id)
+                // Passed on explicitly: iOS 15 sheets don't always inherit environment objects.
+                .environmentObject(eventFeed)
+                .environmentObject(news)
+                .environmentObject(station)
+                .environment(\.theme, theme)
             }
         }
         .sheet(isPresented: $showList) {
@@ -160,6 +175,9 @@ struct MapScreen: View {
         selected = nil
         focus = MapFocus(token: focus.token + 1, spot: nil)
     }
+
+    /// Room for the radio bar, which stays up while the map is open.
+    private var dockSpace: CGFloat { station.active && !station.expanded ? 72 : 0 }
 
     private func chip(_ title: String, dot: Color, on: Bool, action: @escaping () -> Void) -> some View {
         Button(action: action) {
@@ -538,13 +556,18 @@ struct SpotCard: View {
                         }
                         .padding(.bottom, 4)
                     }
+                    Text(spot.venueStatus.label.uppercased())
+                        .font(.caption2.weight(.heavy)).tracking(0.5)
+                        .foregroundStyle(Color.ink)
+                        .padding(.horizontal, 8).padding(.vertical, 4)
+                        .background(theme.accent, in: Capsule())
                     Text(spot.a).font(.subheadline).foregroundStyle(theme.link)
                     Text(spot.d).font(.system(.subheadline, design: .serif)).foregroundStyle(theme.text)
+                    if let note = spot.statusNote, spot.venueStatus != .open {
+                        Text(note).font(.footnote).foregroundStyle(theme.accent)
+                    }
                     if let src = spot.src {
                         Text("Source: \(src)").font(.footnote).foregroundStyle(theme.muted)
-                    }
-                    if spot.old == true {
-                        Text("Older intel. Confirm before going.").font(.footnote).foregroundStyle(theme.accent)
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -564,7 +587,7 @@ struct SpotCard: View {
             if discover != nil || events != nil {
                 HStack(spacing: 10) {
                     if let discover {
-                        Button(action: discover) { Label("Discover", systemImage: "sparkles") }
+                        Button(action: discover) { Label("Venue profile", systemImage: "sparkles") }
                             .buttonStyle(page.map { BrandButton(fill: Color(css: $0.colors.brick), ink: Color(css: $0.colors.text ?? $0.colors.paper)) }
                                 ?? BrandButton(fill: theme.raised, ink: theme.text))
                     }
@@ -592,6 +615,21 @@ struct SpotList: View {
     let spots: [Spot]
     let title: String
     let open: (Spot) -> Void
+    @State private var query = ""
+
+    private var shown: [Spot] {
+        let q = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !q.isEmpty else { return spots }
+        return spots.filter { spot in
+            let page = spot.discoverPage
+            return spot.n.localizedCaseInsensitiveContains(q)
+                || spot.a.localizedCaseInsensitiveContains(q)
+                || spot.d.localizedCaseInsensitiveContains(q)
+                || (page?.title.localizedCaseInsensitiveContains(q) ?? false)
+                || (page?.intro.text.localizedCaseInsensitiveContains(q) ?? false)
+                || (page?.subtitle.localizedCaseInsensitiveContains(q) ?? false)
+        }
+    }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -602,15 +640,24 @@ struct SpotList: View {
                     .frame(minWidth: 44, minHeight: 44)
             }
             .padding(.horizontal, 16).padding(.vertical, 6)
+            TextField("Search names, streets, stories", text: $query)
+                .textFieldStyle(.roundedBorder)
+                .padding(.horizontal, 16).padding(.bottom, 8)
+                .accessibilityLabel("Search spots")
             ScrollView {
                 LazyVStack(spacing: 8) {
-                    ForEach(spots) { spot in
+                    if shown.isEmpty {
+                        Text("Nothing matches that search.").font(.subheadline).foregroundStyle(theme.muted)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(.horizontal, 8).padding(.vertical, 12)
+                    }
+                    ForEach(shown) { spot in
                         Button { open(spot) } label: {
                             HStack(spacing: 12) {
                                 SpotPin(category: spot.category, found: false, icon: spot.icon)
                                 VStack(alignment: .leading, spacing: 1) {
                                     Text(spot.n).font(.body.weight(.semibold)).foregroundStyle(theme.text)
-                                    Text(spot.a).font(.footnote).foregroundStyle(theme.muted)
+                                    Text("\(spot.venueStatus.label) · \(spot.a)").font(.footnote).foregroundStyle(theme.muted)
                                 }
                                 .multilineTextAlignment(.leading)
                                 Spacer(minLength: 0)

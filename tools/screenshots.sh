@@ -17,8 +17,8 @@ DEVICE_TYPE=$(xcrun simctl list devicetypes | grep -oE 'com\.apple\.CoreSimulato
 RUNTIME=$(xcrun simctl list runtimes | grep -oE 'com\.apple\.CoreSimulator\.SimRuntime\.iOS-[0-9]+(-[0-9]+)*' | sort -V | tail -1)
 echo "▸ $DEVICE_TYPE on $RUNTIME"
 UDID=$(xcrun simctl create nyocker-shots "$DEVICE_TYPE" "$RUNTIME")
-trap 'xcrun simctl shutdown "$UDID" >/dev/null 2>&1 || true; xcrun simctl delete "$UDID" >/dev/null 2>&1 || true' EXIT
-echo "▸ Booting $UDID…"
+trap 'rc=$?; xcrun simctl shutdown "$UDID" >/dev/null 2>&1 || true; xcrun simctl delete "$UDID" >/dev/null 2>&1 || true; exit $rc' EXIT
+echo "▸ Booting ${UDID}…"
 xcrun simctl boot "$UDID"
 limit 300 xcrun simctl bootstatus "$UDID" || echo "  (bootstatus gave up; continuing — the build step waits for the simulator)"
 

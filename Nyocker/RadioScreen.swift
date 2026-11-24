@@ -20,25 +20,22 @@ final class RadioStation: ObservableObject {
         self.index = index
     }
 
-    /// Previous or next release. While playing, opens the player so Bandcamp's play button is one tap away.
+    /// Previous or next release. While playing, the next one starts by itself.
     func step(_ by: Int) {
         let order = queue.contains(index) ? queue : Array(releases.indices)
         guard let at = order.firstIndex(of: index) else { return }
         index = order[(at + by + order.count) % order.count]
-        if active { expanded = true }
     }
 
-    /// Back to the start of the current release.
+    /// Back to the start of the track that's playing.
     func rewind() {
-        take += 1
-        if active { expanded = true } else { play(index) }
+        if active { take += 1 } else { play(index) }
     }
 
     func play(_ index: Int, in queue: [Int]? = nil) {
         if let queue { self.queue = queue }
         self.index = index
         active = true
-        expanded = true
     }
 
     func stop() {
@@ -531,13 +528,12 @@ struct WebPage: UIViewControllerRepresentable {
 }
 
 
-/// Bandcamp's official iframe player. Audio stays on Bandcamp; Nyócker does not copy it.
+/// Bandcamp's official embedded player, loaded as its own page so Nyócker can press its play button:
+/// music starts as soon as you tap Play. Audio stays on Bandcamp; Nyócker does not copy it.
 struct BandcampEmbeddedPlayer: UIViewRepresentable {
     let release: Release
-    /// A new take reloads the same release, which starts it from the top.
+    /// A new take starts the current track again from the top.
     var take = 0
-
-    private var loadKey: String { "\(release.player)#\(take)" }
 
     func makeCoordinator() -> Coordinator { Coordinator() }
 
@@ -547,60 +543,87 @@ struct BandcampEmbeddedPlayer: UIViewRepresentable {
         configuration.mediaTypesRequiringUserActionForPlayback = []
         // Keep Bandcamp cookies and storage in memory only, never on disk between sessions.
         configuration.websiteDataStore = .nonPersistent()
+        configuration.userContentController.addUserScript(
+            WKUserScript(source: Self.watchAudio, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         let webView = WKWebView(frame: .zero, configuration: configuration)
         webView.isOpaque = false
         webView.backgroundColor = UIColor(red: 16/255, green: 14/255, blue: 38/255, alpha: 1)
         webView.scrollView.backgroundColor = webView.backgroundColor
-        webView.scrollView.isScrollEnabled = true
-        context.coordinator.loaded = loadKey
-        webView.loadHTMLString(embedHTML, baseURL: URL(string: "https://bandcamp.com"))
+        webView.navigationDelegate = context.coordinator
+        webView.uiDelegate = context.coordinator
+        context.coordinator.load(release, take: take, in: webView)
         return webView
     }
 
     func updateUIView(_ webView: WKWebView, context: Context) {
-        guard context.coordinator.loaded != loadKey else { return }
-        context.coordinator.loaded = loadKey
-        webView.loadHTMLString(embedHTML, baseURL: URL(string: "https://bandcamp.com"))
+        let coordinator = context.coordinator
+        if coordinator.player != release.player {
+            coordinator.load(release, take: take, in: webView)
+        } else if coordinator.take != take {
+            coordinator.take = take
+            webView.evaluateJavaScript(Self.restart)
+        }
     }
 
-    final class Coordinator {
-        var loaded: String?
+    static func embedURL(_ release: Release) -> URL? {
+        guard release.player.range(of: #"^(track|album)=[0-9]+$"#, options: .regularExpression) != nil else { return nil }
+        return URL(string: "https://bandcamp.com/EmbeddedPlayer/\(release.player)/size=large/bgcol=100e26/linkcol=ffd23f/tracklist=true/transparent=true/")
     }
 
-    private var embedHTML: String {
-        let validPlayer = release.player.range(
-            of: #"^(track|album)=[0-9]+$"#,
-            options: .regularExpression
-        ) != nil
+    /// Remembers the audio element the player starts, so Nyócker knows whether it is playing.
+    private static let watchAudio = """
+    (function(){var p=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){window.__nyAudio=this;return p.apply(this,arguments);};})();
+    """
 
-        guard validPlayer else {
-            return """
-            <!doctype html><html><body style="background:#100e26;color:white;font:16px -apple-system;padding:24px">
-            This Bandcamp release has an invalid player identifier.
-            </body></html>
-            """
+    /// Presses Bandcamp's play button once the player is ready. Stops trying as soon as audio has started,
+    /// so it never presses twice and pauses the record.
+    fileprivate static let start = """
+    (function(){var tries=0;function go(){if(window.__nyAudio)return;var b=document.getElementById('big_play_button');if(b)b.click();if(++tries<8)setTimeout(go,600);}go();})();
+    """
+
+    private static let restart = """
+    (function(){var a=window.__nyAudio;if(a){a.currentTime=0;a.play();}else{var b=document.getElementById('big_play_button');if(b)b.click();}})();
+    """
+
+    final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate {
+        var player: String?
+        var take = 0
+
+        func load(_ release: Release, take: Int, in webView: WKWebView) {
+            player = release.player
+            self.take = take
+            if let url = BandcampEmbeddedPlayer.embedURL(release) {
+                webView.load(URLRequest(url: url))
+            } else {
+                webView.loadHTMLString("""
+                <!doctype html><html><body style="background:#100e26;color:white;font:16px -apple-system;padding:24px">
+                This Bandcamp release has an invalid player identifier.
+                </body></html>
+                """, baseURL: nil)
+            }
         }
 
-        let src = "https://bandcamp.com/EmbeddedPlayer/\(release.player)/size=large/bgcol=100e26/linkcol=ffd23f/tracklist=true/transparent=true/"
-        return """
-        <!doctype html>
-        <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
-        <style>
-          html,body{margin:0;padding:0;background:#100e26}
-          iframe{display:block;border:0;width:100%;height:520px;max-width:100%}
-        </style></head>
-        <body>
-          <iframe title="\(escapeHTML(release.artist)) — \(escapeHTML(release.release))"
-            src="\(src)" seamless
-            allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
-        </body></html>
-        """
-    }
+        func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+            webView.evaluateJavaScript(BandcampEmbeddedPlayer.start)
+        }
 
-    private func escapeHTML(_ value: String) -> String {
-        value.replacingOccurrences(of: "&", with: "&amp;")
-            .replacingOccurrences(of: "\"", with: "&quot;")
-            .replacingOccurrences(of: "<", with: "&lt;")
-            .replacingOccurrences(of: ">", with: "&gt;")
+        /// The player page itself stays here; its links (buy, artist, share) open in Safari.
+        func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
+                     decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
+            guard let url = action.request.url else { return decisionHandler(.cancel) }
+            let isPlayer = url.host == "bandcamp.com" && url.path.hasPrefix("/EmbeddedPlayer/")
+            if action.targetFrame?.isMainFrame == false || isPlayer || url.scheme == "about" {
+                decisionHandler(.allow)
+            } else {
+                if url.scheme == "https" { UIApplication.shared.open(url) }
+                decisionHandler(.cancel)
+            }
+        }
+
+        func webView(_ webView: WKWebView, createWebViewWith configuration: WKWebViewConfiguration,
+                     for action: WKNavigationAction, windowFeatures: WKWindowFeatures) -> WKWebView? {
+            if let url = action.request.url, url.scheme == "https" { UIApplication.shared.open(url) }
+            return nil
+        }
     }
 }

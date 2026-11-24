@@ -1,4 +1,5 @@
 import SwiftUI
+import UserNotifications
 
 struct LiveEvent: Codable, Identifiable {
     let id: String
@@ -180,6 +181,8 @@ struct AgendaRow: View {
     @EnvironmentObject private var progress: Progress
     @Environment(\.theme) private var theme
     @State private var reading: URL?
+    /// What "I'm in" just set up, shown under the buttons.
+    @State private var reminder: String?
     let event: LiveEvent
     let today: Bool
     let showOnMap: (Spot) -> Void
@@ -231,11 +234,18 @@ struct AgendaRow: View {
             HStack(spacing: 10) {
                 Button(progress.going.contains(event.id) ? "You're in" : "I'm in") {
                     progress.toggle(event.id, in: \.going)
+                    let going = progress.going.contains(event.id)
+                    Task { reminder = going ? await EventReminders.set(for: event) : await EventReminders.cancel(for: event) }
                 }
                 .buttonStyle(PrimaryButton(fill: progress.going.contains(event.id) ? .mint : nil))
                 if let link = event.url {
                     Button("Event page") { reading = link }.buttonStyle(OutlineButton())
                 }
+            }
+            if let reminder {
+                Label(reminder, systemImage: "bell")
+                    .font(.footnote).foregroundStyle(theme.muted)
+                    .fixedSize(horizontal: false, vertical: true)
             }
         }
         .padding(14)
@@ -441,5 +451,63 @@ struct SpotEventsSheet: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(16)
         .background(card, in: RoundedRectangle(cornerRadius: corner, style: .continuous))
+    }
+}
+
+/// "I'm in" on a dated event: one reminder a day on each of the three days before it, at 10:00 Budapest time.
+/// Days already past are skipped, so saying yes two days out gives two reminders. Local to the phone.
+enum EventReminders {
+    private static let days = [3, 2, 1]
+    private static let hour = 10
+
+    private static var calendar: Calendar {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: "Europe/Budapest") ?? .current
+        return calendar
+    }
+
+    private static func id(_ event: LiveEvent, _ day: Int) -> String { "going-\(event.id)-\(day)" }
+
+    private static let weekday: DateFormatter = {
+        let format = DateFormatter()
+        format.locale = Locale(identifier: "en_GB")
+        format.timeZone = TimeZone(identifier: "Europe/Budapest")
+        format.dateFormat = "EEE"
+        return format
+    }()
+
+    /// Schedules the reminders and says, in a line, what was set up.
+    static func set(for event: LiveEvent) async -> String? {
+        guard let start = event.date else { return nil }
+        let center = UNUserNotificationCenter.current()
+        let allowed = (try? await center.requestAuthorization(options: [.alert, .sound])) ?? false
+        guard allowed else { return "Notifications are off for Nyócker. Turn them on in Settings to get reminders." }
+
+        let eventDay = calendar.startOfDay(for: start)
+        var fireDays: [Date] = []
+        for before in days {
+            guard let day = calendar.date(byAdding: .day, value: -before, to: eventDay),
+                  let fire = calendar.date(bySettingHour: hour, minute: 0, second: 0, of: day),
+                  fire > Date() else { continue }
+            let content = UNMutableNotificationContent()
+            content.title = before == 1 ? "Tomorrow: \(event.title)" : "In \(before) days: \(event.title)"
+            content.body = "\(event.venue) · \(event.when)"
+            content.sound = .default
+            let parts = calendar.dateComponents(in: calendar.timeZone, from: fire)
+            let trigger = UNCalendarNotificationTrigger(
+                dateMatching: DateComponents(timeZone: calendar.timeZone, year: parts.year, month: parts.month,
+                                             day: parts.day, hour: parts.hour, minute: parts.minute),
+                repeats: false)
+            try? await center.add(UNNotificationRequest(identifier: id(event, before), content: content, trigger: trigger))
+            fireDays.append(fire)
+        }
+        if fireDays.isEmpty { return "It's too close for a reminder. See you there." }
+        let names = fireDays.map(weekday.string(from:)).joined(separator: ", ")
+        return "Reminder\(fireDays.count == 1 ? "" : "s") on \(names) at 10:00."
+    }
+
+    static func cancel(for event: LiveEvent) async -> String? {
+        UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: days.map { id(event, $0) })
+        return nil
     }
 }

@@ -48,11 +48,9 @@ struct MapScreen: View {
                 SpotCard(spot: spot, close: { selected = nil }, directions: { walk(to: spot) },
                          discover: spot.discoverPage == nil ? nil : { discovering = spot },
                          events: { openEvents(spot) })
-                    .padding(.bottom, dockSpace)
                     .transition(.move(edge: .bottom))
             } else if let trip {
                 RouteBar(trip: trip, end: { self.trip = nil }, open: { openInMaps(trip.spot) })
-                    .padding(.bottom, dockSpace)
                     .transition(.move(edge: .bottom))
             } else {
                 HStack {
@@ -65,7 +63,6 @@ struct MapScreen: View {
                     }
                 }
                 .padding(14)
-                .padding(.bottom, dockSpace)
             }
         }
         .animation(.easeOut(duration: 0.22), value: selected?.id)
@@ -177,7 +174,6 @@ struct MapScreen: View {
     }
 
     /// Room for the radio bar, which stays up while the map is open.
-    private var dockSpace: CGFloat { station.active && !station.expanded ? 72 : 0 }
 
     private func chip(_ title: String, dot: Color, on: Bool, action: @escaping () -> Void) -> some View {
         Button(action: action) {

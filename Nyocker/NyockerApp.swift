@@ -63,18 +63,21 @@ struct RootView: View {
             ZStack(alignment: .bottom) {
                 TabView(selection: $tab) {
                     MapScreen(selected: $selected)
+                        .modifier(RadioDock.Inset())
                         .tabItem { Label("Map", systemImage: "map") }.tag(Tab.map)
                     EventsScreen(showOnMap: show)
+                        .modifier(RadioDock.Inset())
                         .tabItem { Label("Events", systemImage: "calendar") }.tag(Tab.events)
                     NewsScreen(showOnMap: show)
+                        .modifier(RadioDock.Inset())
                         .tabItem { Label("News", systemImage: "newspaper") }.tag(Tab.news)
                     RadioScreen(showOnMap: show)
+                        .modifier(RadioDock.Inset())
                         .tabItem { Label("Radio", systemImage: "radio") }.tag(Tab.radio)
                 }
-                if station.active {
-                    RadioDock(station: station)
-                        .padding(.bottom, station.expanded ? 49 : 49)
-                }
+                // Always on, just above the tab bar.
+                RadioDock(station: station)
+                    .padding(.bottom, 49)
             }
             .environmentObject(station)
         } else {

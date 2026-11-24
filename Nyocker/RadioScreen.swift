@@ -7,12 +7,26 @@ final class RadioStation: ObservableObject {
     @Published var index = 0
     @Published var active = false
     @Published var expanded = false
+    /// Goes up to load the same release again from its first track.
+    @Published private(set) var take = 0
     let releases = Content.shared.radio
 
     var now: Release { releases[index] }
 
     func show(_ index: Int) {
         self.index = index
+    }
+
+    /// Previous or next release. While playing, opens the player so Bandcamp's play button is one tap away.
+    func step(_ by: Int) {
+        index = (index + by + releases.count) % releases.count
+        if active { expanded = true }
+    }
+
+    /// Back to the start of the current release.
+    func rewind() {
+        take += 1
+        if active { expanded = true } else { play(index) }
     }
 
     func play(_ index: Int) {
@@ -117,9 +131,6 @@ struct RadioScreen: View {
             .padding(16)
         }
         .background(theme.bg.ignoresSafeArea())
-        .safeAreaInset(edge: .bottom) {
-            if station.active && !station.expanded { Color.clear.frame(height: 72) }
-        }
         .onAppear { spin = true }
     }
 
@@ -132,6 +143,7 @@ struct RadioScreen: View {
 struct RadioDock: View {
     @Environment(\.theme) private var theme
     @ObservedObject var station: RadioStation
+    @State private var spin = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -155,42 +167,102 @@ struct RadioDock: View {
                 .padding(.top, 8)
             }
 
-            // Kept in the hierarchy when the bar is collapsed, so the web view is not recreated.
-            BandcampEmbeddedPlayer(release: station.now)
-                .frame(maxWidth: .infinity)
-                .frame(height: station.expanded ? 460 : 1)
-                .opacity(station.expanded ? 1 : 0.01)
-                .accessibilityHidden(!station.expanded)
-                .allowsHitTesting(station.expanded)
-                .clipped()
-
-            if !station.expanded {
-                HStack(spacing: 12) {
-                    Circle().fill(Color(css: station.now.color)).frame(width: 36, height: 36)
-                        .overlay(Circle().stroke(Color.ink, lineWidth: 2))
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text(station.now.artist).font(.subheadline.weight(.bold)).foregroundStyle(theme.text).lineLimit(1)
-                        Text(station.now.release).font(.caption).foregroundStyle(theme.muted).lineLimit(1)
-                    }
-                    Spacer(minLength: 4)
-                    Button { station.expanded = true } label: {
-                        Text("Player").font(.system(size: 14, weight: .bold)).foregroundStyle(Color.ink)
-                            .padding(.horizontal, 12).frame(height: 36)
-                            .background(theme.fill, in: Capsule())
-                    }
-                    .accessibilityLabel("Open player")
-                    Button { station.stop() } label: {
-                        Image(systemName: "xmark").font(.system(size: 13, weight: .bold)).foregroundStyle(theme.text)
-                            .frame(width: 36, height: 36)
-                    }
-                    .accessibilityLabel("Stop radio")
-                }
-                .padding(.horizontal, 12)
-                .padding(.vertical, 8)
+            // Only while playing. Kept in the hierarchy when the bar is collapsed, so the web view is
+            // not recreated and the record keeps going.
+            if station.active {
+                BandcampEmbeddedPlayer(release: station.now, take: station.take)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: station.expanded ? 460 : 1)
+                    .opacity(station.expanded ? 1 : 0.01)
+                    .accessibilityHidden(!station.expanded)
+                    .allowsHitTesting(station.expanded)
+                    .clipped()
             }
+
+            if !station.expanded { bar }
         }
         .background(theme.surface.ignoresSafeArea(edges: .horizontal))
         .overlay(alignment: .top) { Rectangle().fill(theme.line.opacity(0.4)).frame(height: 0.5) }
+    }
+
+    /// Height of the collapsed bar, which screens keep clear at their bottom edge.
+    static let barHeight: CGFloat = 64
+
+    /// The always-on bar: what's on, then back, rewind, play or stop, and forward.
+    private var bar: some View {
+        HStack(spacing: 2) {
+            Button {
+                if station.active { station.expanded = true } else { station.play(station.index) }
+            } label: {
+                HStack(spacing: 10) {
+                    Vinyl(label: Color(css: station.now.color))
+                        .frame(width: 40, height: 40)
+                        .rotationEffect(.degrees(spin ? 360 : 0))
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(station.active ? "ON AIR" : "RÁDIÓ NYÓCKER")
+                            .font(.system(size: 9, weight: .bold, design: .monospaced)).tracking(1)
+                            .foregroundStyle(station.active ? theme.accent : theme.muted)
+                        Text(station.now.artist).font(.subheadline.weight(.bold)).foregroundStyle(theme.text).lineLimit(1)
+                        Text(station.now.release).font(.caption).foregroundStyle(theme.muted).lineLimit(1)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("\(station.now.artist), \(station.now.release)")
+            .accessibilityHint(station.active ? "Opens the player" : "Plays this release")
+
+            control("backward.end.fill", "Previous release") { station.step(-1) }
+            control("backward.fill", "Rewind to the start") { station.rewind() }
+            Button {
+                if station.active { station.stop() } else { station.play(station.index) }
+            } label: {
+                Image(systemName: station.active ? "stop.fill" : "play.fill")
+                    .font(.system(size: 17, weight: .bold))
+                    .foregroundStyle(Color.ink)
+                    .frame(width: 44, height: 44)
+                    .background(theme.fill, in: Circle())
+            }
+            .accessibilityLabel(station.active ? "Stop" : "Play")
+            control("forward.end.fill", "Next release") { station.step(1) }
+        }
+        .padding(.leading, 12).padding(.trailing, 8)
+        .frame(height: Self.barHeight)
+        .onAppear { updateSpin() }
+        .onChange(of: station.active) { _ in updateSpin() }
+    }
+
+    private func control(_ symbol: String, _ label: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol)
+                .font(.system(size: 15, weight: .semibold))
+                .foregroundStyle(theme.text)
+                .frame(width: 40, height: 44)
+        }
+        .accessibilityLabel(label)
+    }
+
+    /// The record turns while something is on, and stops where it is when the music stops.
+    private func updateSpin() {
+        if station.active {
+            withAnimation(.linear(duration: 4).repeatForever(autoreverses: false)) { spin = true }
+        } else {
+            withAnimation(.easeOut(duration: 0.3)) { spin = false }
+        }
+    }
+}
+
+extension RadioDock {
+    /// Keeps a screen's content clear of the always-on radio bar.
+    struct Inset: ViewModifier {
+        @EnvironmentObject private var station: RadioStation
+
+        func body(content: Self.Content) -> some View {
+            content.safeAreaInset(edge: .bottom) {
+                Color.clear.frame(height: station.expanded ? 0 : RadioDock.barHeight)
+            }
+        }
     }
 }
 
@@ -226,6 +298,10 @@ struct WebPage: UIViewControllerRepresentable {
 /// Bandcamp's official iframe player. Audio stays on Bandcamp; Nyócker does not copy it.
 struct BandcampEmbeddedPlayer: UIViewRepresentable {
     let release: Release
+    /// A new take reloads the same release, which starts it from the top.
+    var take = 0
+
+    private var loadKey: String { "\(release.player)#\(take)" }
 
     func makeCoordinator() -> Coordinator { Coordinator() }
 
@@ -240,14 +316,14 @@ struct BandcampEmbeddedPlayer: UIViewRepresentable {
         webView.backgroundColor = UIColor(red: 16/255, green: 14/255, blue: 38/255, alpha: 1)
         webView.scrollView.backgroundColor = webView.backgroundColor
         webView.scrollView.isScrollEnabled = true
-        context.coordinator.loaded = release.player
+        context.coordinator.loaded = loadKey
         webView.loadHTMLString(embedHTML, baseURL: URL(string: "https://bandcamp.com"))
         return webView
     }
 
     func updateUIView(_ webView: WKWebView, context: Context) {
-        guard context.coordinator.loaded != release.player else { return }
-        context.coordinator.loaded = release.player
+        guard context.coordinator.loaded != loadKey else { return }
+        context.coordinator.loaded = loadKey
         webView.loadHTMLString(embedHTML, baseURL: URL(string: "https://bandcamp.com"))
     }
 

@@ -1,7 +1,34 @@
 {
  "version": 1,
- "updated": "2026-11-23T21:36:04Z",
+ "updated": "2026-11-24T13:43:39Z",
  "items": [
+  {
+   "id": "94c3eaedb46f",
+   "title": "Christmas Teleki Zsibi Flea Market- Saturday 12 December",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/christmas-teleki-zsibi-flea-market-saturday-12-december/",
+   "date": "2026-11-24T09:50:20Z",
+   "spots": [
+    "teleki"
+   ]
+  },
+  {
+   "id": "c4456eb6aece",
+   "title": "Karácsonyi Teleki Zsibi- december 12. szombat",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/karacsonyi-teleki-zsibi-december-12-szombat/",
+   "date": "2026-11-24T09:00:29Z",
+   "spots": [
+    "teleki"
+   ]
+  },
+  {
+   "id": "e856a051fe00",
+   "title": "Épületbontás a Szigony utca 39. szám alatt 2026. november 23.-december 18.",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/kozteruleti-lezarasok/2026/11/epuletbontas-a-szigony-utca-39-szam-alatt-2026-november-23-december-18/",
+   "date": "2026-11-24T08:52:24Z"
+  },
   {
    "id": "dyms-final-invitation",
    "title": "Decolonize Your Mind Society closes its album trilogy with A Final Invitation To An Uncompromising Acrobatic Beam",
@@ -406,27 +433,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/teli-nyitvatartas-a-tolnai-kertben/",
    "date": "2026-11-06T17:04:12Z"
-  },
-  {
-   "id": "7ea45d74d175",
-   "title": "SÉTANAPLÓ 1956 – Járja végig az ‘56-os forradalom helyszíneit!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/setanaplo-1956-jarja-vegig-az-56-os-forradalom-helyszineit/",
-   "date": "2026-11-05T18:56:53Z"
-  },
-  {
-   "id": "d0b327d43f32",
-   "title": "Ki viszi tovább a legendás Öcsi étkezdét? A tulajdonos továbbadná a frissen sercegő panír és a közvetlen vendéglátás titkait",
-   "source": "Telex",
-   "url": "https://telex.hu/gasztro/2026/11/05/elado-az-ocsi-etkezde-tulajdonosa-segitene-tovabbvinni-a-vevonek",
-   "date": "2026-11-05T13:05:59Z"
-  },
-  {
-   "id": "c78df7a5fa0e",
-   "title": "Télen is vár a Dankó Klub!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/telen-is-var-a-danko-klub/",
-   "date": "2026-11-04T13:41:10Z"
   }
  ]
 }

@@ -154,8 +154,29 @@ struct Release: Decodable, Identifiable {
     let url: String
     let player: String
     let heard: [Heard]?
+    /// Who put the record out: a label name, or "Self-released".
+    let label: String?
+    let year: Int?
+    /// Bandcamp's cover id. The picture is loaded from Bandcamp, never copied into the app.
+    let art: String?
+    let tracks: [Track]?
+
+    struct Track: Decodable {
+        let title: String
+        let seconds: Int
+    }
 
     var id: String { player }
+    var labelName: String { label ?? "Self-released" }
+    /// The description without the year it starts with, now that the year has its own place.
+    var blurb: String { meta.replacingOccurrences(of: #"^\d{4}\.\s*"#, with: "", options: .regularExpression) }
+    var minutes: Int { (tracks ?? []).reduce(0) { $0 + $1.seconds } / 60 }
+
+    /// Bandcamp sizes: 9 is about 210 px for lists, 16 is 700 px for the album page.
+    func cover(_ size: Int) -> URL? {
+        guard let art, art.range(of: #"^a\d+$"#, options: .regularExpression) != nil else { return nil }
+        return URL(string: "https://f4.bcbits.com/img/\(art)_\(size).jpg")
+    }
     var venues: [Spot] { (heard ?? []).compactMap { Spot.find($0.spot) } }
     var link: URL { URL(string: url)! }
 }

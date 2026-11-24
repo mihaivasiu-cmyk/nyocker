@@ -362,16 +362,35 @@
  "radio": [
   {
    "artist": "Lego Lassi",
+   "art": "a1241791334",
    "color": "#4cc9f0",
+   "label": "Self-released",
    "meta": "2024. Budapest space jazz.",
    "player": "album=2399067455",
    "release": "Lego Lassi",
    "url": "https://legolassi.bandcamp.com/album/lego-lassi",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Konaho",
+     "seconds": 271
+    },
+    {
+     "title": "Adagio & Fugue",
+     "seconds": 517
+    },
+    {
+     "title": "Spiderfuck",
+     "seconds": 527
+    }
+   ],
+   "year": 2024
   },
   {
    "artist": "Hét Hat Club",
+   "art": "a1138909648",
    "color": "#ff7a59",
+   "label": "Self-released",
    "meta": "2019. Balkan dance party from street musicians who met in Budapest.",
    "player": "album=1053993976",
    "release": "Schengen Shuffle",
@@ -388,11 +407,64 @@
      "note": "Shared a Turbina bill with Nasip Kısmet, June 2023.",
      "source": "Telekom Spots"
     }
-   ]
+   ],
+   "tracks": [
+    {
+     "title": "A Gaztetön - (trad. from Szaszcsavas // Nintendo edit)",
+     "seconds": 225
+    },
+    {
+     "title": "Nu stiu ce-astepti de la mine - N. Guța ft. Csoori Panni",
+     "seconds": 301
+    },
+    {
+     "title": "Proclamation of the Gypster - Kjartan Code",
+     "seconds": 83
+    },
+    {
+     "title": "Gözyaşı “Tears”- Selim Sesler",
+     "seconds": 258
+    },
+    {
+     "title": "Mega Kolo",
+     "seconds": 322
+    },
+    {
+     "title": "MELON BOY",
+     "seconds": 195
+    },
+    {
+     "title": "Asta-i viața omului - N. Guța",
+     "seconds": 312
+    },
+    {
+     "title": "Gypo Drom - Traditionnal",
+     "seconds": 203
+    },
+    {
+     "title": "Binnaz - Ciguli",
+     "seconds": 212
+    },
+    {
+     "title": "Schengen Shuffle w/ Sukar san sukar - Kjartan/Trad.",
+     "seconds": 359
+    },
+    {
+     "title": "Gud for ett liv jeg har nå",
+     "seconds": 443
+    },
+    {
+     "title": "Butchi Butchi Mix.",
+     "seconds": 344
+    }
+   ],
+   "year": 2019
   },
   {
    "artist": "Decolonize Your Mind Society",
+   "art": "a3744399368",
    "color": "#ff5fa2",
+   "label": "Self-released",
    "meta": "2023. Microtonal psych jazz.",
    "player": "album=3484831750",
    "release": "A Second Invitation To An Uninterrupted Katabatic Lens",
@@ -404,38 +476,218 @@
      "note": "Played Turbina, 3 October 2024.",
      "source": "Telekom Spots"
     }
-   ]
+   ],
+   "tracks": [
+    {
+     "title": "Incantation",
+     "seconds": 200
+    },
+    {
+     "title": "Tender Light Bender",
+     "seconds": 370
+    },
+    {
+     "title": "A Down To Earth Katabatic Reversal",
+     "seconds": 222
+    },
+    {
+     "title": "Fifteen Hibiscus Petals Cover My Eyes",
+     "seconds": 315
+    },
+    {
+     "title": "How I Learnt To Fly In A Dove's Dream",
+     "seconds": 229
+    },
+    {
+     "title": "The Cockatoo Shaman Enters The Stage",
+     "seconds": 364
+    },
+    {
+     "title": "Cosmic Background Humanity",
+     "seconds": 274
+    },
+    {
+     "title": "Prelude",
+     "seconds": 145
+    },
+    {
+     "title": "Sensing Lensing",
+     "seconds": 337
+    },
+    {
+     "title": "Exploring The Rivers Of The Üglü Mountains",
+     "seconds": 299
+    }
+   ],
+   "year": 2023
   },
   {
    "artist": "Zakhorov",
+   "art": "a0908589198",
    "color": "#5be37d",
+   "label": "Self-released",
    "meta": "2025. Debut solo single from Budapest flautist Fanni Zahár.",
    "player": "track=2480828434",
    "release": "Catalin",
    "url": "https://zakhorov.bandcamp.com/track/catalin",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Catalin",
+     "seconds": 296
+    }
+   ],
+   "year": 2025
   },
   {
    "artist": "Jazzbois",
+   "art": "a2141480801",
    "color": "#ffd23f",
+   "label": "Self-released",
    "meta": "2024. Budapest trio where jam sessions meet hip-hop.",
    "player": "album=3361646642",
    "release": "Still Blunted",
    "url": "https://jazzbois.bandcamp.com/album/still-blunted",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "SHANGRI LA (feat Dom Beats)",
+     "seconds": 238
+    },
+    {
+     "title": "PADOS",
+     "seconds": 189
+    },
+    {
+     "title": "LAVA VALLEY",
+     "seconds": 102
+    },
+    {
+     "title": "CHROME (feat Dom Beats)",
+     "seconds": 282
+    },
+    {
+     "title": "DARKER THAN DISCO",
+     "seconds": 290
+    },
+    {
+     "title": "TOOHI",
+     "seconds": 150
+    },
+    {
+     "title": "ISSI",
+     "seconds": 251
+    },
+    {
+     "title": "CASPER (feat Dom Beats)",
+     "seconds": 212
+    },
+    {
+     "title": "MOKEP (feat Dom Beats)",
+     "seconds": 308
+    },
+    {
+     "title": "FLUTE THANG",
+     "seconds": 128
+    },
+    {
+     "title": "BUDAPEST PULL UP (feat Dom Beats)",
+     "seconds": 250
+    }
+   ],
+   "year": 2024
   },
   {
    "artist": "Zeitgeist Freedom Energy Exchange",
+   "art": "a2947931866",
    "color": "#f8b800",
+   "label": "Self-released",
    "meta": "2025. Broken beat and dub from London and Berlin, with keyboardist Szabolcs Bognár.",
    "player": "album=483183889",
    "release": "INSPIRE // RADICALISE",
    "url": "https://zeitgeistfreedomenergyexchange.bandcamp.com/album/inspire-radicalise",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Astras Theme",
+     "seconds": 278
+    },
+    {
+     "title": "Clearly Packing",
+     "seconds": 221
+    },
+    {
+     "title": "Inspire (draft)",
+     "seconds": 48
+    },
+    {
+     "title": "Celebrate Some Time",
+     "seconds": 391
+    },
+    {
+     "title": "Just One Bump",
+     "seconds": 252
+    },
+    {
+     "title": "Inspire (afterthought)",
+     "seconds": 44
+    },
+    {
+     "title": "Whos the Kid ?",
+     "seconds": 297
+    },
+    {
+     "title": "Radicalise",
+     "seconds": 53
+    },
+    {
+     "title": "Living in the Future",
+     "seconds": 300
+    },
+    {
+     "title": "Shine Your Light",
+     "seconds": 259
+    },
+    {
+     "title": "Cyberfunk",
+     "seconds": 205
+    },
+    {
+     "title": "Inspire (deluxe)",
+     "seconds": 41
+    },
+    {
+     "title": "Lifestyles of the Hip and the Crazy",
+     "seconds": 396
+    },
+    {
+     "title": "Radicalise (urself)",
+     "seconds": 33
+    },
+    {
+     "title": "Wavy",
+     "seconds": 282
+    },
+    {
+     "title": "Baby Its U",
+     "seconds": 224
+    },
+    {
+     "title": "Sylvester",
+     "seconds": 300
+    },
+    {
+     "title": "Midas Touch",
+     "seconds": 276
+    }
+   ],
+   "year": 2025
   },
   {
    "artist": "Sauropoda",
+   "art": "a1281805475",
    "color": "#4cc9f0",
+   "label": "Blue Sun",
    "meta": "2024. Second album, on Budapest label Blue Sun.",
    "player": "album=4124888280",
    "release": "The Overstory",
@@ -447,20 +699,82 @@
      "note": "Played Lumen, 21 October 2023.",
      "source": "Telekom Spots"
     }
-   ]
+   ],
+   "tracks": [
+    {
+     "title": "Parallel",
+     "seconds": 321
+    },
+    {
+     "title": "Charon",
+     "seconds": 347
+    },
+    {
+     "title": "Bugs In The Basement",
+     "seconds": 530
+    },
+    {
+     "title": "March Of Clowns",
+     "seconds": 416
+    },
+    {
+     "title": "Pastoral",
+     "seconds": 481
+    },
+    {
+     "title": "The Overstory",
+     "seconds": 225
+    }
+   ],
+   "year": 2024
   },
   {
    "artist": "Jazzbois",
+   "art": "a1253518441",
    "color": "#ffd23f",
+   "label": "Self-released",
    "meta": "2026. Recorded during the Montreal Jazz Festival.",
    "player": "album=65497198",
    "release": "Live in Montreal",
    "url": "https://jazzbois.bandcamp.com/album/live-in-montreal",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Raindance",
+     "seconds": 337
+    },
+    {
+     "title": "Butterfly",
+     "seconds": 463
+    },
+    {
+     "title": "Narctis (Prelude)",
+     "seconds": 69
+    },
+    {
+     "title": "Narctis",
+     "seconds": 289
+    },
+    {
+     "title": "Kulka (Windmills of Your Mind)",
+     "seconds": 413
+    },
+    {
+     "title": "Song of Hope",
+     "seconds": 333
+    },
+    {
+     "title": "Kulka (JBHQ Version)",
+     "seconds": 217
+    }
+   ],
+   "year": 2026
   },
   {
    "artist": "Hét Hat Club",
+   "art": "a0344137558",
    "color": "#ff7a59",
+   "label": "Self-released",
    "meta": "2018. Jazz manouche meets Balkan folk.",
    "player": "album=547285191",
    "release": "Balkanouche",
@@ -477,115 +791,510 @@
      "note": "Shared a Turbina bill with Nasip Kısmet, June 2023.",
      "source": "Telekom Spots"
     }
-   ]
+   ],
+   "tracks": [
+    {
+     "title": "Titi Hora and Mini kolo",
+     "seconds": 374
+    },
+    {
+     "title": "The Last Waltz Mimosa",
+     "seconds": 306
+    },
+    {
+     "title": "Provence Geamparale",
+     "seconds": 232
+    },
+    {
+     "title": "Kalasul",
+     "seconds": 166
+    },
+    {
+     "title": "Joseph Joseph",
+     "seconds": 178
+    },
+    {
+     "title": "Geamparale Dobranotch",
+     "seconds": 229
+    },
+    {
+     "title": "Gankino Horo Kasap Havasi",
+     "seconds": 328
+    },
+    {
+     "title": "Blues en Mineur",
+     "seconds": 199
+    },
+    {
+     "title": "Balkanski Cocek",
+     "seconds": 212
+    }
+   ],
+   "year": 2018
   },
   {
    "artist": "Various artists",
+   "art": "a0018025926",
    "color": "#e6e3f6",
+   "label": "Inverted Spectrum",
    "meta": "2023. A 12-track map of the scene, from Bujdosó Trio to Dorota and Qiyan.",
    "player": "album=1311631843",
    "release": "The Underground Jazz Scene in Budapest Today",
    "url": "https://invertedspectrumrecords.bandcamp.com/album/the-underground-jazz-scene-in-budapest-today-an-adventurous-introduction",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Bujdosó Trió - Full Time Scapegoating",
+     "seconds": 143
+    },
+    {
+     "title": "Deus Ex Quartet - Creepta Cracker",
+     "seconds": 321
+    },
+    {
+     "title": "Kinetic Erotic - Inferno",
+     "seconds": 220
+    },
+    {
+     "title": "Gentry Sultan - Chewing Gum or Something",
+     "seconds": 343
+    },
+    {
+     "title": "Attila Gyárfás Trio - Cloud Factory",
+     "seconds": 258
+    },
+    {
+     "title": "Sauropoda - Unfinished",
+     "seconds": 431
+    },
+    {
+     "title": "microdosemike - titán",
+     "seconds": 459
+    },
+    {
+     "title": "Dorota - Dark in Frik",
+     "seconds": 195
+    },
+    {
+     "title": "Qiyan - Una Matica de Ruda",
+     "seconds": 452
+    },
+    {
+     "title": "Czitrom & Porteleki - Secrets of the Fisherman's Wife (Acoustic Take)",
+     "seconds": 515
+    },
+    {
+     "title": "12z - Circling Gulls Above Monitor Lizard",
+     "seconds": 332
+    },
+    {
+     "title": "Decolonize Your Mind Society - Crazy",
+     "seconds": 262
+    }
+   ],
+   "year": 2023
   },
   {
    "artist": "Hakumba",
+   "art": "a2796476628",
    "color": "#e9a23b",
+   "label": "Blue Sun",
    "meta": "2026. Afrobeat and Ethiopian-style spiritual jazz, now on Blue Sun.",
    "player": "album=1783978453",
    "release": "The Garden",
    "url": "https://bluesun.bandcamp.com/album/the-garden",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Do I Get A Say In?",
+     "seconds": 339
+    },
+    {
+     "title": "Song For Ramon",
+     "seconds": 369
+    },
+    {
+     "title": "Hakumba, Pattantyús Balázs - Walk In The Garden",
+     "seconds": 305
+    },
+    {
+     "title": "Hippophae",
+     "seconds": 414
+    }
+   ],
+   "year": 2026
   },
   {
    "artist": "Attila Gyárfás Trio",
+   "art": "a1403674712",
    "color": "#9b8cff",
+   "label": "Self-released",
    "meta": "2020. Improvised jazz for guitar, double bass, drums and electronics.",
    "player": "album=3607399599",
    "release": "RANDOMITY",
    "url": "https://attilagyarfas.bandcamp.com/album/randomity",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Etude No.1",
+     "seconds": 24
+    },
+    {
+     "title": "Improvisation No.8",
+     "seconds": 123
+    },
+    {
+     "title": "Etude No.2",
+     "seconds": 30
+    },
+    {
+     "title": "Improvisation No.1",
+     "seconds": 136
+    },
+    {
+     "title": "Etude No.3",
+     "seconds": 52
+    },
+    {
+     "title": "Improvisation No.2",
+     "seconds": 65
+    },
+    {
+     "title": "Etude No.4",
+     "seconds": 102
+    },
+    {
+     "title": "Improvisation No.4",
+     "seconds": 193
+    },
+    {
+     "title": "Etude No.5",
+     "seconds": 81
+    },
+    {
+     "title": "Improvisation No.7",
+     "seconds": 61
+    },
+    {
+     "title": "Etude No.6",
+     "seconds": 53
+    },
+    {
+     "title": "Improvisation No.3",
+     "seconds": 250
+    },
+    {
+     "title": "Etude No.7",
+     "seconds": 49
+    },
+    {
+     "title": "Improvisation No.6",
+     "seconds": 332
+    },
+    {
+     "title": "Etude No.8",
+     "seconds": 26
+    },
+    {
+     "title": "Improvisation No.5",
+     "seconds": 260
+    },
+    {
+     "title": "Etude No.9",
+     "seconds": 20
+    },
+    {
+     "title": "Improvisation No.9",
+     "seconds": 94
+    },
+    {
+     "title": "Etude No.10",
+     "seconds": 224
+    },
+    {
+     "title": "Improvisation No.10",
+     "seconds": 255
+    }
+   ],
+   "year": 2020
   },
   {
    "artist": "Adam Gollob",
+   "art": "a3108680403",
    "color": "#f28482",
+   "label": "Blue Sun",
    "meta": "2025. Dreamy psych-rock solo debut from the Fingerfisher guitarist.",
    "player": "album=484772813",
    "release": "Impressions",
    "url": "https://bluesun.bandcamp.com/album/impressions",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Opening",
+     "seconds": 298
+    },
+    {
+     "title": "Carbonized",
+     "seconds": 325
+    },
+    {
+     "title": "Descent",
+     "seconds": 267
+    },
+    {
+     "title": "Cartilage",
+     "seconds": 227
+    },
+    {
+     "title": "Nerve Tract",
+     "seconds": 204
+    },
+    {
+     "title": "Shimmering Blue",
+     "seconds": 305
+    },
+    {
+     "title": "Fractal",
+     "seconds": 330
+    },
+    {
+     "title": "Tachyon",
+     "seconds": 299
+    },
+    {
+     "title": "Particles",
+     "seconds": 285
+    }
+   ],
+   "year": 2025
   },
   {
    "artist": "Qiyan",
+   "art": "a1962204017",
    "color": "#2ec4b6",
+   "label": "Hunnia Records",
    "meta": "2020. Bassist Péter Ajtai's big band takes on old Arab-Jewish song.",
    "player": "album=813685254",
    "release": "Qiyan",
    "url": "https://qiyan.bandcamp.com/album/qiyan",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Yedi Kulé - In:C - Kol Dodi",
+     "seconds": 1192
+    },
+    {
+     "title": "Interlude - Eshet Chayil",
+     "seconds": 906
+    },
+    {
+     "title": "Dja Da Kall - Lamma Bada Yatathanna",
+     "seconds": 1675
+    },
+    {
+     "title": "Sano i Rezio (Farewell)",
+     "seconds": 213
+    },
+    {
+     "title": "Una mantica de Ruda",
+     "seconds": 452
+    }
+   ],
+   "year": 2020
   },
   {
    "artist": "Saltedherb",
+   "art": "a2348426428",
    "color": "#ff9f1c",
+   "label": "Blue Sun",
    "meta": "2025. Trip-hop that opened Blue Sun's hand-stamped Orange Series.",
    "player": "album=3055077612",
    "release": "Safe Road EP",
    "url": "https://bluesun.bandcamp.com/album/safe-road-ep",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Safe Road",
+     "seconds": 321
+    },
+    {
+     "title": "Irreversible Day",
+     "seconds": 287
+    },
+    {
+     "title": "Blue Bubbles",
+     "seconds": 312
+    }
+   ],
+   "year": 2025
   },
   {
    "artist": "Dorota",
+   "art": "a1829306955",
    "color": "#e5383b",
+   "label": "Self-released",
    "meta": "2023. Experimental trio, from art funk to spoken-word punk.",
    "player": "album=1666033913",
    "release": "Good",
    "url": "https://dorota.bandcamp.com/album/good",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Good",
+     "seconds": 1152
+    }
+   ],
+   "year": 2023
   },
   {
    "artist": "Réti Virág",
+   "art": "a2640759961",
    "color": "#5e9eff",
+   "label": "Blue Sun",
    "meta": "2026. Ambient and new age, the first record in Blue Sun's vinyl Blue Series.",
    "player": "album=3924900622",
    "release": "Peremidő",
    "url": "https://bluesun.bandcamp.com/album/peremid",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Hajnali kabócák",
+     "seconds": 328
+    },
+    {
+     "title": "Napkelőkék",
+     "seconds": 264
+    },
+    {
+     "title": "Szélbillegetők",
+     "seconds": 240
+    },
+    {
+     "title": "Cicergők",
+     "seconds": 279
+    },
+    {
+     "title": "Ködmadarak",
+     "seconds": 300
+    },
+    {
+     "title": "Holdvárók",
+     "seconds": 300
+    }
+   ],
+   "year": 2026
   },
   {
    "artist": "Trio Bujdosó",
+   "art": "a3223173949",
    "color": "#c9e265",
+   "label": "Self-released",
    "meta": "2019. Avant-jazz with a surf-guitar streak and long, winding tracks.",
    "player": "album=3872813887",
    "release": "National Amnesia Institute",
    "url": "https://triobujdoso.bandcamp.com/album/national-amnesia-institute",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "HUMAN WURLITZER VIRUS",
+     "seconds": 809
+    },
+    {
+     "title": "SPRING PALACE",
+     "seconds": 277
+    },
+    {
+     "title": "BREAKS IN ETERNITY",
+     "seconds": 528
+    },
+    {
+     "title": "FULL TIME SCAPEGOATING",
+     "seconds": 143
+    },
+    {
+     "title": "THE WOMAN AND THE CURTAIN",
+     "seconds": 579
+    },
+    {
+     "title": "SQUEEZE, RODOLPHO!",
+     "seconds": 142
+    },
+    {
+     "title": "THE HOLY LEFT HAND GIVES THE FINGER",
+     "seconds": 664
+    },
+    {
+     "title": "SHOEBOX HARMONY",
+     "seconds": 311
+    }
+   ],
+   "year": 2019
   },
   {
    "artist": "Erol Leen",
+   "art": "a2922862851",
    "color": "#ffcf56",
+   "label": "Blue Sun",
    "meta": "2026. Balearic downtempo in the Café del Mar tradition.",
    "player": "album=203429011",
    "release": "Dream Wash",
    "url": "https://bluesun.bandcamp.com/album/dream-wash",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Dream Wash",
+     "seconds": 329
+    },
+    {
+     "title": "Synth Interlude",
+     "seconds": 299
+    },
+    {
+     "title": "Chimes",
+     "seconds": 267
+    },
+    {
+     "title": "Smoked Sunrise",
+     "seconds": 333
+    }
+   ],
+   "year": 2026
   },
   {
    "artist": "Hanussen & Kozmo D",
+   "art": "a0406565775",
    "color": "#7b8cde",
+   "label": "Blue Sun",
    "meta": "2024. A 48-minute sound collage by Blue Sun's two founders, built from a film score.",
    "player": "album=2455233207",
    "release": "KIXTAPE",
    "url": "https://bluesun.bandcamp.com/album/kixtape",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "KIXTAPE Sound Collage",
+     "seconds": 2897
+    }
+   ],
+   "year": 2024
   },
   {
    "artist": "Zosia",
+   "art": "a0660904903",
    "color": "#f4acb7",
+   "label": "Blue Sun",
    "meta": "2026. Downtempo and spoken word from a Budapest-born artist now in Copenhagen.",
    "player": "track=2759272498",
    "release": "Sosem pihen",
    "url": "https://bluesun.bandcamp.com/track/sosem-pihen",
-   "via": "Bandcamp"
+   "via": "Bandcamp",
+   "tracks": [
+    {
+     "title": "Zosia - Sosem pihen",
+     "seconds": 174
+    }
+   ],
+   "year": 2026
   }
  ],
  "spots": [

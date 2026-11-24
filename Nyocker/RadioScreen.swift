@@ -13,13 +13,18 @@ final class RadioStation: ObservableObject {
 
     var now: Release { releases[index] }
 
+    /// The order previous and next move through: the album list the record was played from.
+    @Published private(set) var queue: [Int] = []
+
     func show(_ index: Int) {
         self.index = index
     }
 
     /// Previous or next release. While playing, opens the player so Bandcamp's play button is one tap away.
     func step(_ by: Int) {
-        index = (index + by + releases.count) % releases.count
+        let order = queue.contains(index) ? queue : Array(releases.indices)
+        guard let at = order.firstIndex(of: index) else { return }
+        index = order[(at + by + order.count) % order.count]
         if active { expanded = true }
     }
 
@@ -29,7 +34,8 @@ final class RadioStation: ObservableObject {
         if active { expanded = true } else { play(index) }
     }
 
-    func play(_ index: Int) {
+    func play(_ index: Int, in queue: [Int]? = nil) {
+        if let queue { self.queue = queue }
         self.index = index
         active = true
         expanded = true
@@ -41,101 +47,343 @@ final class RadioStation: ObservableObject {
     }
 }
 
+/// The radio as a record library: browse by artist, label or album, open a record, play it.
 struct RadioScreen: View {
     @Environment(\.theme) private var theme
     @EnvironmentObject private var station: RadioStation
-    @State private var spin = false
+    @State private var shelf = Shelf.albums
+    @State private var filter: Filter?
+    @State private var open: Int?
     let showOnMap: (Spot) -> Void
 
+    enum Shelf: String, CaseIterable { case artists = "Artists", labels = "Labels", albums = "Albums" }
+
+    enum Filter: Equatable {
+        case artist(String), label(String)
+        var name: String { switch self { case .artist(let n), .label(let n): return n } }
+    }
+
     private var radio: [Release] { station.releases }
-    private var index: Int { station.index }
-    private var now: Release { station.now }
+    private static let hungarian = Locale(identifier: "hu_HU")
+
+    private static func byName(_ a: String, _ b: String) -> Bool {
+        a.compare(b, options: [.caseInsensitive], locale: hungarian) == .orderedAscending
+    }
+
+    /// Albums in the order the list shows them, filtered by artist or label. Previous and next follow this order.
+    private var albums: [Int] {
+        radio.indices.filter { i in
+            switch filter {
+            case .artist(let name): return radio[i].artist == name
+            case .label(let name): return radio[i].labelName == name
+            case nil: return true
+            }
+        }
+        .sorted { a, b in
+            let x = radio[a], y = radio[b]
+            if x.artist != y.artist { return Self.byName(x.artist, y.artist) }
+            return (x.year ?? 0) > (y.year ?? 0)
+        }
+    }
+
+    private var artists: [(name: String, releases: [Int])] {
+        Dictionary(grouping: radio.indices, by: { radio[$0].artist })
+            .map { (name: $0.key, releases: $0.value) }
+            .sorted { Self.byName($0.name, $1.name) }
+    }
+
+    private var labels: [(name: String, releases: [Int])] {
+        Dictionary(grouping: radio.indices, by: { radio[$0].labelName })
+            .map { (name: $0.key, releases: $0.value.sorted { (radio[$0].year ?? 0) > (radio[$1].year ?? 0) }) }
+            .sorted { a, b in
+                // Labels first, biggest first; artists' own releases at the end.
+                if (a.name == "Self-released") != (b.name == "Self-released") { return b.name == "Self-released" }
+                return a.releases.count != b.releases.count ? a.releases.count > b.releases.count : Self.byName(a.name, b.name)
+            }
+    }
 
     var body: some View {
-        ScrollView {
-            VStack(spacing: 14) {
-                HStack(alignment: .firstTextBaseline) {
-                    ScreenTitle(title: "Rádió Nyócker")
-                    Text("8.8 FM").font(.subheadline.weight(.bold)).foregroundStyle(theme.muted).fixedSize()
-                }
-
-                VStack(alignment: .leading, spacing: 12) {
-                    HStack(spacing: 16) {
-                        Vinyl(label: Color(css: now.color))
-                            .frame(width: 92, height: 92)
-                            .rotationEffect(.degrees(spin ? 360 : 0))
-                            .animation(.linear(duration: 7).repeatForever(autoreverses: false), value: spin)
-                        VStack(alignment: .leading, spacing: 3) {
-                            Text("Pick \(index + 1) of \(radio.count)").font(.footnote.weight(.medium)).foregroundStyle(theme.accent)
-                            Text(now.artist).font(.title3.weight(.bold)).foregroundStyle(theme.text)
-                            Text(now.release).font(.subheadline).foregroundStyle(theme.muted)
+        VStack(spacing: 0) {
+            if let open {
+                AlbumPage(index: open, back: { self.open = nil }, play: { station.play(open, in: albums) }, showOnMap: showOnMap)
+            } else {
+                header
+                ScrollView {
+                    LazyVStack(spacing: 0) {
+                        switch shelf {
+                        case .artists: artistRows
+                        case .labels: labelRows
+                        case .albums: albumRows
                         }
-                    }
-                    Text(now.meta).font(.subheadline).foregroundStyle(theme.muted)
-                    if let heard = now.heard, !heard.isEmpty {
-                        VStack(alignment: .leading, spacing: 6) {
-                            Text("HEARD LIVE IN THE DISTRICT").font(.caption2.weight(.heavy)).tracking(0.8)
-                                .foregroundStyle(theme.accent)
-                            ForEach(heard, id: \.spot) { line in
-                                Text(line.source.map { "\(line.note) (\($0))" } ?? line.note)
-                                    .font(.footnote).foregroundStyle(theme.text)
-                                    .fixedSize(horizontal: false, vertical: true)
-                            }
-                            PlaceChips(spots: now.venues, open: showOnMap)
-                        }
-                    }
-                    Button { station.play(index) } label: {
-                        Label(station.active && station.index == index ? "Now playing" : "Play in Nyócker", systemImage: "play.fill")
-                    }
-                    .buttonStyle(PrimaryButton())
-                    HStack(spacing: 10) {
-                        Button("Previous") { step(-1) }.buttonStyle(OutlineButton())
-                        Button("Next") { step(1) }.buttonStyle(OutlineButton())
-                    }
-                    Text("Official Bandcamp player · streams and purchases support the artist.")
-                        .font(.footnote).foregroundStyle(theme.muted)
-                }
-                .padding(16)
-                .background(theme.surface, in: RoundedRectangle(cornerRadius: 18))
-
-                Text("Playlist").font(.headline).foregroundStyle(theme.text)
-                    .frame(maxWidth: .infinity, alignment: .leading).padding(.top, 4)
-                ForEach(Array(radio.enumerated()), id: \.element.id) { i, release in
-                    Button { station.show(i) } label: {
-                        HStack(spacing: 12) {
-                            Text(String(format: "%02d", i + 1)).font(.subheadline.weight(.bold))
-                            VStack(alignment: .leading, spacing: 1) {
-                                Text(release.artist).font(.subheadline.weight(.bold))
-                                Text(release.release).font(.footnote).multilineTextAlignment(.leading)
-                                if !release.venues.isEmpty {
-                                    Label(release.venues.map(\.n).joined(separator: ", "), systemImage: "mappin")
-                                        .font(.caption2.weight(.semibold)).opacity(0.8)
-                                }
-                            }
-                            Spacer()
-                        }
-                        .foregroundStyle(i == index ? Color.ink : theme.text)
-                        .overlay(alignment: .trailing) {
-                            if station.active && i == index {
-                                Image(systemName: "waveform").font(.footnote.weight(.bold))
-                                    .foregroundStyle(Color.ink).padding(.trailing, 14)
-                                    .accessibilityLabel("Playing")
-                            }
-                        }
-                        .padding(.horizontal, 14).padding(.vertical, 9)
-                        .frame(maxWidth: .infinity, minHeight: 48)
-                        .background(i == index ? theme.fill : theme.surface, in: RoundedRectangle(cornerRadius: 10))
                     }
                 }
             }
-            .padding(16)
         }
         .background(theme.bg.ignoresSafeArea())
-        .onAppear { spin = true }
     }
 
-    private func step(_ by: Int) {
-        station.show((index + by + radio.count) % radio.count)
+    private var header: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .firstTextBaseline) {
+                ScreenTitle(title: "Rádió Nyócker", subtitle: "\(artists.count) artists · \(labels.count) labels · \(radio.count) releases")
+                Text("8.8 FM").font(.system(.footnote, design: .monospaced).weight(.bold)).foregroundStyle(theme.accent).fixedSize()
+            }
+            HStack(spacing: 0) {
+                ForEach(Shelf.allCases, id: \.self) { item in
+                    Button {
+                        shelf = item
+                        filter = nil
+                    } label: {
+                        Text(item.rawValue)
+                            .font(.system(size: 14, weight: .bold))
+                            .foregroundStyle(shelf == item ? Color.ink : theme.text)
+                            .frame(maxWidth: .infinity, minHeight: 36)
+                            .background(shelf == item ? theme.fill : Color.clear, in: RoundedRectangle(cornerRadius: 8))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityAddTraits(shelf == item ? .isSelected : [])
+                }
+            }
+            .padding(3)
+            .background(theme.surface, in: RoundedRectangle(cornerRadius: 11))
+            .overlay(RoundedRectangle(cornerRadius: 11).stroke(theme.line.opacity(0.5), lineWidth: 1))
+
+            if let filter {
+                HStack {
+                    Text(filter.name).font(.subheadline.weight(.bold)).foregroundStyle(theme.text).lineLimit(1)
+                    Spacer()
+                    Button {
+                        self.filter = nil
+                    } label: {
+                        Label("All albums", systemImage: "xmark")
+                            .font(.system(size: 12, weight: .semibold, design: .monospaced))
+                            .foregroundStyle(theme.accent)
+                            .padding(.horizontal, 10).frame(minHeight: 32)
+                            .overlay(Capsule().stroke(theme.accent.opacity(0.5), lineWidth: 1))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Show all albums")
+                }
+            }
+        }
+        .padding(.horizontal, 16).padding(.top, 16).padding(.bottom, 10)
+        .overlay(alignment: .bottom) { Rectangle().fill(theme.line.opacity(0.5)).frame(height: 0.5) }
+    }
+
+    private var artistRows: some View {
+        ForEach(artists, id: \.name) { artist in
+            let first = radio[artist.releases[0]]
+            let labelNames = Set(artist.releases.map { radio[$0].labelName }).sorted().joined(separator: ", ")
+            row {
+                filter = .artist(artist.name)
+                shelf = .albums
+            } content: {
+                Cover(release: first).frame(width: 44, height: 44).clipShape(Circle())
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(artist.name).font(.subheadline.weight(.bold)).foregroundStyle(theme.text).lineLimit(1)
+                    Text("\(artist.releases.count == 1 ? "1 release" : "\(artist.releases.count) releases") · \(labelNames)")
+                        .font(.caption).foregroundStyle(theme.muted).lineLimit(1)
+                }
+                Spacer(minLength: 4)
+                Image(systemName: "chevron.right").font(.footnote.weight(.semibold)).foregroundStyle(theme.muted)
+            }
+        }
+    }
+
+    private var labelRows: some View {
+        ForEach(labels, id: \.name) { label in
+            Button {
+                filter = .label(label.name)
+                shelf = .albums
+            } label: {
+                labelCard(label.name, label.releases)
+            }
+            .buttonStyle(.plain)
+            .overlay(alignment: .bottom) { Rectangle().fill(theme.line.opacity(0.35)).frame(height: 0.5) }
+        }
+    }
+
+    private func labelCard(_ name: String, _ releases: [Int]) -> some View {
+        let artistCount: Int = Set(releases.map { radio[$0].artist }).count
+        let counts: String = "\(releases.count) rel. · \(artistCount) \(artistCount == 1 ? "artist" : "artists")"
+        let shown: [Int] = Array(releases.prefix(4))
+        return VStack(alignment: .leading, spacing: 10) {
+            HStack(alignment: .firstTextBaseline) {
+                Text(name).font(.title3.weight(.heavy)).foregroundStyle(theme.text)
+                Spacer()
+                Text(counts).font(.system(size: 11, design: .monospaced)).foregroundStyle(theme.muted)
+            }
+            HStack(spacing: 6) {
+                ForEach(shown, id: \.self) { (i: Int) in
+                    Cover(release: radio[i]).frame(width: 60, height: 60).clipShape(RoundedRectangle(cornerRadius: 4))
+                }
+                if releases.count > 4 {
+                    Text("+\(releases.count - 4)")
+                        .font(.system(size: 13, weight: .semibold, design: .monospaced)).foregroundStyle(theme.accent)
+                        .frame(width: 60, height: 60)
+                        .background(theme.surface, in: RoundedRectangle(cornerRadius: 4))
+                }
+            }
+            if let about = Self.about[name] {
+                Text(about).font(.footnote).foregroundStyle(theme.muted).multilineTextAlignment(.leading)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(.horizontal, 16).padding(.vertical, 14)
+        .contentShape(Rectangle())
+    }
+
+    private var albumRows: some View {
+        let order = albums
+        return ForEach(order, id: \.self) { i in
+            let release = radio[i]
+            let playing = station.active && station.index == i
+            row {
+                open = i
+            } content: {
+                Cover(release: release).frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 3))
+                VStack(alignment: .leading, spacing: 2) {
+                    HStack(spacing: 5) {
+                        if playing {
+                            Image(systemName: "waveform").font(.caption.weight(.bold)).foregroundStyle(theme.accent)
+                                .accessibilityLabel("Playing")
+                        }
+                        Text(release.release).font(.subheadline.weight(.bold))
+                            .foregroundStyle(playing ? theme.accent : theme.text).lineLimit(1)
+                    }
+                    Text("\(release.artist) · \(release.labelName)").font(.caption).foregroundStyle(theme.muted).lineLimit(1)
+                }
+                Spacer(minLength: 4)
+                VStack(alignment: .trailing, spacing: 2) {
+                    if let year = release.year { Text(String(year)) }
+                    if let tracks = release.tracks { Text("\(tracks.count) trk").opacity(0.7) }
+                }
+                .font(.system(size: 11, design: .monospaced)).foregroundStyle(theme.muted)
+            }
+        }
+    }
+
+    private func row<Content: View>(_ action: @escaping () -> Void, @ViewBuilder content: () -> Content) -> some View {
+        Button(action: action) {
+            HStack(spacing: 12) { content() }
+                .padding(.horizontal, 16).padding(.vertical, 8)
+                .frame(minHeight: 60)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .overlay(alignment: .bottom) { Rectangle().fill(theme.line.opacity(0.35)).frame(height: 0.5).padding(.leading, 16) }
+    }
+
+    /// One line per label, from the label's own Bandcamp page or the record's credits.
+    private static let about: [String: String] = [
+        "Blue Sun": "Budapest concept label for slow, atmospheric and psychedelic sounds, run by Hanussen & Kozmo D.",
+        "Inverted Spectrum": "Experimental label with releases from Serbia, North Macedonia, Turkey, Georgia and Budapest.",
+        "Hunnia Records": "Credited with Qiyan's 2020 album.",
+        "Self-released": "Artists who put their records out themselves, straight from their own Bandcamp pages.",
+    ]
+}
+
+/// One record: cover, credits, where it was heard in the district, the tracklist, play and buy.
+private struct AlbumPage: View {
+    @Environment(\.theme) private var theme
+    @EnvironmentObject private var station: RadioStation
+    @State private var buying: URL?
+    let index: Int
+    let back: () -> Void
+    let play: () -> Void
+    let showOnMap: (Spot) -> Void
+
+    private var release: Release { station.releases[index] }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                Button(action: back) {
+                    Label("Library", systemImage: "chevron.left").font(.subheadline.weight(.semibold))
+                        .foregroundStyle(theme.accent).frame(minHeight: 44)
+                }
+                .buttonStyle(.plain)
+
+                HStack(alignment: .top, spacing: 14) {
+                    Cover(release: release, size: 16).frame(width: 136, height: 136).clipShape(RoundedRectangle(cornerRadius: 4))
+                    VStack(alignment: .leading, spacing: 5) {
+                        Text(release.release).font(.title3.weight(.heavy)).foregroundStyle(theme.text)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(release.artist).font(.subheadline).foregroundStyle(theme.text)
+                        Text([release.labelName, release.year.map(String.init)].compactMap { $0 }.joined(separator: " · "))
+                            .font(.system(size: 12, design: .monospaced)).foregroundStyle(theme.accent)
+                        if let tracks = release.tracks, !tracks.isEmpty {
+                            Text("\(tracks.count) \(tracks.count == 1 ? "track" : "tracks") · \(release.minutes) min")
+                                .font(.system(size: 12, design: .monospaced)).foregroundStyle(theme.muted)
+                        }
+                    }
+                }
+
+                Text(release.blurb).font(.system(.body, design: .serif).italic()).foregroundStyle(theme.text.opacity(0.9))
+                    .fixedSize(horizontal: false, vertical: true)
+
+                HStack(spacing: 10) {
+                    Button(action: play) {
+                        Label(station.active && station.index == index ? "Now playing" : "Play", systemImage: "play.fill")
+                    }
+                    .buttonStyle(PrimaryButton())
+                    Button("Buy on Bandcamp") { buying = release.link }.buttonStyle(OutlineButton())
+                }
+
+                if let heard = release.heard, !heard.isEmpty {
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text("HEARD LIVE IN THE DISTRICT").font(.caption2.weight(.heavy)).tracking(0.8).foregroundStyle(theme.accent)
+                        ForEach(heard, id: \.spot) { line in
+                            Text(line.source.map { "\(line.note) (\($0))" } ?? line.note)
+                                .font(.footnote).foregroundStyle(theme.text)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        PlaceChips(spots: release.venues, open: showOnMap)
+                    }
+                }
+
+                if let tracks = release.tracks, !tracks.isEmpty {
+                    VStack(spacing: 0) {
+                        ForEach(Array(tracks.enumerated()), id: \.offset) { n, track in
+                            HStack(spacing: 10) {
+                                Text(String(format: "%02d", n + 1)).foregroundStyle(theme.muted)
+                                    .font(.system(size: 12, design: .monospaced))
+                                Text(track.title).font(.subheadline).foregroundStyle(theme.text).lineLimit(1)
+                                Spacer(minLength: 6)
+                                Text(String(format: "%d:%02d", track.seconds / 60, track.seconds % 60))
+                                    .font(.system(size: 12, design: .monospaced)).foregroundStyle(theme.muted)
+                            }
+                            .frame(minHeight: 38)
+                            .overlay(alignment: .bottom) { Rectangle().fill(theme.line.opacity(0.35)).frame(height: 0.5) }
+                            .accessibilityElement(children: .combine)
+                        }
+                    }
+                }
+
+                Text("Cover, music and tracklist from Bandcamp. Streams and purchases support the artist.")
+                    .font(.footnote).foregroundStyle(theme.muted)
+            }
+            .padding(16)
+        }
+        .sheet(item: $buying) { WebPage(url: $0).ignoresSafeArea() }
+    }
+}
+
+/// A release's cover, loaded from Bandcamp. Until it arrives, or without a network, the record's own colour.
+struct Cover: View {
+    let release: Release
+    var size = 9
+
+    var body: some View {
+        AsyncImage(url: release.cover(size), transaction: Transaction(animation: .easeOut(duration: 0.2))) { phase in
+            if let image = phase.image {
+                image.resizable().scaledToFill()
+            } else {
+                Color(css: release.color).opacity(0.85)
+                    .overlay(Vinyl(label: Color(css: release.color)).padding(6))
+            }
+        }
+        .accessibilityHidden(true)
     }
 }
 
@@ -143,7 +391,6 @@ struct RadioScreen: View {
 struct RadioDock: View {
     @Environment(\.theme) private var theme
     @ObservedObject var station: RadioStation
-    @State private var spin = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -195,9 +442,9 @@ struct RadioDock: View {
                 if station.active { station.expanded = true } else { station.play(station.index) }
             } label: {
                 HStack(spacing: 10) {
-                    Vinyl(label: Color(css: station.now.color))
-                        .frame(width: 40, height: 40)
-                        .rotationEffect(.degrees(spin ? 360 : 0))
+                    Cover(release: station.now)
+                        .frame(width: 42, height: 42)
+                        .clipShape(RoundedRectangle(cornerRadius: 3))
                     VStack(alignment: .leading, spacing: 1) {
                         Text(station.active ? "ON AIR" : "RÁDIÓ NYÓCKER")
                             .font(.system(size: 9, weight: .bold, design: .monospaced)).tracking(1)
@@ -229,8 +476,6 @@ struct RadioDock: View {
         }
         .padding(.leading, 12).padding(.trailing, 8)
         .frame(height: Self.barHeight)
-        .onAppear { updateSpin() }
-        .onChange(of: station.active) { _ in updateSpin() }
     }
 
     private func control(_ symbol: String, _ label: String, action: @escaping () -> Void) -> some View {
@@ -241,15 +486,6 @@ struct RadioDock: View {
                 .frame(width: 40, height: 44)
         }
         .accessibilityLabel(label)
-    }
-
-    /// The record turns while something is on, and stops where it is when the music stops.
-    private func updateSpin() {
-        if station.active {
-            withAnimation(.linear(duration: 4).repeatForever(autoreverses: false)) { spin = true }
-        } else {
-            withAnimation(.easeOut(duration: 0.3)) { spin = false }
-        }
     }
 }
 

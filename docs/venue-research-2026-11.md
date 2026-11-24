@@ -108,3 +108,27 @@ The quickest way to close these gaps is a phone call or a visit. Most of these p
 - Add source attribution close to the claim it supports. Prefer official venue/operator sources for practical details and reputable local reporting for history/context.
 - Add an editorial workflow for missing sources, stale links, photo rights and status changes.
 - The remaining profiles retain their existing editorial copy and references; they have not all received a fresh operational-hours check in this pass.
+
+## Third pass, 24 November 2026: record shops and radio
+
+### Record shops
+
+New map category **Records** (`records`). One shop in District VIII could be confirmed as open:
+
+| Map pin | Added information | Source |
+|---|---|---|
+| **Kalóz Records** (new pin) | Bródy Sándor utca 25, 1088. Second-hand vinyl with a folk and Eastern European focus, tapes, CDs, zines. Opened 2018 by DJ Suhaid (Kristóf Kürti) | [Kalóz Records](https://www.recordstore.hu/), [Discogs store](https://www.discogs.com/record-stores/store/suhaid/), [Offbeat Budapest](https://www.offbeatbudapest.com/budapest-city-guide/shopping/best-record-stores-budapest/) (hours), [Hype&Hyper](https://hypeandhyper.com/hangok-a-pres-alatt-bakelit-utan-kutattunk-budapesten/) |
+
+Checked and left out:
+
+- 12inch Lemezbolt, Somogyi Béla utca 16: only a directory listing; 12inch.hu is an empty placeholder page.
+- IndieGo Records, Krúdy Gyula utca 7: last listed in a 2015 Discogs thread.
+- Bakelit.hu (Gyulai Pál utca 6) and Laci bácsi: listed as closed; Laci bácsi is in District VII.
+- Musicland and Neon Music, Almássy tér: District VII, not VIII.
+
+### Radio: 11 new releases (21 in all, 19 artists)
+
+All from the artists' or labels' own Bandcamp pages, checked 24 November 2026.
+
+- **Blue Sun** (Budapest label run by Hanussen & Kozmo D, home of Sauropoda's *The Overstory*): Hakumba, Adam Gollob, Saltedherb, Réti Virág, Erol Leen, Hanussen & Kozmo D, Zosia.
+- **From The Underground Jazz Scene in Budapest Today** (Inverted Spectrum), already in the radio: Attila Gyárfás Trio, Qiyan, Dorota, Trio Bujdosó.

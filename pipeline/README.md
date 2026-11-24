@@ -33,6 +33,17 @@ Never automate this. Meta's and Concert Budapest's terms both forbid automated c
 
 If a venue offers an iCal address, add it to `pipeline/event_feeds.json`.
 
+## Where news comes from
+
+Every run reads three trusted feeds (Józsefváros, Telex, 24.hu) and searches Bing News in
+Hungarian, English and German for: Józsefváros, VIII. kerület, 1081 Budapest, Népszínház utca,
+Blaha Lujza tér, Teleki tér, Nyócker, 8th district / District VIII Budapest, 8. Bezirk Budapest.
+The searches are listed in `SEARCHES` in `collect.py`.
+
+A found story publishes by itself when its headline names the district (`DISTRICT` in
+`collect.py`), unless it is about a missing person, a death or violence (`SENSITIVE`): those,
+and every story whose headline doesn't name the district, wait in `docs/review.md`.
+
 ## Approve news
 
 Open `docs/review.md` and change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.

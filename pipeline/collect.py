@@ -31,8 +31,33 @@ TRUSTED = {
     "24.hu": "https://24.hu/tag/jozsefvaros/feed/",
 }
 # Bing's feed carries the real article address. Google News links stop EU readers at a cookie wall.
-BING = "https://www.bing.com/news/search?format=rss&setlang=hu&mkt=hu-HU&count=50&qft=" + urllib.parse.quote('interval="9" sortbydate="1"') + "&q="
-DISCOVERY = [BING + urllib.parse.quote(q) for q in ("Józsefváros", '"VIII. kerület"')]
+def bing(market, language):
+    return (f"https://www.bing.com/news/search?format=rss&setlang={language}&mkt={market}&count=50&qft="
+            + urllib.parse.quote('interval="9" sortbydate="1"') + "&q=")
+
+
+# Hungarian news, then English and German coverage from the rest of Europe.
+SEARCHES = {
+    ("hu-HU", "hu"): ("Józsefváros", '"VIII. kerület"', '"1081 Budapest"', "Népszínház utca",
+                      '"Blaha Lujza tér"', '"Teleki tér"', "Nyócker"),
+    ("en-GB", "en"): ("Józsefváros", "Jozsefvaros", '"8th district" Budapest', '"District VIII" Budapest'),
+    ("de-DE", "de"): ("Józsefváros", '"8. Bezirk" Budapest'),
+}
+DISCOVERY = [bing(*market) + urllib.parse.quote(q) for market, queries in SEARCHES.items() for q in queries]
+# A found story publishes by itself when its headline names the district. Hungarian endings
+# work ("Józsefvárosban", "Blahán", "Teleki téren"); other finds wait in docs/review.md.
+DISTRICT = re.compile(
+    r"józsefv[áa]ros|jozsefvaros|VIII\. kerület|nyolcadik kerület|8\. kerület|\b1081\b|"
+    r"8th district|district VIII|eighth district|8\. Bezirk|achten Bezirk|"
+    r"népszínház|nepszinhaz|\bblah[aá]|teleki t[ée]r|ny[óo]c?ker",
+    re.I,
+)
+# Missing people, deaths and violence stay in review even when they name the district.
+SENSITIVE = re.compile(
+    r"eltűnt|keresik|holtan|meghalt|halálos|gyilkos|késel|megerőszak|öngyilkos|bántalmaz|"
+    r"missing|dead|killed|murder|stabb|rape|suicide|vermisst|getötet|tot aufgefunden",
+    re.I,
+)
 # Its own feed sits behind a bot check, so its stories arrive through discovery.
 AUTO_FROM_DISCOVERY = {"jozsefvarosujsag.hu"}
 # Sites already collected directly.
@@ -207,7 +232,8 @@ def run(now, get=fetch, docs=DOCS, pipeline=PIPELINE):
             health["Bing News"] = seen
         except Exception as error:
             health.setdefault("Bing News", f"failed: {type(error).__name__}")
-    incoming += [s for s in found if host(s["url"]) in AUTO_FROM_DISCOVERY]
+    incoming += [s for s in found if host(s["url"]) in AUTO_FROM_DISCOVERY
+                 or (DISTRICT.search(s["title"]) and not SENSITIVE.search(s["title"]))]
 
     review = read_review(review_path)
     old_rejects = set()

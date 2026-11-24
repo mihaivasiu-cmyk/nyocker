@@ -93,6 +93,30 @@ class Collect(unittest.TestCase):
         story = next(s for s in self.news() if s["title"] == "Mindenszentek a sírkertben")
         self.assertEqual((story["source"], story["url"]), ("Józsefváros Újság", "https://jozsefvarosujsag.hu/mindenszentek"))
 
+    def test_discovery_story_naming_the_district_publishes_itself(self):
+        found = rss(("Új közösségi kert nyílt Józsefvárosban", BING + "https%3a%2f%2findex.hu%2fkert", DAY, ""),
+                    ("Felújítják a Népszínház utcát", BING + "https%3a%2f%2fhvg.hu%2fnepszinhaz", DAY, ""),
+                    ("New bar opens in Budapest's 8th district", BING + "https%3a%2f%2fexample.co.uk%2fbar", DAY, ""),
+                    ("Koncert a Blahán", BING + "https%3a%2f%2f444.hu%2fblaha", DAY, ""))
+        collect.run(NOW, feeds(google=found), self.docs, self.docs)
+        titles = {s["title"] for s in self.news()}
+        self.assertIn("Új közösségi kert nyílt Józsefvárosban", titles)
+        self.assertIn("Felújítják a Népszínház utcát", titles)
+        self.assertIn("New bar opens in Budapest's 8th district", titles)
+        self.assertIn("Koncert a Blahán", titles)
+
+    def test_sensitive_story_waits_even_when_it_names_the_district(self):
+        found = rss(("Eltűnt egy 14 éves józsefvárosi lány, a rendőrség keresi", BING + "https%3a%2f%2findex.hu%2feltunt", DAY, ""),)
+        collect.run(NOW, feeds(google=found), self.docs, self.docs)
+        self.assertNotIn("Eltűnt", json.dumps(self.news() if (self.docs / "news.json").exists() else [], ensure_ascii=False))
+        self.assertIn("Eltűnt", (self.docs / "review.md").read_text(encoding="utf-8"))
+
+    def test_searches_cover_every_district_name_and_english_news(self):
+        searched = " ".join(collect.DISCOVERY)
+        for term in ("J%C3%B3zsefv%C3%A1ros", "1081", "N%C3%A9psz%C3%ADnh%C3%A1z", "Blaha", "Teleki", "Ny%C3%B3cker", "8th%20district"):
+            self.assertIn(term, searched)
+        self.assertIn("mkt=en-GB", searched)
+
     def test_html_in_headline_is_stripped(self):
         tagged = rss(("&lt;b&gt;Tér&lt;/b&gt; &amp;amp; park", "https://telex.hu/a/6", DAY, ""))
         collect.run(NOW, feeds(trusted=tagged), self.docs, self.docs)

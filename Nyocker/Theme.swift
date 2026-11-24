@@ -144,7 +144,7 @@ extension EnvironmentValues {
 }
 
 enum Category: String, CaseIterable, Identifiable {
-    case lore, bar, club, art, eat, thrift, local
+    case lore, bar, club, art, eat, records, thrift, local
 
     var id: String { rawValue }
 
@@ -155,6 +155,7 @@ enum Category: String, CaseIterable, Identifiable {
         case .club: return "Clubs"
         case .art: return "Art"
         case .eat: return "Eats"
+        case .records: return "Records"
         case .thrift: return "Second hand"
         case .local: return "Local"
         }
@@ -167,6 +168,7 @@ enum Category: String, CaseIterable, Identifiable {
         case .club: return "CLUB"
         case .art: return "ART SPACE"
         case .eat: return "EATS"
+        case .records: return "RECORD SHOP"
         case .thrift: return "SECOND HAND"
         case .local: return "LOCAL"
         }
@@ -180,6 +182,7 @@ enum Category: String, CaseIterable, Identifiable {
         case .club: return "waveform"
         case .art: return "photo.artframe"
         case .eat: return "fork.knife"
+        case .records: return Self.best("opticaldisc.fill", or: "music.note")
         case .thrift: return Self.best("hanger", or: "tshirt.fill")
         case .local: return "house.fill"
         }
@@ -196,6 +199,7 @@ enum Category: String, CaseIterable, Identifiable {
         case .club: return 0xC47A86
         case .art: return 0x7FA0AC
         case .eat: return 0xC27A45
+        case .records: return 0xA68BD6
         case .thrift: return 0x8FA87A
         case .local: return 0xD9D5C7
         }

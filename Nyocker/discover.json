@@ -2786,5 +2786,85 @@
   },
   "subtitle": "Fővárosi Kulipintyó: the capital's shack",
   "title": "Zsír"
+ },
+ "kaloz": {
+  "closing": {
+   "english": "Bródy Sándor utca 25",
+   "note": "Found it? Mark it on the map.",
+   "text": "Kalóz Records"
+  },
+  "colors": {
+   "brick": "#1B1B1B",
+   "deep": "#111111",
+   "gold": "#E63B2E",
+   "mark": "#E63B2E",
+   "paper": "#F4EFE4",
+   "text": "#111111"
+  },
+  "intro": {
+   "text": "Kalóz means pirate. DJ Suhaid (Kristóf Kürti) sold records online for years before opening this shop on Bródy Sándor utca in 2018."
+  },
+  "lines": [
+   {
+    "text": "Second-hand vinyl across the board, with a deeper focus on folk and Eastern European records."
+   },
+   {
+    "text": "Rare Hungarian pressings sit next to disco, new wave, hip hop and metal. New arrivals land every week."
+   },
+   {
+    "text": "Cassettes, CDs, VHS, books and fanzines too. The shop also buys records."
+   },
+   {
+    "text": "Most of the stock is listed on Discogs, so you can dig before you walk over."
+   },
+   {
+    "text": "Same building as Ari Kupsus Galéria: make it a double stop."
+   }
+  ],
+  "links": [
+   {
+    "title": "Website",
+    "url": "https://www.recordstore.hu/"
+   },
+   {
+    "title": "Stock on Discogs",
+    "url": "https://www.discogs.com/record-stores/store/suhaid/"
+   }
+  ],
+  "listTitle": "Good to know",
+  "numbered": true,
+  "place": "BRÓDY SÁNDOR UTCA 25",
+  "profile": {
+   "happens": [
+    "Second-hand vinyl",
+    "Cassettes and CDs",
+    "Record buying"
+   ],
+   "hours": [
+    "Monday–Friday 11:00–19:00",
+    "Saturday 12:00–18:00",
+    "Sunday closed"
+   ],
+   "hoursNote": "From Offbeat Budapest's record-store guide. The shop's own site publishes no hours, so check before you go.",
+   "status": "open",
+   "statusNote": "The shop's own website lists it at Bródy Sándor utca 25, checked 24 November 2026.",
+   "website": "https://www.recordstore.hu/"
+  },
+  "sources": "Kalóz Records (official), Discogs, Offbeat Budapest, Hype&Hyper",
+  "style": {
+   "caps": true,
+   "corner": 0,
+   "font": "default",
+   "frame": false,
+   "logoBg": "#111111",
+   "logoShape": "square",
+   "ornament": "◉",
+   "pattern": "none",
+   "shadow": "hard",
+   "tilt": 0
+  },
+  "subtitle": "A DJ's crate, open to the street",
+  "title": "Kalóz Records",
+  "verifiedAt": "24 November 2026"
  }
 }

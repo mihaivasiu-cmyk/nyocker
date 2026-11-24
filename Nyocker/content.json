@@ -1101,6 +1101,20 @@
     "Keleti pályaudvar",
     "Keleti Railway Station"
    ]
+  },
+  {
+   "a": "Bródy Sándor utca 25",
+   "c": "records",
+   "d": "Second-hand vinyl dug up by a DJ: Hungarian jazz, Eastern European folk, disco and metal. Also tapes, zines and, in their words, bad coffee.",
+   "discover": "kaloz",
+   "events": "https://www.recordstore.hu/",
+   "id": "kaloz",
+   "lat": 47.492734,
+   "lon": 19.068237,
+   "n": "Kalóz Records",
+   "aliases": [
+    "Kalóz Records"
+   ]
   }
  ],
  "photos": [

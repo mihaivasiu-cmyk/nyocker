@@ -11,11 +11,11 @@ const ROUTER = "https://routing.openstreetmap.de/routed-foot/route/v1/foot";
 
 const CATS = [
   ["lore", "Lore", "#E8341C", "!"], ["bar", "Bars", "#F8B800", "🍷"], ["club", "Clubs", "#FF5FA2", "♫"],
-  ["art", "Art", "#4CC9F0", "◧"], ["eat", "Eats", "#FF7A59", "🍴"], ["thrift", "Second hand", "#5BE37D", "👕"],
+  ["art", "Art", "#4CC9F0", "◧"], ["eat", "Eats", "#FF7A59", "🍴"], ["records", "Records", "#B98CFF", "◉"], ["thrift", "Second hand", "#5BE37D", "👕"],
   ["local", "Local", "#E6E3F6", "⌂"],
 ];
 const CAT = Object.fromEntries(CATS.map(([id, title, hex, sym]) => [id, { title, hex, sym }]));
-const TAG = { lore: "LORE", bar: "BAR", club: "CLUB", art: "ART SPACE", eat: "EATS", thrift: "SECOND HAND", local: "LOCAL" };
+const TAG = { lore: "LORE", bar: "BAR", club: "CLUB", art: "ART SPACE", eat: "EATS", records: "RECORD SHOP", thrift: "SECOND HAND", local: "LOCAL" };
 /** Venue art shipped with the app, by the asset name content.json uses. */
 const ART = { "kerge-pin": "data/kerge-pin.png", "kerge-hero": "data/kerge-hero.jpg", underbar: "data/underbar.png", so: "data/so.png" };
 // Every other Discover hero is copied in by build.rs as data/<id>-hero.jpg.

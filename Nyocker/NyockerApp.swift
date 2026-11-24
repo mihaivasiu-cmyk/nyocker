@@ -78,7 +78,10 @@ struct RootView: View {
             }
             .environmentObject(station)
         } else {
-            StartScreen(phase: phase) { withAnimation { started = true } }
+            StartScreen(phase: phase) { choice in
+                tab = choice
+                withAnimation { started = true }
+            }
         }
     }
 
@@ -97,8 +100,11 @@ struct RootView: View {
 
 struct StartScreen: View {
     @Environment(\.theme) private var theme
+    @EnvironmentObject private var events: EventStore
+    @EnvironmentObject private var news: NewsStore
     let phase: DayPhase
-    let start: () -> Void
+    /// Opens the app on the tab the visitor picked.
+    let start: (Tab) -> Void
 
     private let photo = ArchivePhoto.ofTheDay
     private var photoNumber: Int { photo.flatMap { p in Content.shared.archive.firstIndex { $0.id == p.id } }.map { $0 + 1 } ?? 0 }
@@ -108,6 +114,47 @@ struct StartScreen: View {
         let lore = Content.shared.spots.filter { $0.category == .lore }.count
         return "\(Content.shared.spots.count - lore) spots · \(lore) legends · \(Content.shared.archive.count) pictures"
     }
+
+    private var mapHint: String {
+        let lore = Content.shared.spots.filter { $0.category == .lore }.count
+        return "\(Content.shared.spots.count - lore) spots · \(lore) legends"
+    }
+
+    /// The next event: its time if it is today, else its day, then the venue.
+    private var eventsHint: String {
+        guard let next = events.upcoming.min(by: { ($0.date ?? .distantFuture) < ($1.date ?? .distantFuture) }),
+              let date = next.date else { return "What's on in the district" }
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = Self.budapest
+        let day = calendar.isDateInToday(date) ? "Today" : Self.weekday.string(from: date)
+        return "\(day) \(Self.clock.string(from: date)) · \(next.venue)"
+    }
+
+    private var newsHint: String {
+        news.feed.items.max(by: { ($0.published ?? .distantPast) < ($1.published ?? .distantPast) })?.title
+            ?? "Stories from the district"
+    }
+
+    private var radioHint: String {
+        let radio = Content.shared.radio
+        return radio.first.map { "\(radio.count) picks · \($0.artist)" } ?? "Budapest underground"
+    }
+
+    private static let budapest = TimeZone(identifier: "Europe/Budapest") ?? .current
+    private static let clock: DateFormatter = {
+        let format = DateFormatter()
+        format.locale = Locale(identifier: "en_GB")
+        format.timeZone = budapest
+        format.dateFormat = "HH:mm"
+        return format
+    }()
+    private static let weekday: DateFormatter = {
+        let format = DateFormatter()
+        format.locale = Locale(identifier: "en_GB")
+        format.timeZone = budapest
+        format.dateFormat = "EEE"
+        return format
+    }()
 
     var body: some View {
         GeometryReader { geo in
@@ -151,21 +198,21 @@ struct StartScreen: View {
                                 .fixedSize(horizontal: false, vertical: true)
                             Text(photo.creditLine).font(.system(size: 11, design: .monospaced)).foregroundStyle(Color(hex: 0x95999D))
                         }
-                        .padding(.top, 14)
+                        .padding(.top, 12)
                         .overlay(Rectangle().fill(Color(hex: 0x3C3F44)).frame(height: 1), alignment: .top)
-                        .padding(.top, 16)
-                        HStack(spacing: 3) {
-                            ForEach(Content.shared.archive.indices, id: \.self) { index in
-                                Rectangle().fill(index + 1 < photoNumber ? Color(hex: 0xCC9F53)
-                                                 : index + 1 == photoNumber ? Color(hex: 0xF2EFE6) : Color(hex: 0x3C3F44))
-                                    .frame(height: 3)
-                            }
-                        }
-                        .padding(.top, 16)
-                        .accessibilityHidden(true)
+                        .padding(.top, 14)
                     }
-                    Button("Enter the district", action: start).buttonStyle(PrimaryButton(fill: Color(hex: 0xCC9F53)))
-                        .padding(.top, 22)
+                    VStack(spacing: 10) {
+                        HStack(spacing: 10) {
+                            EntryTile(title: "Map", icon: "map", hint: mapHint, primary: true) { start(.map) }
+                            EntryTile(title: "Events", icon: "calendar", hint: eventsHint) { start(.events) }
+                        }
+                        HStack(spacing: 10) {
+                            EntryTile(title: "News", icon: "newspaper", hint: newsHint) { start(.news) }
+                            EntryTile(title: "Radio", icon: "radio", hint: radioHint) { start(.radio) }
+                        }
+                    }
+                    .padding(.top, 18)
                     Text(tally).font(.system(size: 12, design: .monospaced)).foregroundStyle(Color(hex: 0x95999D))
                         .frame(maxWidth: .infinity).padding(.top, 10)
                 }
@@ -173,6 +220,50 @@ struct StartScreen: View {
                 .padding(.top, 12)
                 .padding(.bottom, 14)
             }
+        }
+    }
+}
+
+/// One of the start screen's four ways in. The map is the gold one.
+private struct EntryTile: View {
+    let title: String
+    let icon: String
+    let hint: String
+    var primary = false
+    let action: () -> Void
+
+    private var label: Color { primary ? .ink : Color(hex: 0xF2EFE6) }
+
+    var body: some View {
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 0) {
+                Image(systemName: icon)
+                    .font(.system(size: 20, weight: .regular))
+                    .foregroundStyle(primary ? Color.ink : Color(hex: 0xCC9F53))
+                Spacer(minLength: 8)
+                Text(title.uppercased())
+                    .font(.system(size: 15, weight: .bold)).tracking(1.5)
+                    .foregroundStyle(label)
+                Text(hint)
+                    .font(.system(size: 11, design: .monospaced))
+                    .foregroundStyle(primary ? Color(hex: 0x2A2418) : Color(hex: 0xA9ADB1))
+                    .lineLimit(1)
+                    .padding(.top, 2)
+            }
+            .frame(maxWidth: .infinity, minHeight: 88, alignment: .leading)
+            .padding(.horizontal, 14).padding(.vertical, 12)
+            .background(primary ? Color(hex: 0xCC9F53) : Color(hex: 0x202226), in: RoundedRectangle(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 12).stroke(primary ? Color.clear : Color(hex: 0x3C3F44)))
+            .contentShape(RoundedRectangle(cornerRadius: 12))
+        }
+        .buttonStyle(TileStyle())
+        .accessibilityLabel(title)
+        .accessibilityHint(hint)
+    }
+
+    private struct TileStyle: ButtonStyle {
+        func makeBody(configuration: Configuration) -> some View {
+            configuration.label.opacity(configuration.isPressed ? 0.8 : 1)
         }
     }
 }

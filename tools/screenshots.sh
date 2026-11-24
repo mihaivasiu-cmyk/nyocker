@@ -11,7 +11,7 @@ rm -rf "$OUT" && mkdir -p "$OUT"
 
 # Newest 6.3" Pro model this Xcode ships (iPhone 17 Pro, else 16 Pro).
 DEVICE_TYPE=$(xcrun simctl list devicetypes | grep -oE 'com\.apple\.CoreSimulator\.SimDeviceType\.iPhone-1[6-9]-Pro\b' | sort -V | tail -1)
-RUNTIME=$(xcrun simctl list runtimes | grep -oE 'com\.apple\.CoreSimulator\.SimRuntime\.iOS-[0-9-]+' | sort -V | tail -1)
+RUNTIME=$(xcrun simctl list runtimes | grep -oE 'com\.apple\.CoreSimulator\.SimRuntime\.iOS-[0-9]+(-[0-9]+)*' | sort -V | tail -1)
 echo "▸ $DEVICE_TYPE on $RUNTIME"
 UDID=$(xcrun simctl create nyocker-shots "$DEVICE_TYPE" "$RUNTIME")
 trap 'xcrun simctl shutdown "$UDID" >/dev/null 2>&1 || true; xcrun simctl delete "$UDID" >/dev/null 2>&1 || true' EXIT

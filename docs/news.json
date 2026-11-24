@@ -1,13 +1,61 @@
 {
  "version": 1,
- "updated": "2026-11-23T21:36:04Z",
+ "updated": "2026-11-24T20:41:38Z",
  "items": [
+  {
+   "id": "94c3eaedb46f",
+   "title": "Christmas Teleki Zsibi Flea Market- Saturday 12 December",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/christmas-teleki-zsibi-flea-market-saturday-12-december/",
+   "date": "2026-11-24T09:50:20Z",
+   "spots": [
+    "teleki"
+   ]
+  },
+  {
+   "id": "c4456eb6aece",
+   "title": "Karácsonyi Teleki Zsibi- december 12. szombat",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/karacsonyi-teleki-zsibi-december-12-szombat/",
+   "date": "2026-11-24T09:00:29Z",
+   "spots": [
+    "teleki"
+   ]
+  },
+  {
+   "id": "e856a051fe00",
+   "title": "Épületbontás a Szigony utca 39. szám alatt 2026. november 23.-december 18.",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/kozteruleti-lezarasok/2026/11/epuletbontas-a-szigony-utca-39-szam-alatt-2026-november-23-december-18/",
+   "date": "2026-11-24T08:52:24Z"
+  },
+  {
+   "id": "d67be286b748",
+   "title": "Megszorításokra készül Józsefváros: átalakítják az intézmények működését a parkolási rendszer miatt",
+   "source": "Origo",
+   "url": "https://www.origo.hu/itthon/2026/11/jozsefvaros-ntezmenyek-mukodese-parkolasi-rendszer",
+   "date": "2026-11-24T05:20:00Z"
+  },
+  {
+   "id": "89b142580267",
+   "title": "Újratervezi működését a VIII. kerület a parkolási rendszer átalakítása miatt",
+   "source": "Infostart",
+   "url": "https://infostart.hu/belfold/2026/11/24/ujratervezi-mukodeset-a-viii-kerulet-a-parkolasi-rendszer-atalakitasa-miatt",
+   "date": "2026-11-24T04:13:00Z"
+  },
   {
    "id": "dyms-final-invitation",
    "title": "Decolonize Your Mind Society closes its album trilogy with A Final Invitation To An Uncompromising Acrobatic Beam",
    "source": "New music",
    "url": "https://decolonizeyourmind.bandcamp.com/album/a-final-invitation-to-an-uncompromising-acrobatic-beam",
    "date": "2026-11-24T00:00:00Z"
+  },
+  {
+   "id": "9dd9399617ac",
+   "title": "Pénz, paripa, pislákoló patrónus",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/penz-paripa-pislakolo-patronus/",
+   "date": "2026-11-23T16:00:00Z"
   },
   {
    "id": "1de81a7e0af6",
@@ -38,10 +86,31 @@
    "date": "2026-11-23T07:29:46Z"
   },
   {
+   "id": "cd93a5a60c27",
+   "title": "Egerészölyv miatt akadt el a forgalom Józsefvárosban",
+   "source": "sokszinuvidek.24.hu",
+   "url": "https://sokszinuvidek.24.hu/mozaik/2026/11/23/serult-egereszolyv-jozsefvaros/",
+   "date": "2026-11-23T04:45:00Z"
+  },
+  {
+   "id": "11dcb02d443b",
+   "title": "Sérült egerészölyv okozott fennakadást Józsefvárosban, különleges mentőakció lett a vége",
+   "source": "Index",
+   "url": "https://index.hu/belfold/2026/11/23/jozsefvaros-kozterulet-felugyelok-serult-egereszolyv-magyar-madarmentok-alapitvany-fovarosi-allat-es-novenykert/",
+   "date": "2026-11-22T22:26:00Z"
+  },
+  {
    "id": "5e56480e1a28",
    "title": "A városi eső nyomában",
    "source": "Józsefváros Újság",
    "url": "https://jozsefvarosujsag.hu/a-varosi-eso-nyomaban/",
+   "date": "2026-11-22T16:00:00Z"
+  },
+  {
+   "id": "fa9f2c9946a7",
+   "title": "Nem hétköznapi ragadozót kerülgettek az autósok Józsefvárosban: a kerületi rendészeknek kellett beavatkozniuk – fotók",
+   "source": "hirnavigator.hu",
+   "url": "https://hirnavigator.hu/hir/11055752-nem-hetkoznapi-ragadozot-kerulgettek-az-autosok-jozsefvarosban-a-keruleti-rendeszeknek-kellett-beavatkozniuk-fotok",
    "date": "2026-11-22T16:00:00Z"
   },
   {
@@ -64,6 +133,16 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/gyermekjogok-vilagnapja-jozsefvarosban-a-gyerekeke-a-foszerep/",
    "date": "2026-11-20T08:54:00Z"
+  },
+  {
+   "id": "033acf4b3312",
+   "title": "5 hajmeresztő helyszín, ahol villámgyorsan érkező babák születtek – A Blaha Lujza tér is köztük van!",
+   "source": "gyerekszoba.hu",
+   "url": "https://gyerekszoba.hu/baba/hajmereszto-szulesi-helyszinek-blaha-lujza-ter/",
+   "date": "2026-11-19T16:00:00Z",
+   "spots": [
+    "blaha"
+   ]
   },
   {
    "id": "56712324902e",
@@ -357,76 +436,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/kozosseg-es-kerulet/kituntetesek/2026/11/lathatatlan-tanoda/",
    "date": "2026-11-07T19:56:27Z"
-  },
-  {
-   "id": "ef244225ad02",
-   "title": "Gégény Noémi",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/kozosseg-es-kerulet/kituntetesek/2026/11/gegeny-noemi/",
-   "date": "2026-11-07T19:54:39Z"
-  },
-  {
-   "id": "48cb59267894",
-   "title": "Kazal Tamás",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/kozosseg-es-kerulet/kituntetesek/2026/11/kazal-tamas/",
-   "date": "2026-11-07T19:53:11Z"
-  },
-  {
-   "id": "b02e0805f3b6",
-   "title": "Takács Gábor",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/kozosseg-es-kerulet/kituntetesek/2026/11/takacs-gabor/",
-   "date": "2026-11-07T19:51:47Z"
-  },
-  {
-   "id": "28252c8f0d45",
-   "title": "Gláser Jakab Emlékalapítvány",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/kozosseg-es-kerulet/kituntetesek/2026/11/glaser-jakab-emlekalapitvany/",
-   "date": "2026-11-07T19:47:39Z"
-  },
-  {
-   "id": "df05989b6e38",
-   "title": "Átadtuk Józsefváros kitüntetettjeinek díjait",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/atadtuk-jozsefvaros-kituntetettjeinek-dijait-2/",
-   "date": "2026-11-07T17:08:22Z"
-  },
-  {
-   "id": "1493cb5921e1",
-   "title": "Józsefváros kitüntetettjeinek díjátadója – 2026",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/jozsefvaros-kituntetettjeinek-dijatadoja-2026/",
-   "date": "2026-11-06T17:58:17Z"
-  },
-  {
-   "id": "5bb8977612fb",
-   "title": "Téli nyitvatartás a Tolnai kertben",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/teli-nyitvatartas-a-tolnai-kertben/",
-   "date": "2026-11-06T17:04:12Z"
-  },
-  {
-   "id": "7ea45d74d175",
-   "title": "SÉTANAPLÓ 1956 – Járja végig az ‘56-os forradalom helyszíneit!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/setanaplo-1956-jarja-vegig-az-56-os-forradalom-helyszineit/",
-   "date": "2026-11-05T18:56:53Z"
-  },
-  {
-   "id": "d0b327d43f32",
-   "title": "Ki viszi tovább a legendás Öcsi étkezdét? A tulajdonos továbbadná a frissen sercegő panír és a közvetlen vendéglátás titkait",
-   "source": "Telex",
-   "url": "https://telex.hu/gasztro/2026/11/05/elado-az-ocsi-etkezde-tulajdonosa-segitene-tovabbvinni-a-vevonek",
-   "date": "2026-11-05T13:05:59Z"
-  },
-  {
-   "id": "c78df7a5fa0e",
-   "title": "Télen is vár a Dankó Klub!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/telen-is-var-a-danko-klub/",
-   "date": "2026-11-04T13:41:10Z"
   }
  ]
 }

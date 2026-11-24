@@ -233,6 +233,8 @@ struct BandcampEmbeddedPlayer: UIViewRepresentable {
         let configuration = WKWebViewConfiguration()
         configuration.allowsInlineMediaPlayback = true
         configuration.mediaTypesRequiringUserActionForPlayback = []
+        // Keep Bandcamp cookies and storage in memory only, never on disk between sessions.
+        configuration.websiteDataStore = .nonPersistent()
         let webView = WKWebView(frame: .zero, configuration: configuration)
         webView.isOpaque = false
         webView.backgroundColor = UIColor(red: 16/255, green: 14/255, blue: 38/255, alpha: 1)

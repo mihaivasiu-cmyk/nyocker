@@ -1,0 +1,31 @@
+name: App Store screenshots
+
+# Run from the Actions tab. Captures the start screen and each tab on a 6.3" Dynamic Island
+# iPhone (1206 × 2622, the size App Store Connect asks for) and uploads them as an artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "Mac to build on"
+        type: choice
+        default: xcode-27
+        options: [xcode-27, macos-26]
+
+jobs:
+  capture:
+    runs-on: ${{ inputs.runner || 'xcode-27' }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick newest Xcode
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_2[6-9]*.app | grep -v beta | sort -V | tail -1)"
+          xcodebuild -version
+      - name: Archive photos
+        run: python3 pipeline/fetch_archive.py --if-missing
+      - name: Capture
+        run: tools/screenshots.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-store-screenshots
+          path: build/screenshots/*.png

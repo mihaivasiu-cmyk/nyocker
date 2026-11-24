@@ -1,22 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-23T21:36:12Z",
+ "updated": "2026-11-24T23:54:12Z",
  "items": [
-  {
-   "id": "e458506b155f",
-   "title": "Karaokedd",
-   "venue": "Kék Ló",
-   "start": "2026-11-24T00:00+01:00",
-   "source": "sheet:Kék Ló"
-  },
-  {
-   "id": "26c6ad8718b2",
-   "title": "Alex torres",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-11-24T20:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
-  },
   {
    "id": "a915c8103d17",
    "title": "Kerényi Robi & Gyárfás Attila",

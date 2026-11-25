@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Megelégelték a dubajiak a bömbölő szuperkocsikat, több százat foglaltak már le — Infostart (2026-11-24) <https://infostart.hu/kulfold/2026/11/25/megelegeltek-a-dubajiak-a-bombolo-szuperkocsikat-tobb-szazat-foglaltak-mar-le> `fc687e42dbab`
 - [ ] Kigyulladt egy családi ház Kisbéren, egy embert már nem sikerült megmenteni — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/25/kigyulladt-egy-csaladi-haz-kisberen-egy-embert-mar-nem-sikerult-megmenteni> `2a4d6f87f81b`
 - [ ] A kitoloncolás réme fenyegeti a Százados úti Művésztelep alkotóit — qubit.hu (2026-11-24) <https://qubit.hu/2026/11/25/a-kitoloncolas-reme-fenyegeti-a-szazados-uti-muvesztelep-alkotoit> `20a32f414cb4`
 - [ ] 15+ nagyszerű korcsolyapálya Budapesten, ahol felejthetetlen téli élmények várnak — funzine.hu (2026-11-24) <https://funzine.hu/2026/11/25/goodapest/15-nagyszeru-korcsolyapalya-budapesten-ahol-felejthetetlen-teli-elmenyek-varnak/> `a1285ea0a27d`
@@ -15,6 +16,7 @@ Untouched stories disappear after 14 days.
 - [ ] Tele indulattal, mint maga Cantona volt: kijött az előzetes az egyik legjobb és legbalhésabb focista filmjéhez — hirnavigator.hu (2026-11-24) <https://hirnavigator.hu/hir/11061720-tele-indulattal-mint-maga-cantona-volt-kijott-az-elozetes-az-egyik-legjobb-es-legbalhesabb-focista-filmjehez> `94c8560a6a52`
 - [ ] Pikó után Jámbor és az Utcáról Lakásba is feljelentette a legbolondabb VIII. kerületi Facebook-oldalt — 444 (2026-11-23) <https://444.hu/2026/11/24/piko-utan-jambor-es-az-utcarol-lakasba-is-feljelentette-a-legbolondabb-viii-keruleti-facebook-oldalt> `b4a192e57283`
 - [ ] A NATO komolyan veszi, Moszkva hangulatkeltésnek nevezi az orosz űr-atomfegyvert — Infostart (2026-11-23) <https://infostart.hu/tudositoink/2026/11/24/a-nato-komolyan-veszi-moszkva-hangulatkeltesnek-nevezi-az-orosz-ur-atomfegyvert> `eeb131589588`
+- [ ] Egész héten ülésezik a parlament: ezekről a témákról tárgyalnak a képviselők – Magyar Péter is felszólal hétfőn — hirnavigator.hu (2026-11-22) <https://hirnavigator.hu/hir/11055348-egesz-heten-ulesezik-a-parlament-ezekrol-a-temakrol-targyalnak-a-kepviselok-magyar-peter-is-felszolal-hetfon> `3eb2d26440f8`
 - [ ] Nem hétköznapi ragadozót kerülgettek az autósok Józsefvárosban: a kerületi rendészeknek kellett beavatkozniuk – fotók — msn.com (2026-11-22) <https://www.msn.com/hu-hu/hirek/other/nem-h%C3%A9tk%C3%B6znapi-ragadoz%C3%B3t-ker%C3%BClgettek-az-aut%C3%B3sok-j%C3%B3zsefv%C3%A1rosban-a-ker%C3%BCleti-rend%C3%A9szeknek-kellett-beavatkozniuk-fot%C3%B3k/ar-AA2i1mKs> `91d4ffdd8b31`
 - [ ] Magyar Péter miniszterelnöki díját kapta Békéscsaba, Gyula pedig frissen alapított elismerést — beol.hu (2026-11-22) <https://www.beol.hu/helyi-kozelet/2026/11/viragos-magyarorszag-bekescsaba-gyula-dij> `95e10c5bbdbe`
 - [ ] A Carson Coma odaszólt Vininek, aztán mögötte kötött ki a toplistán — hirnavigator.hu (2026-11-22) <https://hirnavigator.hu/hir/11055793-a-carson-coma-odaszolt-vininek-aztan-mogotte-kotott-ki-a-toplistan> `979ff5599d79`

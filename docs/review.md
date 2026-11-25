@@ -3,6 +3,9 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Kigyulladt egy családi ház Kisbéren, egy embert már nem sikerült megmenteni — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/25/kigyulladt-egy-csaladi-haz-kisberen-egy-embert-mar-nem-sikerult-megmenteni> `2a4d6f87f81b`
+- [ ] A kitoloncolás réme fenyegeti a Százados úti Művésztelep alkotóit — qubit.hu (2026-11-24) <https://qubit.hu/2026/11/25/a-kitoloncolas-reme-fenyegeti-a-szazados-uti-muvesztelep-alkotoit> `20a32f414cb4`
+- [ ] 15+ nagyszerű korcsolyapálya Budapesten, ahol felejthetetlen téli élmények várnak — funzine.hu (2026-11-24) <https://funzine.hu/2026/11/25/goodapest/15-nagyszeru-korcsolyapalya-budapesten-ahol-felejthetetlen-teli-elmenyek-varnak/> `a1285ea0a27d`
 - [ ] Az Oroszországra gyakorolt nyomás fokozását kéri az amerikai kongresszustól az ukrán elnök – a nap hírei — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/24/az-oroszorszagra-gyakorolt-nyomas-fokozasat-keri-az-amerikai-kongresszustol-az-ukran-elnok-a-nap-hirei> `1487bb770172`
 - [ ] Megszorításokra készül Józsefváros: átalakítják az intézmények működését a parkolási rendszer miatt — Origo (2026-11-24) <https://www.origo.hu/itthon/2026/11/jozsefvaros-ntezmenyek-mukodese-parkolasi-rendszer> `d67be286b748`
 - [ ] Oscar-díjas magyar szakemberrel és egy rakás magyar színésszel forgatták az APPLE TV új krimisorozatát — port.hu (2026-11-24) <https://port.hu/cikk/stream/oscar-dijas-magyar-szakemberrel-es-egy-rakas-magyar-szinesszel-forgattak-az-apple-tv-uj-krimisorozatat/article-132948> `0024e5953d87`
@@ -48,8 +51,5 @@ Untouched stories disappear after 14 days.
 - [ ] MEGINT A CD AZ ÚJ BAKELIT? Az úgynevezett vinylreneszánszról, 2. rész — hirnavigator.hu (2026-11-12) <https://hirnavigator.hu/hir/11014142-megint-a-cd-az-uj-bakelit-az-ugynevezett-vinylreneszanszrol-2-resz> `0d506a8af5c0`
 - [ ] Nie mieli pieniędzy nawet na zakup działki, ale chcieli budować osiedle idealne. Poznaj Orczy Fórum w Budapeszcie — architektura.muratorplus.pl (2026-11-12) <https://architektura.muratorplus.pl/prezentacje/realizacje/nie-mieli-pieniedzy-nawet-na-zakup-dzialki-ale-chcieli-budowac-osiedle-idealne-poznaj-orczy-forum-w-budapeszcie-aa-ad2C-Cpsp-dMAi.html> `3db7bc4ecc9f`
 - [ ] Újabb három hónapra befagyasztották az Airbnb-piacot — msn.com (2026-11-11) <https://www.msn.com/hu-hu/hirek/other/%C3%BAjabb-h%C3%A1rom-h%C3%B3napra-befagyasztott%C3%A1k-az-airbnb-piacot/ar-AA2heBdQ> `9ca71d3d9070`
-- [ ] 19,2 milliárd forint volt a tét: kihúzták az Eurojackpot keddi nyerőszámait — hirnavigator.hu (2026-11-10) <https://hirnavigator.hu/hir/11004611-19-2-milliard-forint-volt-a-tet-kihuztak-az-eurojackpot-keddi-nyeroszamait> `e27e2a14b308`
-- [ ] Egy józsefvárosi loft, ahol nappal reklámfilmek forognak, este exkluzív vacsorákat rendeznek — hirnavigator.hu (2026-11-10) <https://hirnavigator.hu/hir/11004597-egy-jozsefvarosi-loft-ahol-nappal-reklamfilmek-forognak-este-exkluziv-vacsorakat-rendeznek> `d98c748e34f9`
-- [ ] Most érkezett, brutális esőzés tombol: ekkor tisztul ki végre az ég — hirnavigator.hu (2026-11-10) <https://hirnavigator.hu/hir/11002998-most-erkezett-brutalis-esozes-tombol-ekkor-tisztul-ki-vegre-az-eg> `7491180ab355`
 
 <!-- rejected:  -->

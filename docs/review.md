@@ -3,6 +3,12 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Eldőlt: korlátozzák az Airbnb-zést Józsefvárosban – íme a részletek — Infostart (2026-11-26) <https://infostart.hu/belfold/2026/11/26/eldolt-korlatozzak-az-airbnb-zest-jozsefvarosban-ime-a-reszletek> `7e6c125c9c22`
+- [ ] Vége a korlátlan airbnb-zésnek Józsefvárosban, 2027-től szigorú szabályok lépnek életbe — Index (2026-11-26) <https://index.hu/belfold/2026/11/26/jozsefvaros-viii-kerulet-piko-andras-airbnb-szabalyozas/> `6167e78cdbf4`
+- [ ] Újabb budapesti kerület döntött arról, hogy mi lesz az Airbnb-szállásokkal — privatbankar.hu (2026-11-26) <https://privatbankar.hu/cikkek/ingatlan/ujabb-budapesti-kerulet-dontott-arrol-hogy-mi-lesz-az-airbnb-szallasokkal.html> `1068f90118f2`
+- [ ] Eldőlt a józsefvárosi Airbnb-lakások sorsa — mfor.hu (2026-11-26) <https://mfor.hu/cikkek/ingatlan/eldolt-a-jozsefvarosi-airbnb-lakasok-sorsa.html> `77eeef220422`
+- [ ] Ingyenes korcsolyapályák Budapesten: itt csúszkálhatsz belépő nélkül idén télen — femina.hu (2026-11-26) <https://femina.hu/terasz/ingyenes-korcsolyapalyak-budapesten/> `85c1a4a60561`
+- [ ] Januártól életbe lép Józsefváros Airbnb-szabályozása — 444 (2026-11-25) <https://444.hu/2026/11/26/januartol-eletbe-lep-jozsefvaros-airbnb-szabalyozasa> `73b52caeb38d`
 - [ ] Megelégelték a dubajiak a bömbölő szuperkocsikat, több százat foglaltak már le — Infostart (2026-11-24) <https://infostart.hu/kulfold/2026/11/25/megelegeltek-a-dubajiak-a-bombolo-szuperkocsikat-tobb-szazat-foglaltak-mar-le> `fc687e42dbab`
 - [ ] Kigyulladt egy családi ház Kisbéren, egy embert már nem sikerült megmenteni — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/25/kigyulladt-egy-csaladi-haz-kisberen-egy-embert-mar-nem-sikerult-megmenteni> `2a4d6f87f81b`
 - [ ] A kitoloncolás réme fenyegeti a Százados úti Művésztelep alkotóit — qubit.hu (2026-11-24) <https://qubit.hu/2026/11/25/a-kitoloncolas-reme-fenyegeti-a-szazados-uti-muvesztelep-alkotoit> `20a32f414cb4`

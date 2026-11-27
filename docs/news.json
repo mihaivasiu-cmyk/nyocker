@@ -1,13 +1,27 @@
 {
  "version": 1,
- "updated": "2026-11-27T12:20:55Z",
+ "updated": "2026-11-27T23:27:38Z",
  "items": [
+  {
+   "id": "bc69121c7e0d",
+   "title": "Rövidtávú szálláskiadás Józsefvárosban – így változnak a feltételek 2027. január 1-től",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/rovidtavu-szallaskiadas-jozsefvarosban-igy-valtoznak-a-feltetelek-2027-januar-1-tol/",
+   "date": "2026-11-27T15:12:51Z"
+  },
   {
    "id": "a4253588e3fa",
    "title": "Amint lesz rá elég pénz, új trolivezetékek épülhetnek Józsefvárosban és Kőbányán",
    "source": "Telex",
    "url": "https://telex.hu/belfold/2026/11/27/amint-lesz-ra-eleg-penz-uj-trolivezetekek-epulhetnek-jozsefvarosban-es-kobanyan",
    "date": "2026-11-27T11:44:12Z"
+  },
+  {
+   "id": "46de838c9318",
+   "title": "Megnyitott az Életmentő Pont",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/megnyitott-az-eletmento-pont/",
+   "date": "2026-11-27T09:00:00Z"
   },
   {
    "id": "27295e4be268",
@@ -422,20 +436,6 @@
    "source": "Józsefváros Újság",
    "url": "https://jozsefvarosujsag.hu/amikor-mindenki-hozzatesz-egy-kicsit-a-varoskep-tonkretetelehez/",
    "date": "2026-11-09T23:04:00Z"
-  },
-  {
-   "id": "184c99a37cb3",
-   "title": "Közösségi fogadóóra a Corvin negyed, Orczy negyed, Losonci negyed és Magdolna negyed lakóinak",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/kozossegi-fogadoora-a-corvin-negyed-orczy-negyed-losonci-negyed-es-magdolna-negyed-lakoinak/",
-   "date": "2026-11-09T07:46:00Z"
-  },
-  {
-   "id": "f8d999fb632e",
-   "title": "Remekeltek a deák diákosok a rendőrség alkotópályázatán",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/remekeltek-a-deak-diakosok-a-rendorseg-alkotopalyazatan/",
-   "date": "2026-11-09T05:33:00Z"
   }
  ]
 }

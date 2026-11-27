@@ -5,6 +5,7 @@ Untouched stories disappear after 14 days.
 
 - [ ] Jelentős trolibuszfejlesztéssel léphet előre Kőbánya és Józsefváros — magyarepitok.hu (2026-11-27) <https://magyarepitok.hu/kotott-palya/2026/11/jelentos-trolibuszfejlesztessel-lephet-elore-kobanya-es-jozsefvaros> `2fcce53f38b9`
 - [ ] Döntött a Corvin Plaza, hajléktalanok helyett csak a "megbízhatónak tűnő" embereket engedik be éjszakára — Hírstart (2026-11-27) <https://www.hirstart.hu/hk/20261127_ejszakara_lezarjak_a_corvin_plaza_passzazsat_de_a_megbizhatonak_tuno_embereket_atengedik> `bc88bd7556c1`
+- [ ] Aki csönget, átmehet: zárás után is átengedik az embereket a Corvin Plazán — Blikk (2026-11-27) <https://www.blikk.hu/aktualis/belfold/corvin-plaza-passzazsat-ejszakara-lezarjak-de-atengedik-az-embereket/h33vmv6> `9ae8f619f03d`
 - [ ] Módosulnak a helyi adók Józsefvárosban 2027-től — tht.hu (2026-11-26) <https://www.tht.hu/hirek/modosulnak-a-helyi-adok-jozsefvarosban-2027-tol/3330> `0a1283087481`
 - [ ] Eldőlt: korlátozzák az Airbnb-zést Józsefvárosban – íme a részletek — Infostart (2026-11-26) <https://infostart.hu/belfold/2026/11/26/eldolt-korlatozzak-az-airbnb-zest-jozsefvarosban-ime-a-reszletek> `7e6c125c9c22`
 - [ ] Vége a korlátlan airbnb-zésnek Józsefvárosban, 2027-től szigorú szabályok lépnek életbe — Index (2026-11-26) <https://index.hu/belfold/2026/11/26/jozsefvaros-viii-kerulet-piko-andras-airbnb-szabalyozas/> `6167e78cdbf4`

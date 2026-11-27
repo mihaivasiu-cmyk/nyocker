@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-27T01:44:18Z",
+ "updated": "2026-11-27T12:20:59Z",
  "items": [
   {
    "id": "79015c434548",
@@ -143,6 +143,13 @@
    "title": "Kanada kaosz szilveszter",
    "venue": "Kék Ló",
    "start": "2026-12-31T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "c4f97d3017f8",
+   "title": "szilveszter after 06:00",
+   "venue": "Kék Ló",
+   "start": "2027-01-01T00:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

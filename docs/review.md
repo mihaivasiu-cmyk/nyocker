@@ -3,11 +3,20 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Jelentős trolibuszfejlesztéssel léphet előre Kőbánya és Józsefváros — magyarepitok.hu (2026-11-27) <https://magyarepitok.hu/kotott-palya/2026/11/jelentos-trolibuszfejlesztessel-lephet-elore-kobanya-es-jozsefvaros> `2fcce53f38b9`
+- [ ] Döntött a Corvin Plaza, hajléktalanok helyett csak a "megbízhatónak tűnő" embereket engedik be éjszakára — Hírstart (2026-11-27) <https://www.hirstart.hu/hk/20261127_ejszakara_lezarjak_a_corvin_plaza_passzazsat_de_a_megbizhatonak_tuno_embereket_atengedik> `bc88bd7556c1`
+- [ ] Módosulnak a helyi adók Józsefvárosban 2027-től — tht.hu (2026-11-26) <https://www.tht.hu/hirek/modosulnak-a-helyi-adok-jozsefvarosban-2027-tol/3330> `0a1283087481`
 - [ ] Eldőlt: korlátozzák az Airbnb-zést Józsefvárosban – íme a részletek — Infostart (2026-11-26) <https://infostart.hu/belfold/2026/11/26/eldolt-korlatozzak-az-airbnb-zest-jozsefvarosban-ime-a-reszletek> `7e6c125c9c22`
 - [ ] Vége a korlátlan airbnb-zésnek Józsefvárosban, 2027-től szigorú szabályok lépnek életbe — Index (2026-11-26) <https://index.hu/belfold/2026/11/26/jozsefvaros-viii-kerulet-piko-andras-airbnb-szabalyozas/> `6167e78cdbf4`
 - [ ] Újabb budapesti kerület döntött arról, hogy mi lesz az Airbnb-szállásokkal — privatbankar.hu (2026-11-26) <https://privatbankar.hu/cikkek/ingatlan/ujabb-budapesti-kerulet-dontott-arrol-hogy-mi-lesz-az-airbnb-szallasokkal.html> `1068f90118f2`
 - [ ] Eldőlt a józsefvárosi Airbnb-lakások sorsa — mfor.hu (2026-11-26) <https://mfor.hu/cikkek/ingatlan/eldolt-a-jozsefvarosi-airbnb-lakasok-sorsa.html> `77eeef220422`
 - [ ] Ingyenes korcsolyapályák Budapesten: itt csúszkálhatsz belépő nélkül idén télen — femina.hu (2026-11-26) <https://femina.hu/terasz/ingyenes-korcsolyapalyak-budapesten/> `85c1a4a60561`
+- [ ] Józsefvárosban megszületett a döntés az Airbnb-lakásokról — economx.hu (2026-11-26) <https://www.economx.hu/belfold/2026/11/26/jozsefvaros-airbnb-korlatozas-tilalom-engedely-rovid-tavu-kiadas/> `298796c3a12e`
+- [ ] Upor László az SZFE-ről: Akik rengeteget veszítettek, azoknak igenis jár, hogy elhangozzék, kiálltatok valamiért, amiért ki kell állni — 444 (2026-11-26) <https://444.hu/2026/11?before=WyIyMDI2LTExLTI2IDEwOjQyOjUyIl0%3D> `cfb614c7b707`
+- [ ] Börtönbe megy az ápoló, aki 20-25 ezer forintért árulta a hamis védettségi igazolványokat — hirnavigator.hu (2026-11-26) <https://hirnavigator.hu/hir/11071803-bortonbe-megy-az-apolo-aki-20-25-ezer-forintert-arulta-a-hamis-vedettsegi-igazolvanyokat> `18c69bf17bcd`
+- [ ] Új séfduóval és fogásokkal frissült az Arquitecto Pitpit, de a spanyol életérzés marad — We Love Budapest (2026-11-26) <https://welovebudapest.com/cikk/2026/11/26/arquitecto-pitpit-tapasbar-uj-sef-szegho-marton-boros-andras-uj-etlap/> `4b6d6bbba03b`
+- [ ] Több mint három hónap után ideiglenesen megnyílt a hajóút a Dunán Paksnál — hirnavigator.hu (2026-11-26) <https://hirnavigator.hu/hir/11075060-tobb-mint-harom-honap-utan-ideiglenesen-megnyilt-a-hajout-a-dunan-paksnal> `a734e68b51e5`
+- [ ] Újabb kerületben szavazták meg az Airbnb-korlátozást — piacesprofit.hu (2026-11-26) <https://piacesprofit.hu/cikkek/gazdasag/ujabb-keruletben-szavaztak-meg-az-airbnb-korlatozast.html> `ed9d091f346e`
 - [ ] Januártól életbe lép Józsefváros Airbnb-szabályozása — 444 (2026-11-25) <https://444.hu/2026/11/26/januartol-eletbe-lep-jozsefvaros-airbnb-szabalyozasa> `73b52caeb38d`
 - [ ] Megelégelték a dubajiak a bömbölő szuperkocsikat, több százat foglaltak már le — Infostart (2026-11-24) <https://infostart.hu/kulfold/2026/11/25/megelegeltek-a-dubajiak-a-bombolo-szuperkocsikat-tobb-szazat-foglaltak-mar-le> `fc687e42dbab`
 - [ ] Kigyulladt egy családi ház Kisbéren, egy embert már nem sikerült megmenteni — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/25/kigyulladt-egy-csaladi-haz-kisberen-egy-embert-mar-nem-sikerult-megmenteni> `2a4d6f87f81b`

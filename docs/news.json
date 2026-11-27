@@ -1,7 +1,21 @@
 {
  "version": 1,
- "updated": "2026-11-26T16:54:37Z",
+ "updated": "2026-11-27T01:44:14Z",
  "items": [
+  {
+   "id": "b49a6327178f",
+   "title": "Józsefváros télen is segít! 2026/27",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/jozsefvaros-telen-is-segit-2026-27/",
+   "date": "2026-11-26T17:06:42Z"
+  },
+  {
+   "id": "2e1b3fd2346b",
+   "title": "Idén is megnyitott Józsefvárosban az Életmentő Pont",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/iden-is-megnyitott-jozsefvarosban-az-eletmento-pont/",
+   "date": "2026-11-26T16:56:52Z"
+  },
   {
    "id": "3be353a1d780",
    "title": "Megvannak a 2026-os józsefvárosi Részvételi költségvetés nyertes ötletei",
@@ -422,20 +436,6 @@
    "source": "Józsefváros Újság",
    "url": "https://jozsefvarosujsag.hu/ok-kaptak-iden-jozsefvaros-kitunteteseit/",
    "date": "2026-11-08T08:36:00Z"
-  },
-  {
-   "id": "64c1c5b4674b",
-   "title": "Szilágyi Lenke",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/kozosseg-es-kerulet/kituntetesek/2026/11/szilagyi-lenke/",
-   "date": "2026-11-07T20:05:40Z"
-  },
-  {
-   "id": "bd6be10dd17b",
-   "title": "Farkas Gyula (posztumusz)",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/kozosseg-es-kerulet/kituntetesek/2026/11/farkas-gyula-posztumusz/",
-   "date": "2026-11-07T20:04:03Z"
   }
  ]
 }

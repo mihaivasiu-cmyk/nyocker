@@ -1,15 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-26T03:34:40Z",
+ "updated": "2026-11-27T01:44:18Z",
  "items": [
-  {
-   "id": "b5211d950e3f",
-   "title": "Open Jam with Muftaking",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-11-26T10:30+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
-  },
   {
    "id": "79015c434548",
    "title": "Csángós Táncház a Zsírban",
@@ -172,7 +164,8 @@
    "title": "Goa Night with Toge,Oleg,Lissza",
    "venue": "Kék Ló",
    "start": "2027-01-16T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://facebook.com/events/s/orion-elefant-a-kek-loban/1528436455766362/"
   },
   {
    "id": "1ef1d8d04c0a",

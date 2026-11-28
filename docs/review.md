@@ -18,6 +18,7 @@ Untouched stories disappear after 14 days.
 - [ ] Új séfduóval és fogásokkal frissült az Arquitecto Pitpit, de a spanyol életérzés marad — We Love Budapest (2026-11-26) <https://welovebudapest.com/cikk/2026/11/26/arquitecto-pitpit-tapasbar-uj-sef-szegho-marton-boros-andras-uj-etlap/> `4b6d6bbba03b`
 - [ ] Több mint három hónap után ideiglenesen megnyílt a hajóút a Dunán Paksnál — hirnavigator.hu (2026-11-26) <https://hirnavigator.hu/hir/11075060-tobb-mint-harom-honap-utan-ideiglenesen-megnyilt-a-hajout-a-dunan-paksnal> `a734e68b51e5`
 - [ ] Újabb kerületben szavazták meg az Airbnb-korlátozást — piacesprofit.hu (2026-11-26) <https://piacesprofit.hu/cikkek/gazdasag/ujabb-keruletben-szavaztak-meg-az-airbnb-korlatozast.html> `ed9d091f346e`
+- [ ] A független színházak is kifogásolják a Tisza-kormány támogatási rendszerének átláthatatlanságát — hirnavigator.hu (2026-11-26) <https://hirnavigator.hu/hir/11071334-a-fuggetlen-szinhazak-is-kifogasoljak-a-tisza-kormany-tamogatasi-rendszerenek-atlathatatlansagat> `4f9daa852e0c`
 - [ ] Januártól életbe lép Józsefváros Airbnb-szabályozása — 444 (2026-11-25) <https://444.hu/2026/11/26/januartol-eletbe-lep-jozsefvaros-airbnb-szabalyozasa> `73b52caeb38d`
 - [ ] Megelégelték a dubajiak a bömbölő szuperkocsikat, több százat foglaltak már le — Infostart (2026-11-24) <https://infostart.hu/kulfold/2026/11/25/megelegeltek-a-dubajiak-a-bombolo-szuperkocsikat-tobb-szazat-foglaltak-mar-le> `fc687e42dbab`
 - [ ] Kigyulladt egy családi ház Kisbéren, egy embert már nem sikerült megmenteni — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/25/kigyulladt-egy-csaladi-haz-kisberen-egy-embert-mar-nem-sikerult-megmenteni> `2a4d6f87f81b`
@@ -66,6 +67,5 @@ Untouched stories disappear after 14 days.
 - [ ] Szerdától Budaörsnél szűkül az M7-es, Diósdnál az M0-n is sávlezárásra kell készülni — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/szerdatol-budaorsnel-szukul-az-m7-es-diosdnal-az-m0-n-is-savlezarasra-kell-keszulni/> `b191f0d3c46c`
 - [ ] Válsághelyzet az Országos Baleseti Intézetben: felmondott 13 intenzíves szakápoló — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/valsaghelyzet-az-orszagos-baleseti-intezetben-felmondott-13-intenzives-szakapolo/> `0b5abd7b8892`
 - [ ] A titkos kazamatarendszer nyomaira sem 1956-ban, sem a rendszerváltás után nem sikerült még rálelni — Index (2026-11-15) <https://index.hu/kultur/jardasziget/2026/11/15/ii.-janos-pal-papa-ter-budapest-nepopera/> `522d1898221b`
-- [ ] Megindult a lejtmenet: a főváros 12 kerületében kezdtek csökkenni a lakásárak — Portfolio (2026-11-13) <https://www.portfolio.hu/ingatlan/20261113/megindult-a-lejtmenet-a-fovaros-12-keruleteben-kezdtek-csokkenni-a-lakasarak-876226> `da5538cf8b6d`
 
 <!-- rejected:  -->

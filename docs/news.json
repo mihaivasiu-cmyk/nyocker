@@ -1,7 +1,14 @@
 {
  "version": 1,
- "updated": "2026-11-27T23:27:38Z",
+ "updated": "2026-11-28T17:33:08Z",
  "items": [
+  {
+   "id": "5283f851d5a0",
+   "title": "Húszmillió forintot oszt szét Józsefváros az őszi civil pályázaton",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/huszmillio-forintot-oszt-szet-jozsefvaros-az-oszi-civil-palyazaton/",
+   "date": "2026-11-28T06:01:00Z"
+  },
   {
    "id": "bc69121c7e0d",
    "title": "Rövidtávú szálláskiadás Józsefvárosban – így változnak a feltételek 2027. január 1-től",
@@ -429,13 +436,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/a-jozsefvarosi-rendeszet-2026-oktober-19-november-1-kozotti-intezkedesi-statisztikaja/",
    "date": "2026-11-10T09:16:59Z"
-  },
-  {
-   "id": "cf80507b6def",
-   "title": "Amikor mindenki hozzátesz egy kicsit a városkép tönkretételéhez",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/amikor-mindenki-hozzatesz-egy-kicsit-a-varoskep-tonkretetelehez/",
-   "date": "2026-11-09T23:04:00Z"
   }
  ]
 }

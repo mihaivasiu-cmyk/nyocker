@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T00:17:12Z",
+ "updated": "2026-11-30T22:36:03Z",
  "items": [
   {
    "id": "ab1837debe8e",
@@ -17,6 +17,13 @@
    "start": "2026-12-01T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "bb4cf2d8096d",
+   "title": "Totál trash debüt",
+   "venue": "Kék Ló",
+   "start": "2026-12-02T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "b7db2fd43feb",
@@ -109,6 +116,13 @@
    "spot": "kerge"
   },
   {
+   "id": "3e08735da8dd",
+   "title": "Extravagant tropical carnival",
+   "venue": "Kék Ló",
+   "start": "2026-12-23T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "3f8a28eae41e",
    "title": "Ceruza zuzmo buli",
    "venue": "Kék Ló",
@@ -144,6 +158,13 @@
    "source": "sheet:Kék Ló"
   },
   {
+   "id": "1dc8e7d35637",
+   "title": "Mad4mat",
+   "venue": "Kék Ló",
+   "start": "2027-01-09T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "918d4101ed1e",
    "title": "Savatar",
    "venue": "Kék Ló",
@@ -157,6 +178,13 @@
    "start": "2027-01-16T00:00+01:00",
    "source": "sheet:Kék Ló",
    "link": "https://facebook.com/events/s/orion-elefant-a-kek-loban/1528436455766362/"
+  },
+  {
+   "id": "cb74811b19fd",
+   "title": "UH!",
+   "venue": "Kék Ló",
+   "start": "2027-01-22T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "1ef1d8d04c0a",

@@ -67,6 +67,5 @@ Untouched stories disappear after 14 days.
 - [ ] Krasznahorkai László és Schiff András is Budapest díszpolgára lett, posztumusz Sebő Ferenc is megkapta a címet — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/krasznahorkai-laszlo-es-schiff-andras-is-budapest-diszpolgara-lett-posztumusz-sebo-ferenc-is-megkapta-a-cimet/> `5ee1064ea3a3`
 - [ ] Szerdától Budaörsnél szűkül az M7-es, Diósdnál az M0-n is sávlezárásra kell készülni — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/szerdatol-budaorsnel-szukul-az-m7-es-diosdnal-az-m0-n-is-savlezarasra-kell-keszulni/> `b191f0d3c46c`
 - [ ] Válsághelyzet az Országos Baleseti Intézetben: felmondott 13 intenzíves szakápoló — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/valsaghelyzet-az-orszagos-baleseti-intezetben-felmondott-13-intenzives-szakapolo/> `0b5abd7b8892`
-- [ ] A titkos kazamatarendszer nyomaira sem 1956-ban, sem a rendszerváltás után nem sikerült még rálelni — Index (2026-11-15) <https://index.hu/kultur/jardasziget/2026/11/15/ii.-janos-pal-papa-ter-budapest-nepopera/> `522d1898221b`
 
 <!-- rejected:  -->

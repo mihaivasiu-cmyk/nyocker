@@ -3,6 +3,9 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Verekedések, drog, prostitúció és alkohol: a közbiztonság romlását a belvárosi trafikok érzik meg a legjobban – így is a bevételeiket féltik a dohányboltosok — Világgazdaság (2026-11-30) <https://www.vg.hu/kereskedelem/2026/12/trafik-dohanybolt-nyitvatartas-buncselekmenyek> `12614bbedc65`
+- [ ] Hanuka 2026 / 5787 – ünnepi programkavalkád — mazsihisz.hu (2026-11-29) <https://mazsihisz.hu/hanuka-2026-5787-unnepi-programkavalkad/> `8648a3068c64`
+- [ ] Hűtés, szellőzés, szabályozás – mitől működik jól egy épület gépészete? — magyarepitok.hu (2026-11-28) <https://magyarepitok.hu/aktualis/2026/11/hutes-szellozes-szabalyozas-mitol-mukodik-jol-egy-epulet-gepeszete> `5ea1365e1e6a`
 - [ ] Jelentős trolibuszfejlesztéssel léphet előre Kőbánya és Józsefváros — magyarepitok.hu (2026-11-27) <https://magyarepitok.hu/kotott-palya/2026/11/jelentos-trolibuszfejlesztessel-lephet-elore-kobanya-es-jozsefvaros> `2fcce53f38b9`
 - [ ] Döntött a Corvin Plaza, hajléktalanok helyett csak a "megbízhatónak tűnő" embereket engedik be éjszakára — Hírstart (2026-11-27) <https://www.hirstart.hu/hk/20261127_ejszakara_lezarjak_a_corvin_plaza_passzazsat_de_a_megbizhatonak_tuno_embereket_atengedik> `bc88bd7556c1`
 - [ ] Aki csönget, átmehet: zárás után is átengedik az embereket a Corvin Plazán — Blikk (2026-11-27) <https://www.blikk.hu/aktualis/belfold/corvin-plaza-passzazsat-ejszakara-lezarjak-de-atengedik-az-embereket/h33vmv6> `9ae8f619f03d`
@@ -20,6 +23,7 @@ Untouched stories disappear after 14 days.
 - [ ] Újabb kerületben szavazták meg az Airbnb-korlátozást — piacesprofit.hu (2026-11-26) <https://piacesprofit.hu/cikkek/gazdasag/ujabb-keruletben-szavaztak-meg-az-airbnb-korlatozast.html> `ed9d091f346e`
 - [ ] A független színházak is kifogásolják a Tisza-kormány támogatási rendszerének átláthatatlanságát — hirnavigator.hu (2026-11-26) <https://hirnavigator.hu/hir/11071334-a-fuggetlen-szinhazak-is-kifogasoljak-a-tisza-kormany-tamogatasi-rendszerenek-atlathatatlansagat> `4f9daa852e0c`
 - [ ] Upor László az SZFE-ről: Akik rengeteget veszítettek, azoknak igenis jár, hogy elhangozzék, kiálltatok valamiért, amiért ki kell állni — 444 (2026-11-26) <https://444.hu/2026/11?after=WyIyMDI2LTExLTI2IDE0OjMxOjU1Il0%3D> `580713e517ab`
+- [ ] Öt budapesti kerületben változik a forgalmi rend a hétvégén: mutatjuk, hol! — autonavigator.hu (2026-11-25) <https://www.autonavigator.hu/autosvilag_hirei/ot-budapesti-keruletben-valtozik-a-forgalmi-rend-a-hetvegen-mutatjuk-hol> `078860e3b13a`
 - [ ] Januártól életbe lép Józsefváros Airbnb-szabályozása — 444 (2026-11-25) <https://444.hu/2026/11/26/januartol-eletbe-lep-jozsefvaros-airbnb-szabalyozasa> `73b52caeb38d`
 - [ ] Megelégelték a dubajiak a bömbölő szuperkocsikat, több százat foglaltak már le — Infostart (2026-11-24) <https://infostart.hu/kulfold/2026/11/25/megelegeltek-a-dubajiak-a-bombolo-szuperkocsikat-tobb-szazat-foglaltak-mar-le> `fc687e42dbab`
 - [ ] Kigyulladt egy családi ház Kisbéren, egy embert már nem sikerült megmenteni — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/25/kigyulladt-egy-csaladi-haz-kisberen-egy-embert-mar-nem-sikerult-megmenteni> `2a4d6f87f81b`

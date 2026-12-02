@@ -1,15 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-01T16:05:33Z",
+ "updated": "2026-12-02T15:08:01Z",
  "items": [
-  {
-   "id": "dd5f87649956",
-   "title": "Open Jam",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-01T20:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
-  },
   {
    "id": "bb4cf2d8096d",
    "title": "Totál trash debüt",
@@ -18,10 +10,10 @@
    "source": "sheet:Kék Ló"
   },
   {
-   "id": "b7db2fd43feb",
-   "title": "Karaoke",
+   "id": "bf6e025ad9cf",
+   "title": "Karaoke Thursday",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-02T20:00+01:00",
+   "start": "2026-12-03T10:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -48,10 +40,18 @@
    "source": "sheet:Kék Ló"
   },
   {
-   "id": "6415d61cc6fe",
-   "title": "Törtpéntek",
+   "id": "37ccbc3f6740",
+   "title": "Folkkocsma",
    "venue": "Kerge Kulturklub",
    "start": "2026-12-05T16:30+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "546f50ddd260",
+   "title": "Open Jam",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-08T10:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -179,6 +179,13 @@
    "source": "sheet:Kék Ló"
   },
   {
+   "id": "74a82cf20058",
+   "title": "Null ; Hertz (Renato)",
+   "venue": "Kék Ló",
+   "start": "2027-01-23T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "867a8b9e9724",
    "title": "Rebirth!",
    "venue": "Kék Ló",
@@ -190,6 +197,13 @@
    "title": "Uh",
    "venue": "Kék Ló",
    "start": "2027-02-12T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "405940a7212c",
+   "title": "Mássalhangzok vol2",
+   "venue": "Kék Ló",
+   "start": "2027-02-13T00:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

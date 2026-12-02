@@ -3,6 +3,8 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] „Vödörrel öntik az emberi ürüléket az udvarra” – A kibírhatatlan szomszéd megkeseríti a többiek életét Erzsébetvárosban – A Niedermüller Péter vezette ... — budapestkornyeke.hu (2026-12-02) <https://budapestkornyeke.hu/vodorrel-ontik-az-emberi-uruleket-az-udvarra-a-kibirhatatlan-szomszed-megkeseriti-a-tobbiek-eletet-erzsebetvarosban-a-niedermuller-peter-vezette-onkormanyzat-nem-foglalkozik-erdemben-a-panaszo/> `950a7a29bf51`
+- [ ] Száműznék a drogfogyasztáshoz használt üvegpipákat a trafikokból — Index (2026-12-02) <https://index.hu/belfold/2026/12/02/uvegpipa-jozsefvaros-dohanybolt-trafik/> `4e86a0529dfe`
 - [ ] Verekedések, drog, prostitúció és alkohol: a közbiztonság romlását a belvárosi trafikok érzik meg a legjobban – így is a bevételeiket féltik a dohányboltosok — Világgazdaság (2026-11-30) <https://www.vg.hu/kereskedelem/2026/12/trafik-dohanybolt-nyitvatartas-buncselekmenyek> `12614bbedc65`
 - [ ] Hanuka 2026 / 5787 – ünnepi programkavalkád — mazsihisz.hu (2026-11-29) <https://mazsihisz.hu/hanuka-2026-5787-unnepi-programkavalkad/> `8648a3068c64`
 - [ ] Hűtés, szellőzés, szabályozás – mitől működik jól egy épület gépészete? — magyarepitok.hu (2026-11-28) <https://magyarepitok.hu/aktualis/2026/11/hutes-szellozes-szabalyozas-mitol-mukodik-jol-egy-epulet-gepeszete> `5ea1365e1e6a`
@@ -65,11 +67,5 @@ Untouched stories disappear after 14 days.
 - [ ] Vasárnapig küldhetnek ötletet a szentendreiek, városrészenként 15 millió forintról dönthetnek — budapestkornyeke.hu (2026-11-18) <https://budapestkornyeke.hu/vasarnapig-kuldhetnek-otletet-a-szentendreiek-varosreszenkent-15-millio-forintrol-donthetnek/> `362db39117e9`
 - [ ] Kávé, süti és egy kis alkotás – Kerámiafestő kávézó nyílt a Palotanegyedben — We Love Budapest (2026-11-18) <https://welovebudapest.com/cikk/2026/11/18/keramikcafe-kreativ-kavezo-budapest-palotanegyed-jozsefvaros/> `da642fdca425`
 - [ ] Két hétvégén nem jár az S12-es Budapestről, lassabban érnek a fővárosba az S10-es vonatok — budapestkornyeke.hu (2026-11-18) <https://budapestkornyeke.hu/ket-hetvegen-nem-jar-az-s12-es-budapestrol-lassabban-ernek-a-fovarosba-az-s10-es-vonatok/> `4867fed1cc0c`
-- [ ] Házibulin verte eszméletlenre a vendéglátóját, aztán az autójával lépett le: rács mögé kerülhet a zuglói támadó — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/hazibulin-verte-eszmeletlenre-a-vendeglatojat-aztan-az-autojaval-lepett-le-racs-moge-kerulhet-a-zugloi-tamado/> `b08190a5cfde`
-- [ ] Több mint 800 méternyi földút újul meg Budakalászon, 14 helyen épül esővíz-elvezető — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/tobb-mint-800-meternyi-foldut-ujul-meg-budakalaszon-14-helyen-epul-esoviz-elvezeto/> `50f81653be2c`
-- [ ] Új Munka Törvénykönyvét és a „rabszolgatörvény” eltörlését követelik közéleti szereplők — Index (2026-11-17) <https://index.hu/belfold/2026/11/17/munka-torvenykonyve-rabszolgatorveny-munkavallaloi-jogok-koveteles/> `ba268d657f59`
-- [ ] Krasznahorkai László és Schiff András is Budapest díszpolgára lett, posztumusz Sebő Ferenc is megkapta a címet — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/krasznahorkai-laszlo-es-schiff-andras-is-budapest-diszpolgara-lett-posztumusz-sebo-ferenc-is-megkapta-a-cimet/> `5ee1064ea3a3`
-- [ ] Szerdától Budaörsnél szűkül az M7-es, Diósdnál az M0-n is sávlezárásra kell készülni — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/szerdatol-budaorsnel-szukul-az-m7-es-diosdnal-az-m0-n-is-savlezarasra-kell-keszulni/> `b191f0d3c46c`
-- [ ] Válsághelyzet az Országos Baleseti Intézetben: felmondott 13 intenzíves szakápoló — budapestkornyeke.hu (2026-11-17) <https://budapestkornyeke.hu/valsaghelyzet-az-orszagos-baleseti-intezetben-felmondott-13-intenzives-szakapolo/> `0b5abd7b8892`
 
 <!-- rejected:  -->

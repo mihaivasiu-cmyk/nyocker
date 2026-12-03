@@ -1,14 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-02T15:08:01Z",
+ "updated": "2026-12-03T17:18:40Z",
  "items": [
-  {
-   "id": "bb4cf2d8096d",
-   "title": "Totál trash debüt",
-   "venue": "Kék Ló",
-   "start": "2026-12-02T00:00+01:00",
-   "source": "sheet:Kék Ló"
-  },
   {
    "id": "bf6e025ad9cf",
    "title": "Karaoke Thursday",
@@ -22,7 +15,8 @@
    "title": "Savalo 2",
    "venue": "Kék Ló",
    "start": "2026-12-04T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://www.facebook.com/share/1JKC6d22NJ/?mibextid=wwXIfr"
   },
   {
    "id": "735f459f0146",
@@ -56,6 +50,14 @@
    "spot": "kerge"
   },
   {
+   "id": "94e5e2bea627",
+   "title": "Texas Blues",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-10T21:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "dbe8cc74dd16",
    "title": "Dj spacecowboy",
    "venue": "Kék Ló",
@@ -84,6 +86,13 @@
    "start": "2026-12-12T16:30+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "22d3734cc1c8",
+   "title": "Tuzko sali",
+   "venue": "Kék Ló",
+   "start": "2026-12-17T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "d4f9689356b0",
@@ -122,13 +131,6 @@
    "source": "sheet:Kék Ló"
   },
   {
-   "id": "2e960c474012",
-   "title": "Beton jungle ceruza",
-   "venue": "Kék Ló",
-   "start": "2026-12-26T00:00+01:00",
-   "source": "sheet:Kék Ló"
-  },
-  {
    "id": "10b45c44e941",
    "title": "Kanada kaosz szilveszter",
    "venue": "Kék Ló",
@@ -140,7 +142,8 @@
    "title": "szilveszter after 06:00",
    "venue": "Kék Ló",
    "start": "2027-01-01T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://fb.me/2uRmjNunIFKB0wR"
   },
   {
    "id": "fede24943a67",

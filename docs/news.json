@@ -1,7 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-02T15:07:52Z",
+ "updated": "2026-12-03T17:18:35Z",
  "items": [
+  {
+   "id": "8d2fed8f35a6",
+   "title": "Józsefváros Biztonságáért Díjátadó 2026",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/jozsefvaros-biztonsagaert-dijatado-2026/",
+   "date": "2026-12-02T16:13:24Z"
+  },
   {
    "id": "bc81d516524b",
    "title": "A Józsefvárosi Rendészet 2026. november 16. – november 28. közötti intézkedési statisztikája",
@@ -426,16 +433,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/fitneszeszkozokkel-bovul-a-leonardo-da-vinci-koz/",
    "date": "2026-11-13T07:30:12Z"
-  },
-  {
-   "id": "b3fb2b93d2b0",
-   "title": "Térvarázs a Horváth Mihály téren- Józsefvárosi Bálaszín",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/tervarazs-a-horvath-mihaly-teren-jozsefvarosi-balaszin/",
-   "date": "2026-11-13T07:28:17Z",
-   "spots": [
-    "horvath"
-   ]
   }
  ]
 }

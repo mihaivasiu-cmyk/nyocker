@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-04T09:41:05Z",
+ "updated": "2026-12-04T20:51:27Z",
  "items": [
   {
    "id": "9a772dc01be6",
@@ -111,6 +111,14 @@
    "venue": "Kék Ló",
    "start": "2026-12-18T00:00+01:00",
    "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "eb0fac3c52a0",
+   "title": "Cselke táncház",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-18T13:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "2ae514a6b969",

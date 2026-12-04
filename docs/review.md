@@ -3,14 +3,18 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Kilenc iskolának küldött bombafenyegetést egy kamasz, börtönre ítélték — budapestkornyeke.hu (2026-12-03) <https://budapestkornyeke.hu/kilenc-iskolanak-kuldott-bombafenyegetest-egy-kamasz-bortonre-iteltek/> `26a6c474f761`
 - [ ] „Vödörrel öntik az emberi ürüléket az udvarra” – A kibírhatatlan szomszéd megkeseríti a többiek életét Erzsébetvárosban – A Niedermüller Péter vezette ... — budapestkornyeke.hu (2026-12-02) <https://budapestkornyeke.hu/vodorrel-ontik-az-emberi-uruleket-az-udvarra-a-kibirhatatlan-szomszed-megkeseriti-a-tobbiek-eletet-erzsebetvarosban-a-niedermuller-peter-vezette-onkormanyzat-nem-foglalkozik-erdemben-a-panaszo/> `950a7a29bf51`
 - [ ] Száműznék a drogfogyasztáshoz használt üvegpipákat a trafikokból — Index (2026-12-02) <https://index.hu/belfold/2026/12/02/uvegpipa-jozsefvaros-dohanybolt-trafik/> `4e86a0529dfe`
+- [ ] Megszűnik az Airbnb Budapesten? – Kiderült, mi várhat az albérletpiacra — Világgazdaság (2026-12-02) <https://www.vg.hu/ingatlan/2026/12/airbnb-budapest-alberletpiac> `9a0cba04b38a`
 - [ ] Verekedések, drog, prostitúció és alkohol: a közbiztonság romlását a belvárosi trafikok érzik meg a legjobban – így is a bevételeiket féltik a dohányboltosok — Világgazdaság (2026-11-30) <https://www.vg.hu/kereskedelem/2026/12/trafik-dohanybolt-nyitvatartas-buncselekmenyek> `12614bbedc65`
+- [ ] Antoni Rita: „Giséle Pelicot egy hős, és igenis érdemes őt meghallgatni” — glamour.hu (2026-11-30) <https://www.glamour.hu/eletmod/antoni-rita-gisele-pelicot-magyarorszagi-latogatas/7m6khzz> `88885ca6691f`
 - [ ] Hanuka 2026 / 5787 – ünnepi programkavalkád — mazsihisz.hu (2026-11-29) <https://mazsihisz.hu/hanuka-2026-5787-unnepi-programkavalkad/> `8648a3068c64`
 - [ ] Hűtés, szellőzés, szabályozás – mitől működik jól egy épület gépészete? — magyarepitok.hu (2026-11-28) <https://magyarepitok.hu/aktualis/2026/11/hutes-szellozes-szabalyozas-mitol-mukodik-jol-egy-epulet-gepeszete> `5ea1365e1e6a`
 - [ ] Jelentős trolibuszfejlesztéssel léphet előre Kőbánya és Józsefváros — magyarepitok.hu (2026-11-27) <https://magyarepitok.hu/kotott-palya/2026/11/jelentos-trolibuszfejlesztessel-lephet-elore-kobanya-es-jozsefvaros> `2fcce53f38b9`
 - [ ] Döntött a Corvin Plaza, hajléktalanok helyett csak a "megbízhatónak tűnő" embereket engedik be éjszakára — Hírstart (2026-11-27) <https://www.hirstart.hu/hk/20261127_ejszakara_lezarjak_a_corvin_plaza_passzazsat_de_a_megbizhatonak_tuno_embereket_atengedik> `bc88bd7556c1`
 - [ ] Aki csönget, átmehet: zárás után is átengedik az embereket a Corvin Plazán — Blikk (2026-11-27) <https://www.blikk.hu/aktualis/belfold/corvin-plaza-passzazsat-ejszakara-lezarjak-de-atengedik-az-embereket/h33vmv6> `9ae8f619f03d`
+- [ ] Airbnb hírek — Hírstart (2026-11-26) <https://www.hirstart.hu/fk/airbnb> `76454eebb584`
 - [ ] Módosulnak a helyi adók Józsefvárosban 2027-től — tht.hu (2026-11-26) <https://www.tht.hu/hirek/modosulnak-a-helyi-adok-jozsefvarosban-2027-tol/3330> `0a1283087481`
 - [ ] Eldőlt: korlátozzák az Airbnb-zést Józsefvárosban – íme a részletek — Infostart (2026-11-26) <https://infostart.hu/belfold/2026/11/26/eldolt-korlatozzak-az-airbnb-zest-jozsefvarosban-ime-a-reszletek> `7e6c125c9c22`
 - [ ] Vége a korlátlan airbnb-zésnek Józsefvárosban, 2027-től szigorú szabályok lépnek életbe — Index (2026-11-26) <https://index.hu/belfold/2026/11/26/jozsefvaros-viii-kerulet-piko-andras-airbnb-szabalyozas/> `6167e78cdbf4`
@@ -59,6 +63,5 @@ Untouched stories disappear after 14 days.
 - [ ] Napok óta keresik a 14 éves józsefvárosi Anasztáziát, a rendőrség a lakosság segítségét kéri — budapestkornyeke.hu (2026-11-20) <https://budapestkornyeke.hu/napok-ota-keresik-a-14-eves-jozsefvarosi-anasztaziat-a-rendorseg-a-lakossag-segitseget-keri/> `8fce1259660d`
 - [ ] Botrány az Operában: megalázó bánásmód miatt azonnali belső vizsgálatot rendeltek el az egyik igazgató ellen, a felfüggesztését kérik — budapestkornyeke.hu (2026-11-20) <https://budapestkornyeke.hu/botrany-az-operaban-megalazo-banasmod-miatt-azonnali-belso-vizsgalatot-rendeltek-el-az-egyik-igazgato-ellen-a-felfuggeszteset-kerik/> `0a4ac930700a`
 - [ ] BRFK: Továbbra is égető a létszámgond Budapesten – így áll most a közbiztonság Budapesten — Origo (2026-11-20) <https://www.origo.hu/kek-hirek/2026/11/brfk-kozbiztonsag-sajtotajekoztato-baricska-norbert> `dd314fd84f47`
-- [ ] Péceli fenyő lesz az ország karácsonyfája, amelyet a Kossuth téren állítanak fel — budapestkornyeke.hu (2026-11-19) <https://budapestkornyeke.hu/peceli-fenyo-lesz-az-orszag-karacsonyfaja-amelyet-a-kossuth-teren-allitanak-fel/> `1735137a8013`
 
 <!-- rejected:  -->

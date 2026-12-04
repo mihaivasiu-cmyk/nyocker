@@ -1,15 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-03T17:18:40Z",
+ "updated": "2026-12-04T09:41:05Z",
  "items": [
-  {
-   "id": "bf6e025ad9cf",
-   "title": "Karaoke Thursday",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-03T10:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
-  },
   {
    "id": "9a772dc01be6",
    "title": "Savalo 2",
@@ -31,7 +23,8 @@
    "title": "Kraviar, Elavult; after UH!",
    "venue": "Kék Ló",
    "start": "2026-12-05T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://fb.me/e/6T5bpt3vI"
   },
   {
    "id": "37ccbc3f6740",
@@ -62,7 +55,8 @@
    "title": "Dj spacecowboy",
    "venue": "Kék Ló",
    "start": "2026-12-11T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://fb.me/e/bAaWlmaEN"
   },
   {
    "id": "fb95144553cf",
@@ -77,7 +71,8 @@
    "title": "Freetek buli zsoter szabolcs",
    "venue": "Kék Ló",
    "start": "2026-12-12T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://fb.me/e/eamTqUqyN"
   },
   {
    "id": "17f1b55426b0",
@@ -88,11 +83,27 @@
    "spot": "kerge"
   },
   {
+   "id": "534160b7ab9b",
+   "title": "Open jam",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-15T10:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "22d3734cc1c8",
    "title": "Tuzko sali",
    "venue": "Kék Ló",
    "start": "2026-12-17T00:00+01:00",
    "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "070cdd45d9dd",
+   "title": "Salsa party with Antro Urbana",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-17T10:30+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "d4f9689356b0",
@@ -117,6 +128,14 @@
    "spot": "kerge"
   },
   {
+   "id": "285bfcccd1e2",
+   "title": "Open Jam",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-22T10:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "3e08735da8dd",
    "title": "Extravagant tropical carnival",
    "venue": "Kék Ló",
@@ -124,11 +143,12 @@
    "source": "sheet:Kék Ló"
   },
   {
-   "id": "3f8a28eae41e",
-   "title": "Ceruza zuzmo buli",
-   "venue": "Kék Ló",
-   "start": "2026-12-25T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "id": "26eef7bac24f",
+   "title": "Open Jam",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-29T10:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "10b45c44e941",
@@ -157,14 +177,16 @@
    "title": "Mad4mat",
    "venue": "Kék Ló",
    "start": "2027-01-09T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://fb.me/e/4yIN8lp6V"
   },
   {
    "id": "918d4101ed1e",
    "title": "Savatar",
    "venue": "Kék Ló",
    "start": "2027-01-15T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://fb.me/e/8Fi92q1jP"
   },
   {
    "id": "b74fae6ce808",

@@ -1,7 +1,21 @@
 {
  "version": 1,
- "updated": "2026-12-03T17:18:35Z",
+ "updated": "2026-12-05T11:57:48Z",
  "items": [
+  {
+   "id": "e9a1f72a2b12",
+   "title": "„Ha valakinek megmented az életét, elkezdesz számítani”",
+   "source": "24.hu",
+   "url": "https://24.hu/belfold/2026/12/05/jozan-babak-egyesulet-szerhasznalo-edesanyak-jozsefvaros-24extra/",
+   "date": "2026-12-05T10:00:23Z"
+  },
+  {
+   "id": "20f1debcecbd",
+   "title": "Kerületi tűzoltók és rendészek kaptak elismerést",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/keruleti-tuzoltok-es-rendeszek-kaptak-elismerest/",
+   "date": "2026-12-05T03:04:00Z"
+  },
   {
    "id": "8d2fed8f35a6",
    "title": "Józsefváros Biztonságáért Díjátadó 2026",
@@ -419,20 +433,6 @@
    "spots": [
     "horvath"
    ]
-  },
-  {
-   "id": "8aecf771665e",
-   "title": "Józsefvárosi intézmények is csatlakoznak a Koraszülöttek Világnapjához",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/jozsefvarosi-intezmenyek-is-csatlakoznak-a-koraszulottek-vilagnapjahoz/",
-   "date": "2026-11-15T07:37:59Z"
-  },
-  {
-   "id": "bbf3998ac639",
-   "title": "Fitneszeszközökkel bővül a Leonardo da Vinci köz",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/fitneszeszkozokkel-bovul-a-leonardo-da-vinci-koz/",
-   "date": "2026-11-13T07:30:12Z"
   }
  ]
 }

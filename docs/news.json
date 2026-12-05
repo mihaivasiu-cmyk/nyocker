@@ -1,13 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-05T11:57:48Z",
+ "updated": "2026-12-05T20:29:50Z",
  "items": [
+  {
+   "id": "66e2a0de29aa",
+   "title": "Kitették a rozzant bútort a Józsefvárosban, térfigyelő kamerák alapján feljelentették őket",
+   "source": "24.hu",
+   "url": "https://24.hu/belfold/2026/12/05/piko-andras-jozsefvaros-terfigyelo-kamerak-butor/",
+   "date": "2026-12-05T15:20:13Z"
+  },
   {
    "id": "e9a1f72a2b12",
    "title": "„Ha valakinek megmented az életét, elkezdesz számítani”",
    "source": "24.hu",
    "url": "https://24.hu/belfold/2026/12/05/jozan-babak-egyesulet-szerhasznalo-edesanyak-jozsefvaros-24extra/",
    "date": "2026-12-05T10:00:23Z"
+  },
+  {
+   "id": "5ca392a12f2e",
+   "title": "A Mikulás trolin jön",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/a-mikulas-trolin-jon/",
+   "date": "2026-12-05T06:22:00Z"
   },
   {
    "id": "20f1debcecbd",
@@ -416,23 +430,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/important-changes-to-district-parking-parking-meters-are-being-phased-out/",
    "date": "2026-11-17T08:55:07Z"
-  },
-  {
-   "id": "c9905483e17a",
-   "title": "Fontos változás a kerületi parkolásban – megszűnnek a parkolóautomaták",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/fontos-valtozas-a-keruleti-parkolasban-megszunnek-a-parkoloautomatak/",
-   "date": "2026-11-17T08:45:30Z"
-  },
-  {
-   "id": "a8af4658e94c",
-   "title": "Magical Atmosphere at Horváth Mihály tér Józsefváros Bálaszín",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/magical-atmosphere-at-horvath-mihaly-ter-jozsefvaros-balaszin/",
-   "date": "2026-11-17T08:25:11Z",
-   "spots": [
-    "horvath"
-   ]
   }
  ]
 }

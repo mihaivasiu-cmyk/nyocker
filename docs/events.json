@@ -1,23 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-04T20:51:27Z",
+ "updated": "2026-12-05T02:54:49Z",
  "items": [
-  {
-   "id": "9a772dc01be6",
-   "title": "Savalo 2",
-   "venue": "Kék Ló",
-   "start": "2026-12-04T00:00+01:00",
-   "source": "sheet:Kék Ló",
-   "link": "https://www.facebook.com/share/1JKC6d22NJ/?mibextid=wwXIfr"
-  },
-  {
-   "id": "735f459f0146",
-   "title": "Cserga táncház",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-04T23:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
-  },
   {
    "id": "f5ae414a7af9",
    "title": "Kraviar, Elavult; after UH!",

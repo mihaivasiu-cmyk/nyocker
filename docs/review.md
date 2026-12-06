@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Újabb támadás a 4-es 6-os villamoson – hol voltak a rendészek és a rendőrjárőrök? — Origo (2026-12-06) <https://www.origo.hu/belpol/2026/12/nagykorut-tamadas-4-es-6-os-villamos-rendor-megkereses> `e0d43a6698fb`
 - [ ] MOL Bubi Budapesten télen: Rákosmente marad, Józsefváros és Óbuda bővül — budappest.hu (2026-12-05) <https://budappest.hu/mol-bubi-budapesten-telen-rakosmente-marad-jozsefvaros-es-obuda-bovul/> `febef5b4b1b8`
 - [ ] Józsefváros hírek — Hírstart (2026-12-05) <https://www.hirstart.hu/fk/jozsefvaros> `6c2fc55d0f89`
 - [ ] Airbnb-szabályozás Budapesten: új korlátok a VIII. kerületben 2027-től — budappest.hu (2026-12-05) <https://budappest.hu/airbnb-szabalyozas-budapesten-uj-korlatok-a-viii-keruletben-2027-tol/> `a8134eb19d26`
@@ -48,6 +49,7 @@ Untouched stories disappear after 14 days.
 - [ ] Tele indulattal, mint maga Cantona volt: kijött az előzetes az egyik legjobb és legbalhésabb focista filmjéhez — hirnavigator.hu (2026-11-24) <https://hirnavigator.hu/hir/11061720-tele-indulattal-mint-maga-cantona-volt-kijott-az-elozetes-az-egyik-legjobb-es-legbalhesabb-focista-filmjehez> `94c8560a6a52`
 - [ ] Kárpátaljára utazik kedden Magyar Péter, Volodimir Zelenszkijjel is tárgyal — Infostart (2026-11-24) <https://infostart.hu/kulfold/2026/11/24/karpataljara-utazik-kedden-magyar-peter-zelenszkijjel-is-targyal> `29a8080c3514`
 - [ ] Vitézy Dávid önvezető buszokkal biztosítaná a kistelepülések tömegközlekedését — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/24/vitezy-david-onvezeto-buszokkal-biztositana-a-kistelepulesek-tomegkozlekedeset> `e481340559f7`
+- [ ] Gyöngyösi István: 2004–2026 között elköltött 1350 milliárd forint felzárkóztatási pénz ügyében vizsgálódik a parlamenti bizottság — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/24/gyongyosi-istvan-2004-2026-kozott-elkoltott-1350-milliard-forint-felzarkoztatasi-penz-ugyeben-vizsgalodik-a-parlamenti-bizottsag> `c7bc6d9f782a`
 - [ ] Pikó után Jámbor és az Utcáról Lakásba is feljelentette a legbolondabb VIII. kerületi Facebook-oldalt — 444 (2026-11-23) <https://444.hu/2026/11/24/piko-utan-jambor-es-az-utcarol-lakasba-is-feljelentette-a-legbolondabb-viii-keruleti-facebook-oldalt> `b4a192e57283`
 - [ ] A NATO komolyan veszi, Moszkva hangulatkeltésnek nevezi az orosz űr-atomfegyvert — Infostart (2026-11-23) <https://infostart.hu/tudositoink/2026/11/24/a-nato-komolyan-veszi-moszkva-hangulatkeltesnek-nevezi-az-orosz-ur-atomfegyvert> `eeb131589588`
 - [ ] Mediterrán ciklon bolygatja meg az előrejelzést, izgalmas napok jönnek az időjárásban — hirnavigator.hu (2026-11-22) <https://hirnavigator.hu/hir/11055277-mediterran-ciklon-bolygatja-meg-az-elorejelzest-izgalmas-napok-jonnek-az-idojarasban> `af9c3bc9a844`

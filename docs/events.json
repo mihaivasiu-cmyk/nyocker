@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06T02:21:21Z",
+ "updated": "2026-12-06T11:54:44Z",
  "items": [
   {
    "id": "546f50ddd260",
@@ -59,8 +59,8 @@
    "spot": "kerge"
   },
   {
-   "id": "22d3734cc1c8",
-   "title": "Tuzko sali",
+   "id": "872cf24cfb77",
+   "title": "Tuzko sali vertesi feri nandi klausz mate jam",
    "venue": "Kék Ló",
    "start": "2026-12-17T00:00+01:00",
    "source": "sheet:Kék Ló"
@@ -125,6 +125,13 @@
    "start": "2026-12-29T10:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "bfe8002d32a8",
+   "title": "Misznyik koncert ceruza",
+   "venue": "Kék Ló",
+   "start": "2026-12-30T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "10b45c44e941",

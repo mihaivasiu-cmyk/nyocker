@@ -1,23 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-05T11:57:56Z",
+ "updated": "2026-12-06T02:21:21Z",
  "items": [
-  {
-   "id": "f5ae414a7af9",
-   "title": "Kraviar, Elavult; after UH!",
-   "venue": "Kék Ló",
-   "start": "2026-12-05T00:00+01:00",
-   "source": "sheet:Kék Ló",
-   "link": "https://fb.me/e/6T5bpt3vI"
-  },
-  {
-   "id": "37ccbc3f6740",
-   "title": "Folkkocsma",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-05T16:30+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
-  },
   {
    "id": "546f50ddd260",
    "title": "Open Jam",

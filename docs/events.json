@@ -1,12 +1,21 @@
 {
  "version": 1,
- "updated": "2026-12-06T11:54:44Z",
+ "updated": "2026-12-07T02:33:47Z",
  "items": [
   {
    "id": "546f50ddd260",
    "title": "Open Jam",
    "venue": "Kerge Kulturklub",
    "start": "2026-12-08T10:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
+   "id": "c5532bb14206",
+   "title": "Karaoke",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-09T00:30+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -16,7 +25,8 @@
    "venue": "Kerge Kulturklub",
    "start": "2026-12-10T21:00+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "Amikor először jöttek a Zsírba játszani megkérdeztük a srácokat milyen zenét játszanak. A válasz az volt, hogy ez ilyen Texas Blues. Nem tudom, hogy volt e lent igazi texaszi arc, hogy validálja…"
   },
   {
    "id": "dbe8cc74dd16",
@@ -27,12 +37,13 @@
    "link": "https://fb.me/e/bAaWlmaEN"
   },
   {
-   "id": "fb95144553cf",
-   "title": "Gyimesi",
+   "id": "34a0499066ca",
+   "title": "Adventi gyimesi táncház",
    "venue": "Kerge Kulturklub",
    "start": "2026-12-11T20:30+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "Adventi hangulatú énekes-hangszeres Gyimesi muzsika, Korsós Kingával, Nyíri Lacival, Martus Évivel, Wimmer Zórával. Táncot tanít: Molnár Balázs Vendég muzsikus: Kerényi Róbert ‼️ Hangszerek:…"
   },
   {
    "id": "003b1077bd24",
@@ -48,7 +59,8 @@
    "venue": "Kerge Kulturklub",
    "start": "2026-12-12T16:30+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "GYP-HOP ALLSTARZ VOL.16 – A ZSÍRBAN 🔥 December 12-én ismét összeáll a GYP-HOP brigád, ezúttal Budapest szívében, a Zsírban! Az este fő profilja a FREESTYLE RAP, ahol a spontán rímeké, a nyers…"
   },
   {
    "id": "534160b7ab9b",
@@ -86,7 +98,8 @@
    "venue": "Kerge Kulturklub",
    "start": "2026-12-18T13:00+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "Ok"
   },
   {
    "id": "2ae514a6b969",
@@ -96,12 +109,13 @@
    "source": "sheet:Kék Ló"
   },
   {
-   "id": "5e5debf6f2fe",
-   "title": "Rézeleje",
+   "id": "b4961c1a64a7",
+   "title": "Tarafázis koncert",
    "venue": "Kerge Kulturklub",
    "start": "2026-12-19T16:30+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "A Tarafrázis repertoárja legalább akkora területet fed le, mint amekkora földrajzi távolság a tagokat elválasztja. Gyere el az új Rotterdam - Budapest tengelyen kialakult felállás első kísérleti…"
   },
   {
    "id": "285bfcccd1e2",

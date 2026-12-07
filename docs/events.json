@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-07T02:33:47Z",
+ "updated": "2026-12-07T13:26:59Z",
  "items": [
   {
    "id": "546f50ddd260",
@@ -71,6 +71,14 @@
    "spot": "kerge"
   },
   {
+   "id": "5ce417f9843f",
+   "title": "Transz Kalahári",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-16T11:30+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "872cf24cfb77",
    "title": "Tuzko sali vertesi feri nandi klausz mate jam",
    "venue": "Kék Ló",
@@ -102,11 +110,12 @@
    "note": "Ok"
   },
   {
-   "id": "2ae514a6b969",
-   "title": "Kaius leppah",
+   "id": "bdfd8da5bf2a",
+   "title": "Gyphop&Kaiusleppah",
    "venue": "Kék Ló",
    "start": "2026-12-19T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://www.facebook.com/share/1537u5iZFht/?mibextid=wwXIfr"
   },
   {
    "id": "b4961c1a64a7",

@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] „A Tisza a legnagyobb hibát azzal követheti el, ha elhanyagolja a bázisát” — napunk.dennikn.sk (2026-12-06) <https://napunk.dennikn.sk/hu/5733420/a-tisza-a-legnagyobb-hibat-azzal-kovetheti-el-ha-elhanyagolja-a-bazisat/> `25a74a4661b2`
 - [ ] Újabb támadás a 4-es 6-os villamoson – hol voltak a rendészek és a rendőrjárőrök? — Origo (2026-12-06) <https://www.origo.hu/belpol/2026/12/nagykorut-tamadas-4-es-6-os-villamos-rendor-megkereses> `e0d43a6698fb`
 - [ ] MOL Bubi Budapesten télen: Rákosmente marad, Józsefváros és Óbuda bővül — budappest.hu (2026-12-05) <https://budappest.hu/mol-bubi-budapesten-telen-rakosmente-marad-jozsefvaros-es-obuda-bovul/> `febef5b4b1b8`
 - [ ] Józsefváros hírek — Hírstart (2026-12-05) <https://www.hirstart.hu/fk/jozsefvaros> `6c2fc55d0f89`

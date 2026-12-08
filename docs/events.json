@@ -1,12 +1,12 @@
 {
  "version": 1,
- "updated": "2026-12-07T13:26:59Z",
+ "updated": "2026-12-08T18:27:19Z",
  "items": [
   {
    "id": "546f50ddd260",
    "title": "Open Jam",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-08T10:00+01:00",
+   "start": "2026-12-08T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge",
    "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
@@ -15,15 +15,16 @@
    "id": "c5532bb14206",
    "title": "Karaoke",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-09T00:30+01:00",
+   "start": "2026-12-09T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "Gyertek pajtások daloljatok!"
   },
   {
    "id": "94e5e2bea627",
    "title": "Texas Blues",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-10T21:00+01:00",
+   "start": "2026-12-10T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge",
    "note": "Amikor először jöttek a Zsírba játszani megkérdeztük a srácokat milyen zenét játszanak. A válasz az volt, hogy ez ilyen Texas Blues. Nem tudom, hogy volt e lent igazi texaszi arc, hogy validálja…"
@@ -40,7 +41,7 @@
    "id": "34a0499066ca",
    "title": "Adventi gyimesi táncház",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-11T20:30+01:00",
+   "start": "2026-12-11T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge",
    "note": "Adventi hangulatú énekes-hangszeres Gyimesi muzsika, Korsós Kingával, Nyíri Lacival, Martus Évivel, Wimmer Zórával. Táncot tanít: Molnár Balázs Vendég muzsikus: Kerényi Róbert ‼️ Hangszerek:…"
@@ -57,26 +58,28 @@
    "id": "4a5e7b24504c",
    "title": "Gyp hop",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-12T16:30+01:00",
+   "start": "2026-12-12T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge",
    "note": "GYP-HOP ALLSTARZ VOL.16 – A ZSÍRBAN 🔥 December 12-én ismét összeáll a GYP-HOP brigád, ezúttal Budapest szívében, a Zsírban! Az este fő profilja a FREESTYLE RAP, ahol a spontán rímeké, a nyers…"
   },
   {
-   "id": "534160b7ab9b",
-   "title": "Open jam",
+   "id": "b62a65217ac5",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-15T10:00+01:00",
+   "start": "2026-12-15T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "5ce417f9843f",
    "title": "Transz Kalahári",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-16T11:30+01:00",
+   "start": "2026-12-16T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "A Transz Kalahári formáció varázslatos dallamokkal hív utazásra távoli tájakból inspirálódva, repertoárjukban örmény, arab, indiai, afgán, szefárd, török, üzbég és moldvai dallamok találkoznak sok…"
   },
   {
    "id": "872cf24cfb77",
@@ -86,12 +89,13 @@
    "source": "sheet:Kék Ló"
   },
   {
-   "id": "070cdd45d9dd",
-   "title": "Salsa party with Antro Urbana",
+   "id": "5f9e9114fccb",
+   "title": "🎄 BARRIO LATINO: Christmas Edition! 🎄",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-17T10:30+01:00",
+   "start": "2026-12-17T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "🎄 BARRIO LATINO: Christmas Edition! 🎄"
   },
   {
    "id": "d4f9689356b0",
@@ -104,7 +108,7 @@
    "id": "eb0fac3c52a0",
    "title": "Cselke táncház",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-18T13:00+01:00",
+   "start": "2026-12-18T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge",
    "note": "Ok"
@@ -121,18 +125,19 @@
    "id": "b4961c1a64a7",
    "title": "Tarafázis koncert",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-19T16:30+01:00",
+   "start": "2026-12-19T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge",
    "note": "A Tarafrázis repertoárja legalább akkora területet fed le, mint amekkora földrajzi távolság a tagokat elválasztja. Gyere el az új Rotterdam - Budapest tengelyen kialakult felállás első kísérleti…"
   },
   {
-   "id": "285bfcccd1e2",
-   "title": "Open Jam",
+   "id": "c3eef68b3a78",
+   "title": "Phat Tuesdays- Open mic a Zsírban minden kedden",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-22T10:00+01:00",
+   "start": "2026-12-22T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "3e08735da8dd",
@@ -142,12 +147,13 @@
    "source": "sheet:Kék Ló"
   },
   {
-   "id": "26eef7bac24f",
-   "title": "Open Jam",
+   "id": "bf2adb872644",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
    "venue": "Kerge Kulturklub",
-   "start": "2026-12-29T10:00+01:00",
+   "start": "2026-12-29T20:00+01:00",
    "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "bfe8002d32a8",

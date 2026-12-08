@@ -1,13 +1,27 @@
 {
  "version": 1,
- "updated": "2026-12-08T04:24:04Z",
+ "updated": "2026-12-08T18:27:15Z",
  "items": [
+  {
+   "id": "25d36d109ce9",
+   "title": "Varázslatos Karácsony a legkisebbeknek!",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/varazslatos-karacsony-a-legkisebbeknek-2/",
+   "date": "2026-12-08T10:56:38Z"
+  },
   {
    "id": "909260ce1836",
    "title": "2026. december 11-én pénteken 14 órától zárva lesz a JEK",
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/2026-december-11-en-penteken-14-oratol-zarva-lesz-a-jek/",
    "date": "2026-12-07T15:48:55Z"
+  },
+  {
+   "id": "67d0da78a78c",
+   "title": "Közösségi Karácsonyfa díszítések Józsefvárosban 2026",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/kozossegi-karacsonyfa-diszitesek-jozsefvarosban-2026/",
+   "date": "2026-12-07T12:00:00Z"
   },
   {
    "id": "6e696eed8c6e",
@@ -419,20 +433,6 @@
    "source": "Józsefváros Újság",
    "url": "https://jozsefvarosujsag.hu/ciganyok-ideje-van/",
    "date": "2026-11-18T02:19:00Z"
-  },
-  {
-   "id": "79c84e055b8f",
-   "title": "Renew Your Parking Permit for 2027 Starting December 1, 2026",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/renew-your-parking-permit-for-2027-starting-december-1-2026/",
-   "date": "2026-11-17T15:37:44Z"
-  },
-  {
-   "id": "317875762e16",
-   "title": "Újítsa meg várakozási engedélyét! – 2026. december 1-től",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/ujitsa-meg-varakozasi-engedelyet-2026-december-1-tol/",
-   "date": "2026-11-17T15:32:01Z"
   }
  ]
 }

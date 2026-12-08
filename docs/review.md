@@ -52,7 +52,5 @@ Untouched stories disappear after 14 days.
 - [ ] Vitézy Dávid önvezető buszokkal biztosítaná a kistelepülések tömegközlekedését — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/24/vitezy-david-onvezeto-buszokkal-biztositana-a-kistelepulesek-tomegkozlekedeset> `e481340559f7`
 - [ ] Gyöngyösi István: 2004–2026 között elköltött 1350 milliárd forint felzárkóztatási pénz ügyében vizsgálódik a parlamenti bizottság — Infostart (2026-11-24) <https://infostart.hu/belfold/2026/11/24/gyongyosi-istvan-2004-2026-kozott-elkoltott-1350-milliard-forint-felzarkoztatasi-penz-ugyeben-vizsgalodik-a-parlamenti-bizottsag> `c7bc6d9f782a`
 - [ ] Lengyelország fokozott NATO-védelmet sürget az orosz légtérsértések miatt — Infostart (2026-11-24) <https://infostart.hu/tudositoink/2026/11/24/lengyelorszag-fokozott-nato-vedelmet-surget-az-orosz-legtersertesek-miatt> `497d589c9526`
-- [ ] Pikó után Jámbor és az Utcáról Lakásba is feljelentette a legbolondabb VIII. kerületi Facebook-oldalt — 444 (2026-11-23) <https://444.hu/2026/11/24/piko-utan-jambor-es-az-utcarol-lakasba-is-feljelentette-a-legbolondabb-viii-keruleti-facebook-oldalt> `b4a192e57283`
-- [ ] A NATO komolyan veszi, Moszkva hangulatkeltésnek nevezi az orosz űr-atomfegyvert — Infostart (2026-11-23) <https://infostart.hu/tudositoink/2026/11/24/a-nato-komolyan-veszi-moszkva-hangulatkeltesnek-nevezi-az-orosz-ur-atomfegyvert> `eeb131589588`
 
 <!-- rejected:  -->

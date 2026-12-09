@@ -1,7 +1,28 @@
 {
  "version": 1,
- "updated": "2026-12-08T18:27:15Z",
+ "updated": "2026-12-09T20:59:05Z",
  "items": [
+  {
+   "id": "e9f40b36b7e3",
+   "title": "JIT Klub: Gyerekbarát koncepció és karácsonyi találkozó 🎄",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/jit-klub-gyerekbarat-koncepcio-es-karacsonyi-talalkozo-%f0%9f%8e%84/",
+   "date": "2026-12-09T13:47:52Z"
+  },
+  {
+   "id": "8e915a4b016c",
+   "title": "Infopoint",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/english/2026/12/infopoint/",
+   "date": "2026-12-09T10:59:52Z"
+  },
+  {
+   "id": "5d3cfd08d84b",
+   "title": "A képviselő- testületi ülés közérthető napirendje 2026. december 10.",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/a-kepviselo-testuleti-ules-kozertheto-napirendje-2026-december-10/",
+   "date": "2026-12-09T10:39:32Z"
+  },
   {
    "id": "25d36d109ce9",
    "title": "Varázslatos Karácsony a legkisebbeknek!",
@@ -15,6 +36,13 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/2026-december-11-en-penteken-14-oratol-zarva-lesz-a-jek/",
    "date": "2026-12-07T15:48:55Z"
+  },
+  {
+   "id": "700e0929f8fa",
+   "title": "Community Christmas Tree Decorating in Józsefváros 2026",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/12/community-christmas-tree-decorating-in-jozsefvaros-2026/",
+   "date": "2026-12-07T12:03:00Z"
   },
   {
    "id": "67d0da78a78c",
@@ -405,34 +433,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/kezdodik-a-tisztviselotelepi-csomopontok-akadalymentesitese/",
    "date": "2026-11-19T09:06:51Z"
-  },
-  {
-   "id": "a99b90abaeaa",
-   "title": "Szombaton ismét Rákóczi reggeli a vásárcsarnokban",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/szombaton-ismet-rakoczi-reggeli-a-vasarcsarnokban/",
-   "date": "2026-11-19T05:56:00Z"
-  },
-  {
-   "id": "ac80997af581",
-   "title": "A Szociális Munka napja 2026- átadtuk díjainkat",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/a-szocialis-munka-napja-atadtuk-dijainkat/",
-   "date": "2026-11-18T12:43:19Z"
-  },
-  {
-   "id": "a02730439ed2",
-   "title": "Kitüntetést kaptak az szociális munkások",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/kituntetest-kaptak-az-szocialis-munkasok/",
-   "date": "2026-11-18T06:27:00Z"
-  },
-  {
-   "id": "eae694f2aa3a",
-   "title": "Cigányok ideje van?",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/ciganyok-ideje-van/",
-   "date": "2026-11-18T02:19:00Z"
   }
  ]
 }

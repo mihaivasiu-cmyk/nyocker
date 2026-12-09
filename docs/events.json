@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T05:46:43Z",
+ "updated": "2026-12-09T20:59:08Z",
  "items": [
   {
    "id": "c5532bb14206",
@@ -147,11 +147,12 @@
    "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
-   "id": "bfe8002d32a8",
-   "title": "Misznyik koncert ceruza",
+   "id": "644367f26ae3",
+   "title": "Misznyik koncert",
    "venue": "Kék Ló",
    "start": "2026-12-30T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://www.facebook.com/share/1FRpnywuoZ/?mibextid=wwXIfr"
   },
   {
    "id": "10b45c44e941",

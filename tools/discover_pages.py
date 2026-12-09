@@ -399,7 +399,7 @@ pages["keleti"] = lore("BAROSS TÉR · KELETI", "Keleti, September 2015", "4 SEP
 #   font serif|rounded|mono|default · caps · corner · shadow hard|soft|none · frame
 #   pattern none|dots|stripes|grid|rays|waves|diamonds · ornament · tilt
 #   logo: mirrored logo file (docs/logos/<id>.png, from LOGO_SOURCES) · logoBg · logoShape circle|square|wide
-LOGO_BASE = "https://mihaivasiu-cmyk.github.io/nyocker/logos/"
+LOGO_BASE = "https://raw.githubusercontent.com/mihaivasiu-cmyk/nyocker/main/docs/logos/"
 
 
 def S(brick, text, paper, deep, gold, mark=None, logo=None, logo_bg=None, logo_shape="circle", **style):

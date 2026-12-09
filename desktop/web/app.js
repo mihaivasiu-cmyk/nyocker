@@ -2,7 +2,7 @@
 // Spots and Discover pages come from the iOS app's content.json and discover.json (copied in by build.rs).
 "use strict";
 
-const FEEDS = "https://mihaivasiu-cmyk.github.io/nyocker";
+const FEEDS = "https://raw.githubusercontent.com/mihaivasiu-cmyk/nyocker/main/docs";
 const DISTRICT = [47.4895, 19.0765];
 // The same district region the iPhone map opens on (NyockerMap.district in Swift).
 const DISTRICT_BOUNDS = [[47.4765, 19.0615], [47.5025, 19.0915]];

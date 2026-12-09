@@ -141,7 +141,7 @@ struct ArchivePhoto: Decodable, Identifiable {
 
 /// A record on Rádió Nyócker. The audio and cover come straight from the artist, under their
 /// written permission, and are streamed from Nyócker's own host; no third-party player or
-/// image service is involved. Albums without files yet stay hidden.
+/// image service is involved. Albums whose files haven't arrived yet are listed and wait for them.
 struct Release: Codable, Identifiable {
     /// A district venue where the artist has played, and a sourced line about it.
     struct Heard: Codable {
@@ -188,7 +188,7 @@ struct Release: Codable, Identifiable {
 }
 
 /// The radio's album list. The app ships with content.json's list; radio.json on the feed site
-/// replaces it from the next launch, so albums can be added without an app update.
+/// updates it from the next launch, so songs and albums can be added without an app update.
 enum RadioCatalog {
     private static var saved: URL {
         FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("radio.json")
@@ -199,10 +199,13 @@ enum RadioCatalog {
         return feed.items
     }
 
-    /// Only albums that can actually play are shown anywhere in the app.
+    /// The app's list, with each album the live list has replacing its bundled copy (that is how
+    /// songs and covers arrive), and new albums from the live list added at the end.
     static func current(bundled: [Release]) -> [Release] {
-        let live = (try? Data(contentsOf: saved)).flatMap(decode)
-        return (live ?? bundled).filter(\.playable)
+        guard let live = (try? Data(contentsOf: saved)).flatMap(decode) else { return bundled }
+        let byID = Dictionary(live.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        let known = Set(bundled.map(\.id))
+        return bundled.map { byID[$0.id] ?? $0 } + live.filter { !known.contains($0.id) }
     }
 
     static func refresh() async {

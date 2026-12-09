@@ -72,15 +72,15 @@ struct RootView: View {
                     NewsScreen(showOnMap: show)
                         .modifier(RadioDock.Inset())
                         .tabItem { Label("News", systemImage: "newspaper") }.tag(Tab.news)
-                    // Rádió Nyócker shows once an artist's album is on our host.
+                    // The record library, even while the albums wait for their songs.
                     if !station.releases.isEmpty {
                         RadioScreen(showOnMap: show)
                             .modifier(RadioDock.Inset())
                             .tabItem { Label("Radio", systemImage: "radio") }.tag(Tab.radio)
                     }
                 }
-                // Always on, just above the tab bar.
-                if !station.releases.isEmpty {
+                // Just above the tab bar, once an album has its songs.
+                if station.anyPlayable {
                     RadioDock(station: station)
                         .padding(.bottom, 49)
                 }

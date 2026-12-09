@@ -34,7 +34,7 @@
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Nyócker shows where you are on the map so you can find the spots around you.</string>
 	<key>NyockerFeedBase</key>
-	<string>https://mihaivasiu-cmyk.github.io/nyocker</string>
+	<string>https://raw.githubusercontent.com/mihaivasiu-cmyk/nyocker/main/docs</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

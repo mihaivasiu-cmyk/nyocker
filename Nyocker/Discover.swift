@@ -526,9 +526,8 @@ struct DiscoverScreen: View {
             sectionTitle("On Rádió Nyócker")
             ForEach(spot.heardHere) { pick in
                 HStack(spacing: 12) {
-                    Circle().fill(Color(css: pick.release.color)).frame(width: 34, height: 34)
-                        .overlay(Circle().stroke(deep, lineWidth: 2))
-                        .accessibilityHidden(true)
+                    Cover(release: pick.release).frame(width: 40, height: 40)
+                        .clipShape(RoundedRectangle(cornerRadius: 3))
                     VStack(alignment: .leading, spacing: 2) {
                         Text(pick.release.artist).font(.subheadline.weight(.bold)).foregroundStyle(deep)
                         Text(pick.release.release).font(.caption).foregroundStyle(deep.opacity(0.7))
@@ -536,14 +535,18 @@ struct DiscoverScreen: View {
                             .fixedSize(horizontal: false, vertical: true)
                     }
                     Spacer(minLength: 4)
-                    Button {
-                        dismiss()
-                        station.play(pick.index)
-                    } label: {
-                        Image(systemName: "play.fill").font(.system(size: 15, weight: .bold)).foregroundStyle(paper)
-                            .frame(width: 44, height: 44).background(deep, in: Circle())
+                    if pick.release.playable {
+                        Button {
+                            dismiss()
+                            station.play(pick.index)
+                        } label: {
+                            Image(systemName: "play.fill").font(.system(size: 15, weight: .bold)).foregroundStyle(paper)
+                                .frame(width: 44, height: 44).background(deep, in: Circle())
+                        }
+                        .accessibilityLabel("Play \(pick.release.release) by \(pick.release.artist)")
+                    } else {
+                        Text("SOON").font(.system(size: 10, weight: .bold, design: .monospaced)).foregroundStyle(deep.opacity(0.6))
                     }
-                    .accessibilityLabel("Play \(pick.release.release) by \(pick.release.artist)")
                 }
                 .padding(10)
                 .background(paper, in: card)

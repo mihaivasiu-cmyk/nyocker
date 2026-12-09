@@ -1,0 +1,104 @@
+/* Rádió Nyócker: a record library with its own player (radio.js). Layout after a Bandcamp album page:
+   cover grid, album page with inline player and tracklist, mini player above the tabs.
+   Uses the app's colour variables: --bg --surface --raised --line --text --muted --accent --fill --ink --serif. */
+.r { padding: 0; }
+.r-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.r-title { font-size: 24px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; margin: 0; }
+.r-fm { font: 700 13px ui-monospace, Menlo, monospace; color: var(--accent); }
+.r-sub { font: 12px ui-monospace, Menlo, monospace; color: var(--muted); margin: 4px 0 14px; }
+.r-seg { display: flex; padding: 3px; gap: 0; border: 1px solid color-mix(in srgb, var(--line) 60%, transparent); border-radius: 11px; background: var(--surface); }
+.r-seg button { flex: 1; min-height: 36px; border-radius: 8px; font-weight: 700; font-size: 14px; color: var(--text); }
+.r-seg button.on { background: var(--fill); color: var(--ink); }
+.r-search { width: 100%; margin: 10px 0 4px; height: 40px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--line) 60%, transparent); background: var(--surface); color: var(--text); padding: 0 12px; font: 15px -apple-system, system-ui, sans-serif; }
+.r-search::placeholder { color: var(--muted); }
+.r-filter { display: flex; justify-content: space-between; align-items: center; margin: 10px 0 2px; font-weight: 700; }
+.r-chip { min-height: 32px; padding: 0 10px; border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); border-radius: 99px; color: var(--accent); font: 600 12px ui-monospace, Menlo, monospace; }
+
+/* Album grid, two across like a label's discography */
+.r-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; margin-top: 14px; }
+.r-card { text-align: left; display: block; }
+.r-card .r-cover { width: 100%; aspect-ratio: 1; }
+.r-card b { display: block; margin-top: 7px; font-size: 14px; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.r-card small { display: block; color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.r-cover { position: relative; display: block; border-radius: 3px; overflow: hidden; background: var(--surface); box-shadow: 0 1px 0 #0003, 0 6px 16px -8px #000a; }
+.r-cover svg { display: block; width: 100%; height: 100%; }
+.r-tag { position: absolute; left: 6px; top: 6px; padding: 2px 6px; border-radius: 4px; font: 700 9px ui-monospace, Menlo, monospace; letter-spacing: 1px; background: #16171Acc; color: #F2EFE6; }
+.r-tag.on { background: var(--fill); color: var(--ink); }
+
+/* Artist and label lists */
+.r-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 62px; padding: 8px 0; text-align: left; border-bottom: .5px solid color-mix(in srgb, var(--line) 45%, transparent); }
+.r-row .r-cover { width: 46px; height: 46px; flex: none; border-radius: 50%; }
+.r-row span { flex: 1; min-width: 0; }
+.r-row b, .r-row small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.r-row small { color: var(--muted); font-size: 12px; }
+.r-label { width: 100%; text-align: left; padding: 14px 0; border-bottom: .5px solid color-mix(in srgb, var(--line) 45%, transparent); }
+.r-label h3 { margin: 0 0 8px; font-size: 19px; font-weight: 800; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.r-label h3 small { font: 11px ui-monospace, Menlo, monospace; color: var(--muted); font-weight: 400; }
+.r-strip { display: flex; gap: 6px; }
+.r-strip .r-cover { width: 62px; height: 62px; flex: none; }
+.r-more { width: 62px; height: 62px; display: grid; place-items: center; border-radius: 3px; background: var(--surface); color: var(--accent); font: 600 13px ui-monospace, Menlo, monospace; }
+.r-label p { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+
+/* Album page */
+.r-back { min-height: 44px; color: var(--accent); font-weight: 600; font-size: 15px; }
+.r-album h2 { margin: 2px 0 2px; font: 800 26px/1.1 -apple-system, system-ui, sans-serif; text-wrap: balance; }
+.r-by { font-size: 15px; color: var(--muted); }
+.r-by button { color: var(--text); font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--text) 35%, transparent); text-underline-offset: 3px; }
+.r-album > .r-cover { width: 100%; aspect-ratio: 1; margin: 14px 0; border-radius: 4px; }
+.r-player { display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 10px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--line) 50%, transparent); }
+.r-big { width: 58px; height: 58px; flex: none; border-radius: 6px; display: grid; place-items: center; background: var(--fill); color: var(--ink); }
+.r-big svg, .r-ctl svg, .r-tplay svg { width: 22px; height: 22px; fill: currentColor; }
+.r-big:disabled { background: var(--raised); color: var(--muted); cursor: default; }
+.r-pmain { flex: 1; min-width: 0; }
+.r-pline { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; }
+.r-pline b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.r-time { font: 12px ui-monospace, Menlo, monospace; color: var(--muted); white-space: nowrap; }
+.r-bar { position: relative; height: 22px; margin-top: 4px; cursor: pointer; touch-action: none; }
+.r-bar::before { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 3px; border-radius: 2px; background: var(--raised); }
+.r-fill { position: absolute; left: 0; top: 10px; height: 3px; border-radius: 2px; background: var(--accent); width: 0; }
+.r-fill::after { content: ""; position: absolute; right: -6px; top: -4.5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.r-ctls { display: flex; flex-direction: column; }
+.r-ctl { width: 40px; height: 34px; display: grid; place-items: center; color: var(--text); }
+.r-ctl svg { width: 16px; height: 16px; }
+.r-wait { margin-top: 10px; padding: 10px 12px; border-radius: 10px; border: 1px dashed color-mix(in srgb, var(--line) 80%, transparent); color: var(--muted); font-size: 13px; }
+.r-tracks { margin: 14px 0 6px; }
+.r-track { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; text-align: left; border-bottom: .5px solid color-mix(in srgb, var(--line) 40%, transparent); }
+.r-tplay { width: 28px; height: 28px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid color-mix(in srgb, var(--line) 90%, transparent); color: var(--text); }
+.r-tplay svg { width: 10px; height: 10px; }
+.r-track .n { width: 22px; flex: none; font: 12px ui-monospace, Menlo, monospace; color: var(--muted); }
+.r-track .t { flex: 1; min-width: 0; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.r-track .d { font: 12px ui-monospace, Menlo, monospace; color: var(--muted); }
+.r-track.on .t { color: var(--accent); font-weight: 700; }
+.r-track.on .r-tplay { background: var(--fill); border-color: var(--fill); color: var(--ink); }
+.r-track:disabled { cursor: default; }
+.r-track:disabled .r-tplay { opacity: .35; }
+.r-meta { font: 12px ui-monospace, Menlo, monospace; color: var(--accent); margin: 14px 0 4px; }
+.r-blurb { font: italic 16px/1.45 var(--serif); margin: 0 0 12px; }
+.r-heard { margin: 12px 0; }
+.r-heard h4, .r-also h4 { margin: 0 0 6px; font-size: 11px; font-weight: 800; letter-spacing: .8px; color: var(--accent); }
+.r-heard p { margin: 0 0 5px; font-size: 13px; }
+.r-places { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.r-place { min-height: 32px; padding: 0 10px; border-radius: 99px; background: var(--raised); font-size: 12px; font-weight: 600; }
+.r-rights { font-size: 12px; color: var(--muted); margin: 12px 0 8px; }
+.r-link { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1.5px solid var(--line); font-weight: 600; font-size: 14px; color: var(--text); text-decoration: none; }
+.r-also { margin-top: 20px; }
+.r-shelf { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
+.r-shelf::-webkit-scrollbar { display: none; }
+.r-shelf .r-card { flex: none; width: 112px; scroll-snap-align: start; }
+
+/* Mini player, above the tabs */
+.r-dock { position: relative; display: flex; align-items: center; gap: 10px; height: 60px; padding: 0 8px 0 10px; background: var(--surface); border-top: .5px solid color-mix(in srgb, var(--line) 50%, transparent); }
+.r-dock .r-cover { width: 42px; height: 42px; flex: none; }
+.r-dock .r-now { flex: 1; min-width: 0; text-align: left; }
+.r-dock .r-now i { display: block; font: normal 700 9px ui-monospace, Menlo, monospace; letter-spacing: 1px; color: var(--muted); }
+.r-dock .r-now i.on { color: var(--accent); }
+.r-dock .r-now b, .r-dock .r-now small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.r-dock .r-now small { font-size: 12px; color: var(--muted); }
+.r-dock .r-big { width: 40px; height: 40px; border-radius: 50%; }
+.r-dock .r-big svg { width: 16px; height: 16px; }
+.r-dock .r-ctl { width: 34px; height: 44px; }
+.r-dline { position: absolute; left: 0; right: 0; top: -1px; height: 2px; }
+.r-dline .r-fill { top: 0; height: 2px; }
+.r-dline .r-fill::after { display: none; }
+.r-empty { margin-top: 18px; padding: 16px; border-radius: 14px; background: var(--surface); color: var(--muted); font-size: 14px; }
+@media (prefers-reduced-motion: no-preference) { .r-card .r-cover, .r-big { transition: transform .15s; } .r-card:active .r-cover { transform: scale(.98); } }

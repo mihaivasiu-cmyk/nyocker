@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="radio.css">
 <script src="vendor/leaflet/leaflet.js"></script>
 </head>
 <body>
@@ -39,10 +40,7 @@
   <section class="screen scroll" id="screen-radio" hidden></section>
 
   <!-- The radio player lives outside the screens, so switching tabs never stops the music. -->
-  <div class="dock" id="dock" hidden>
-    <div class="dock-bar" id="dockbar"></div>
-    <audio id="dockaudio" preload="none"></audio>
-  </div>
+  <div class="dock" id="dock" hidden></div>
 
   <nav class="tabbar" id="tabbar">
     <button data-tab="map" class="on"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 2.2 6 2v11.6l-6-2V6.2Z"/></svg>Map</button>
@@ -55,6 +53,7 @@
 </div>
 
 </div>
+<script src="radio.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

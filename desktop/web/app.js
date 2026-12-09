@@ -559,6 +559,8 @@ for (const b of $("tabbar").children) {
     if (b.dataset.tab === "map") map.invalidateSize();
   };
 }
+const showTab = (name) => [...$("tabbar").children].find((b) => b.dataset.tab === name)?.click();
+
 /** Any tab can send you to a place: the map centres on it and its page opens, as on the iPhone. */
 function showOnMap(id) {
   const spot = spotById(id);
@@ -684,105 +686,19 @@ async function drawNews() {
   $("screen-news").querySelectorAll("[data-url]").forEach((b) => { b.onclick = () => openOutside(b.dataset.url); });
 }
 
-let track = 0;
+/* ---------- Rádió Nyócker: the record library and its player live in radio.js ---------- */
 
-/* ---------- Rádió Nyócker: our own player for the files artists send us (RadioStation in Swift) ---------- */
-
-const station = { index: 0, song: 0, active: false };
-const audio = () => $("dockaudio");
-const clock = (s) => (Number.isFinite(s) && s > 0 ? `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}` : "0:00");
-const nowSong = () => content.radio[station.index]?.tracks[station.song];
-
-/** Plays a song; the audio element stays in the page across tabs, so music keeps going on the map. */
-function play(i, song = 0) {
-  const release = content.radio[i];
-  if (!release?.tracks?.[song] || !/^https:\/\//.test(release.tracks[song].url)) return;
-  Object.assign(station, { index: i, song, active: true });
-  track = i;
-  audio().src = release.tracks[song].url;
-  audio().play().catch(() => {});
-  drawDock();
-  drawRadio();
-}
-function nextSong(by = 1) {
-  const release = content.radio[station.index];
-  let i = station.index, song = station.song + by;
-  if (song >= release.tracks.length) { i = (i + 1) % content.radio.length; song = 0; }
-  if (song < 0) { i = (i - 1 + content.radio.length) % content.radio.length; song = content.radio[i].tracks.length - 1; }
-  play(i, song);
-}
-function stopRadio() {
-  Object.assign(station, { active: false });
-  audio().pause();
-  audio().removeAttribute("src");
-  drawDock();
-  drawRadio();
-}
-function drawDock() {
-  const dock = $("dock"), now = content.radio[station.index];
-  dock.hidden = !station.active;
-  $("app").classList.toggle("docked", station.active);
-  if (!station.active) return;
-  $("dockbar").innerHTML = `<span class="d-disc" style="background:${esc(now.color)}" aria-hidden="true"></span>
-     <span class="dock-name"><b>${esc(nowSong()?.title || now.release)}</b><small>${esc(now.artist)}</small></span>
-     <button class="dock-btn" id="dtoggle" aria-label="${audio().paused ? "Play" : "Pause"}">${audio().paused ? "▶" : "❚❚"}</button>
-     <button class="x" id="dnext" aria-label="Next song">⏭</button><button class="x" id="dstop" aria-label="Stop radio">✕</button>`;
-  $("dtoggle").onclick = () => { if (audio().paused) audio().play().catch(() => {}); else audio().pause(); };
-  $("dnext").onclick = () => nextSong(1);
-  $("dstop").onclick = stopRadio;
-}
-
+function play(i) { showTab("radio"); Radio.play(i); }
 function drawRadio() {
-  const radio = content.radio;
-  if (!radio.length) {
-    $("screen-radio").innerHTML = `<div class="title"><div><h2>Rádió Nyócker</h2></div></div>
-      <div class="fine">New albums are on their way, sent to us by the artists themselves.</div>`;
-    return;
-  }
-  const now = radio[track];
-  const live = station.active && station.index === track;
-  $("screen-radio").innerHTML = `<div class="title"><div><h2>Rádió Nyócker</h2></div><span class="fine" style="font-weight:700;margin-top:12px">8.8 FM</span></div>
-    <div class="radio-card">
-      <div class="now"><div class="vinyl" style="--label:${esc(now.color)}"></div>
-        <div><div class="pick">Album ${track + 1} of ${radio.length}</div><div class="name">${esc(now.artist)}</div><div class="fine">${esc(now.release)}</div></div></div>
-      <div class="fine">${esc(now.meta)}</div>
-      ${now.heard?.length ? `<div><div class="heard-label">HEARD LIVE IN THE DISTRICT</div>
-        ${now.heard.map((h) => `<div class="heard">${esc(h.note)}${h.source ? ` (${esc(h.source)})` : ""}</div>`).join("")}
-        ${placeChips(now.heard.map((h) => h.spot))}</div>` : ""}
-      ${live ? `<div class="radio-bar"><span id="relapsed">${clock(audio().currentTime)}</span>
-          <input type="range" id="rseek" min="0" max="${Math.max(audio().duration || nowSong()?.seconds || 1, 1)}" step="1" value="${audio().currentTime || 0}" aria-label="Position in song">
-          <span>${clock(audio().duration || nowSong()?.seconds)}</span></div>
-        <div class="btns" style="margin:0"><button class="btn outline" id="rprev">⏮ Song</button>
-          <button class="btn primary" id="listen">${audio().paused ? "▶ Play" : "❚❚ Pause"}</button>
-          <button class="btn outline" id="rnext">Song ⏭</button></div>`
-      : `<button class="btn primary" id="listen">▶ Play album</button>`}
-      <div class="btns" style="margin:0"><button class="btn outline" id="prev">Previous album</button><button class="btn outline" id="next">Next album</button></div>
-      <div class="fine">${esc(now.rights || "Played on Nyócker with the artist's permission.")}</div>
-      ${/^https:\/\//.test(now.url || "") ? `<button class="btn outline" id="artist">Artist's page ↗</button>` : ""}
-    </div>
-    <div class="subhead" style="font-size:17px;margin-top:4px">Songs</div>
-    ${now.tracks.map((t, n) => `<button class="track${live && station.song === n ? " on" : ""}" data-song="${n}"><b style="font-size:15px">${String(n + 1).padStart(2, "0")}</b>
-      <span><b>${esc(t.title)}</b></span><small>${clock(t.seconds)}</small></button>`).join("")}
-    <div class="subhead" style="font-size:17px;margin-top:4px">Albums</div>
-    ${radio.map((r, i) => `<button class="track${i === track ? " on" : ""}" data-i="${i}"><b style="font-size:15px">${String(i + 1).padStart(2, "0")}</b>
-      <span><b>${esc(r.artist)}</b><small>${esc(r.release)}</small>${r.heard?.length
-        ? `<small class="venues">📍 ${esc(r.heard.map((h) => spotById(h.spot)?.n).filter(Boolean).join(", "))}</small>` : ""}</span>
-      ${station.active && station.index === i ? '<span class="wave" aria-label="Playing">♫</span>' : ""}</button>`).join("")}`;
-  const step = (by) => { track = (track + by + radio.length) % radio.length; drawRadio(); };
-  $("prev").onclick = () => step(-1);
-  $("next").onclick = () => step(1);
-  $("listen").onclick = () => {
-    if (!live) play(track);
-    else if (audio().paused) audio().play().catch(() => {});
-    else audio().pause();
-  };
-  if ($("rprev")) $("rprev").onclick = () => (audio().currentTime > 3 ? (audio().currentTime = 0) : nextSong(-1));
-  if ($("rnext")) $("rnext").onclick = () => nextSong(1);
-  if ($("rseek")) $("rseek").oninput = (e) => { audio().currentTime = +e.target.value; };
-  if ($("artist")) $("artist").onclick = () => openOutside(now.url);
-  wireChips($("screen-radio"));
-  $("screen-radio").querySelectorAll("[data-song]").forEach((b) => { b.onclick = () => play(track, +b.dataset.song); });
-  $("screen-radio").querySelectorAll("[data-i]").forEach((b) => { b.onclick = () => { track = +b.dataset.i; drawRadio(); }; });
+  Radio.mount({
+    root: $("screen-radio"), dock: $("dock"), releases: content.radio,
+    places: (id) => spotById(id)?.n,
+    openPlace: (id) => showOnMap(id),
+    openOutside: (url) => openOutside(url),
+    showRadio: () => showTab("radio"),
+  });
+  new MutationObserver(() => $("app").classList.toggle("docked", !$("dock").hidden)).observe($("dock"), { attributes: true });
+  $("app").classList.toggle("docked", !$("dock").hidden);
 }
 
 document.addEventListener("keydown", (e) => {
@@ -794,16 +710,6 @@ document.addEventListener("keydown", (e) => {
 
 (async () => {
   [content, pages] = await Promise.all([fetch("data/content.json").then((r) => r.json()), fetch("data/discover.json").then((r) => r.json())]);
-  // Only albums whose files are on our host can play.
-  content.radio = content.radio.filter((r) => r.tracks?.some((t) => /^https:\/\//.test(t.url)));
-  const sound = audio();
-  sound.addEventListener("ended", () => nextSong(1));
-  sound.addEventListener("play", () => { drawDock(); drawRadio(); });
-  sound.addEventListener("pause", () => { if (station.active) { drawDock(); drawRadio(); } });
-  sound.addEventListener("timeupdate", () => {
-    if ($("relapsed")) $("relapsed").textContent = clock(sound.currentTime);
-    if ($("rseek") && document.activeElement !== $("rseek")) $("rseek").value = sound.currentTime;
-  });
   applyTheme();
   showStart();
   redraw();

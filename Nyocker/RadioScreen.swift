@@ -532,17 +532,18 @@ private struct AlbumTile: View {
 
     @ViewBuilder private var tag: some View {
         if station.active && station.index == index {
-            Text(station.playing ? "ON AIR" : "PAUSED").modifier(Tag(on: true))
+            Text(station.playing ? "ON AIR" : "PAUSED").font(Tag.font).tracking(1).modifier(Tag(on: true))
         } else if !release.playable {
-            Text("SOON").modifier(Tag(on: false))
+            Text("SOON").font(Tag.font).tracking(1).modifier(Tag(on: false))
         }
     }
 
     private struct Tag: ViewModifier {
         @Environment(\.theme) private var theme
         let on: Bool
+        static let font = Font.system(size: 9, weight: .bold, design: .monospaced)
         func body(content: Self.Content) -> some View {
-            content.font(.system(size: 9, weight: .bold, design: .monospaced)).tracking(1)
+            content
                 .foregroundStyle(on ? Color.ink : Color(hex: 0xF2EFE6))
                 .padding(.horizontal, 6).padding(.vertical, 2)
                 .background(on ? theme.fill : Color(hex: 0x16171A).opacity(0.8), in: RoundedRectangle(cornerRadius: 4))

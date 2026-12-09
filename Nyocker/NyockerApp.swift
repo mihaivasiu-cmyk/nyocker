@@ -33,6 +33,7 @@ struct NyockerApp: App {
     private func refreshFeeds() async {
         await news.refresh()
         await events.refresh()
+        await RadioCatalog.refresh()
     }
 }
 
@@ -68,12 +69,15 @@ struct RootView: View {
                         .tabItem { Label("Events", systemImage: "calendar") }.tag(Tab.events)
                     NewsScreen(showOnMap: show)
                         .tabItem { Label("News", systemImage: "newspaper") }.tag(Tab.news)
-                    RadioScreen(showOnMap: show)
-                        .tabItem { Label("Radio", systemImage: "radio") }.tag(Tab.radio)
+                    // Rádió Nyócker shows once an artist's album is on our host.
+                    if !station.releases.isEmpty {
+                        RadioScreen(showOnMap: show)
+                            .tabItem { Label("Radio", systemImage: "radio") }.tag(Tab.radio)
+                    }
                 }
                 if station.active {
                     RadioDock(station: station)
-                        .padding(.bottom, station.expanded ? 49 : 49)
+                        .padding(.bottom, 49)
                 }
             }
             .environmentObject(station)

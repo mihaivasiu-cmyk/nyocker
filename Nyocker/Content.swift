@@ -15,7 +15,7 @@ struct Spot: Decodable, Identifiable, Hashable {
     let old: Bool?
     /// Asset name of the venue's own pin art, drawn instead of the category symbol.
     let icon: String?
-    /// The venue's programme, opened inside the app.
+    /// The venue's programme page, opened in Safari.
     let events: String?
     /// Key of a page in `DiscoverPage.all`.
     let discover: String?
@@ -139,25 +139,69 @@ struct ArchivePhoto: Decodable, Identifiable {
     }
 }
 
-struct Release: Decodable, Identifiable {
+/// An album on Rádió Nyócker. The audio comes straight from the artist, under their written
+/// permission, and is streamed from Nyócker's own host; no third-party player is involved.
+struct Release: Codable, Identifiable {
     /// A district venue where the artist has played, and a sourced line about it.
-    struct Heard: Decodable {
+    struct Heard: Codable {
         let spot: String
         let note: String
         let source: String?
     }
 
+    struct Track: Codable, Identifiable {
+        let title: String
+        let url: String
+        let seconds: Double?
+
+        var id: String { url }
+        var link: URL? { URL(string: url).flatMap { $0.scheme == "https" ? $0 : nil } }
+    }
+
+    let id: String
     let artist: String
     let release: String
     let meta: String
     let color: String
-    let url: String
-    let player: String
+    /// The artist's own page, opened in Safari.
+    let url: String?
+    /// How Nyócker may play it, e.g. "Licensed to Nyócker by the artist, December 2026".
+    let rights: String?
     let heard: [Heard]?
+    let tracks: [Track]
 
-    var id: String { player }
     var venues: [Spot] { (heard ?? []).compactMap { Spot.find($0.spot) } }
-    var link: URL { URL(string: url)! }
+    var link: URL? { url.flatMap(URL.init(string:)).flatMap { $0.scheme == "https" ? $0 : nil } }
+    var playable: Bool { tracks.contains { $0.link != nil } }
+}
+
+/// The radio's album list. The app ships with content.json's list; radio.json on the feed site
+/// replaces it from the next launch, so albums can be added without an app update.
+enum RadioCatalog {
+    private static var saved: URL {
+        FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0].appendingPathComponent("radio.json")
+    }
+
+    private static func decode(_ data: Data) -> [Release]? {
+        guard let feed = try? JSONDecoder().decode(LiveFeed<Release>.self, from: data), feed.version == 1 else { return nil }
+        return feed.items
+    }
+
+    /// Only albums that can actually play are shown anywhere in the app.
+    static func current(bundled: [Release]) -> [Release] {
+        let live = (try? Data(contentsOf: saved)).flatMap(decode)
+        return (live ?? bundled).filter(\.playable)
+    }
+
+    static func refresh() async {
+        guard let base = Bundle.main.object(forInfoDictionaryKey: "NyockerFeedBase") as? String, !base.isEmpty,
+              let url = URL(string: "\(base)/radio.json") else { return }
+        var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 20)
+        request.setValue("application/json", forHTTPHeaderField: "Accept")
+        guard let (data, response) = try? await URLSession.shared.data(for: request),
+              (response as? HTTPURLResponse)?.statusCode == 200, decode(data) != nil else { return }
+        try? data.write(to: saved, options: .atomic)
+    }
 }
 
 /// A radio release with its place in the playlist, for playing it from elsewhere in the app.
@@ -209,13 +253,15 @@ struct GalleryPhoto: Identifiable {
 struct Content: Decodable {
     let spots: [Spot]
     let events: [QuestEvent]
-    let radio: [Release]
+    var radio: [Release]
     let archive: [ArchivePhoto]
     let photos: [VenuePhoto]
 
     static let shared: Content = {
         let url = Bundle.main.url(forResource: "content", withExtension: "json")!
-        return try! JSONDecoder().decode(Content.self, from: Data(contentsOf: url))
+        var content = try! JSONDecoder().decode(Content.self, from: Data(contentsOf: url))
+        content.radio = RadioCatalog.current(bundled: content.radio)
+        return content
     }()
 }
 

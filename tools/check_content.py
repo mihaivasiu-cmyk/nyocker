@@ -43,9 +43,15 @@ def check():
     for event in content["events"]:
         if event.get("spot") not in spots:
             problems.append(f"regular {event['id']}: unknown spot {event.get('spot')}")
-    for release in content["radio"]:
-        if not re.fullmatch(r"(track|album)=\d+", release["player"]):
-            problems.append(f"radio {release['release']}: bad Bandcamp player id {release['player']}")
+    radio = content["radio"]
+    if (ROOT / "docs/radio.json").exists():
+        radio = radio + read("docs/radio.json")["items"]
+    for release in radio:
+        if not re.fullmatch(r"[a-z0-9-]+", release.get("id", "")):
+            problems.append(f"radio {release['release']}: id must be lower-case letters, digits and dashes")
+        for track in release.get("tracks", []):
+            if not track.get("title") or not track.get("url", "").startswith("https://"):
+                problems.append(f"radio {release['release']}: every song needs a title and an https address")
         for heard in release.get("heard", []):
             if heard["spot"] not in spots:
                 problems.append(f"radio {release['release']}: unknown spot {heard['spot']}")

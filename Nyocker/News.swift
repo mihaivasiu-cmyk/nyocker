@@ -153,7 +153,7 @@ struct NewsScreen: View {
             .padding(16)
         }
         .background(theme.bg.ignoresSafeArea())
-        .sheet(item: $reading) { WebPage(url: $0).ignoresSafeArea() }
+        .opensInSafari($reading)
     }
 }
 

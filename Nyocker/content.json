@@ -361,22 +361,22 @@
  ],
  "radio": [
   {
+   "id": "lego-lassi-lego-lassi",
    "artist": "Lego Lassi",
-   "color": "#4cc9f0",
-   "meta": "2024. Budapest space jazz.",
-   "player": "album=2399067455",
    "release": "Lego Lassi",
+   "meta": "2024. Budapest space jazz.",
+   "color": "#4cc9f0",
    "url": "https://legolassi.bandcamp.com/album/lego-lassi",
-   "via": "Bandcamp"
+   "tracks": []
   },
   {
+   "id": "het-hat-club-schengen-shuffle",
    "artist": "Hét Hat Club",
-   "color": "#ff7a59",
-   "meta": "2019. Balkan dance party from street musicians who met in Budapest.",
-   "player": "album=1053993976",
    "release": "Schengen Shuffle",
+   "meta": "2019. Balkan dance party from street musicians who met in Budapest.",
+   "color": "#ff7a59",
    "url": "https://hethatclub.bandcamp.com/album/schengen-shuffle",
-   "via": "Bandcamp",
+   "tracks": [],
    "heard": [
     {
      "spot": "golya",
@@ -391,13 +391,13 @@
    ]
   },
   {
+   "id": "decolonize-your-mind-society-a-second-invitation-to-an-uninterrupted-katabatic-lens",
    "artist": "Decolonize Your Mind Society",
-   "color": "#ff5fa2",
-   "meta": "2023. Microtonal psych jazz.",
-   "player": "album=3484831750",
    "release": "A Second Invitation To An Uninterrupted Katabatic Lens",
+   "meta": "2023. Microtonal psych jazz.",
+   "color": "#ff5fa2",
    "url": "https://decolonizeyourmind.bandcamp.com/album/a-second-invitation-to-an-uninterrupted-katabatic-lens",
-   "via": "Bandcamp",
+   "tracks": [],
    "heard": [
     {
      "spot": "turbina",
@@ -407,40 +407,40 @@
    ]
   },
   {
+   "id": "zakhorov-catalin",
    "artist": "Zakhorov",
-   "color": "#5be37d",
-   "meta": "2025. Debut solo single from Budapest flautist Fanni Zahár.",
-   "player": "track=2480828434",
    "release": "Catalin",
+   "meta": "2025. Debut solo single from Budapest flautist Fanni Zahár.",
+   "color": "#5be37d",
    "url": "https://zakhorov.bandcamp.com/track/catalin",
-   "via": "Bandcamp"
+   "tracks": []
   },
   {
+   "id": "jazzbois-still-blunted",
    "artist": "Jazzbois",
-   "color": "#ffd23f",
-   "meta": "2024. Budapest trio where jam sessions meet hip-hop.",
-   "player": "album=3361646642",
    "release": "Still Blunted",
+   "meta": "2024. Budapest trio where jam sessions meet hip-hop.",
+   "color": "#ffd23f",
    "url": "https://jazzbois.bandcamp.com/album/still-blunted",
-   "via": "Bandcamp"
+   "tracks": []
   },
   {
+   "id": "zeitgeist-freedom-energy-exchange-inspire-radicalise",
    "artist": "Zeitgeist Freedom Energy Exchange",
-   "color": "#f8b800",
-   "meta": "2025. Broken beat and dub from London and Berlin, with keyboardist Szabolcs Bognár.",
-   "player": "album=483183889",
    "release": "INSPIRE // RADICALISE",
+   "meta": "2025. Broken beat and dub from London and Berlin, with keyboardist Szabolcs Bognár.",
+   "color": "#f8b800",
    "url": "https://zeitgeistfreedomenergyexchange.bandcamp.com/album/inspire-radicalise",
-   "via": "Bandcamp"
+   "tracks": []
   },
   {
+   "id": "sauropoda-the-overstory",
    "artist": "Sauropoda",
-   "color": "#4cc9f0",
-   "meta": "2024. Second album, on Budapest label Blue Sun.",
-   "player": "album=4124888280",
    "release": "The Overstory",
+   "meta": "2024. Second album, on Budapest label Blue Sun.",
+   "color": "#4cc9f0",
    "url": "https://bluesun.bandcamp.com/album/the-overstory",
-   "via": "Bandcamp",
+   "tracks": [],
    "heard": [
     {
      "spot": "lumen",
@@ -450,22 +450,22 @@
    ]
   },
   {
+   "id": "jazzbois-live-in-montreal",
    "artist": "Jazzbois",
-   "color": "#ffd23f",
-   "meta": "2026. Recorded during the Montreal Jazz Festival.",
-   "player": "album=65497198",
    "release": "Live in Montreal",
+   "meta": "2026. Recorded during the Montreal Jazz Festival.",
+   "color": "#ffd23f",
    "url": "https://jazzbois.bandcamp.com/album/live-in-montreal",
-   "via": "Bandcamp"
+   "tracks": []
   },
   {
+   "id": "het-hat-club-balkanouche",
    "artist": "Hét Hat Club",
-   "color": "#ff7a59",
-   "meta": "2018. Jazz manouche meets Balkan folk.",
-   "player": "album=547285191",
    "release": "Balkanouche",
+   "meta": "2018. Jazz manouche meets Balkan folk.",
+   "color": "#ff7a59",
    "url": "https://hethatclub.bandcamp.com/album/balkanouche",
-   "via": "Bandcamp",
+   "tracks": [],
    "heard": [
     {
      "spot": "golya",
@@ -480,13 +480,13 @@
    ]
   },
   {
+   "id": "various-artists-the-underground-jazz-scene-in-budapest-today",
    "artist": "Various artists",
-   "color": "#e6e3f6",
-   "meta": "2023. A 12-track map of the scene, from Bujdosó Trio to Dorota and Qiyan.",
-   "player": "album=1311631843",
    "release": "The Underground Jazz Scene in Budapest Today",
+   "meta": "2023. A 12-track map of the scene, from Bujdosó Trio to Dorota and Qiyan.",
+   "color": "#e6e3f6",
    "url": "https://invertedspectrumrecords.bandcamp.com/album/the-underground-jazz-scene-in-budapest-today-an-adventurous-introduction",
-   "via": "Bandcamp"
+   "tracks": []
   }
  ],
  "spots": [

@@ -78,7 +78,7 @@ struct MapScreen: View {
             // A pin opens the venue page, not only the short card underneath.
             if spot.discoverPage != nil { discovering = spot }
         }
-        .sheet(item: $events) { WebPage(url: $0).ignoresSafeArea() }
+        .opensInSafari($events)
         .sheet(item: $spotEvents) { spot in
             SpotEventsSheet(spot: spot).environmentObject(eventFeed).environment(\.theme, theme)
         }
@@ -177,7 +177,7 @@ struct MapScreen: View {
     }
 
     /// Room for the radio bar, which stays up while the map is open.
-    private var dockSpace: CGFloat { station.active && !station.expanded ? 72 : 0 }
+    private var dockSpace: CGFloat { station.active ? 72 : 0 }
 
     private func chip(_ title: String, dot: Color, on: Bool, action: @escaping () -> Void) -> some View {
         Button(action: action) {

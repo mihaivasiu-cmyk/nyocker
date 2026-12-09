@@ -33,6 +33,7 @@ struct NyockerApp: App {
     private func refreshFeeds() async {
         await news.refresh()
         await events.refresh()
+        await RadioCatalog.refresh()
     }
 }
 
@@ -71,13 +72,18 @@ struct RootView: View {
                     NewsScreen(showOnMap: show)
                         .modifier(RadioDock.Inset())
                         .tabItem { Label("News", systemImage: "newspaper") }.tag(Tab.news)
-                    RadioScreen(showOnMap: show)
-                        .modifier(RadioDock.Inset())
-                        .tabItem { Label("Radio", systemImage: "radio") }.tag(Tab.radio)
+                    // Rádió Nyócker shows once an artist's album is on our host.
+                    if !station.releases.isEmpty {
+                        RadioScreen(showOnMap: show)
+                            .modifier(RadioDock.Inset())
+                            .tabItem { Label("Radio", systemImage: "radio") }.tag(Tab.radio)
+                    }
                 }
                 // Always on, just above the tab bar.
-                RadioDock(station: station)
-                    .padding(.bottom, 49)
+                if !station.releases.isEmpty {
+                    RadioDock(station: station)
+                        .padding(.bottom, 49)
+                }
             }
             .environmentObject(station)
         } else {
@@ -140,7 +146,7 @@ struct StartScreen: View {
 
     private var radioHint: String {
         let radio = Content.shared.radio
-        return radio.first.map { "\(radio.count) picks · \($0.artist)" } ?? "Budapest underground"
+        return radio.first.map { "\(radio.count) albums · \($0.artist)" } ?? "Budapest underground"
     }
 
     private static let budapest = TimeZone(identifier: "Europe/Budapest") ?? .current
@@ -212,7 +218,9 @@ struct StartScreen: View {
                         }
                         HStack(spacing: 10) {
                             EntryTile(title: "News", icon: "newspaper", hint: newsHint) { start(.news) }
-                            EntryTile(title: "Radio", icon: "radio", hint: radioHint) { start(.radio) }
+                            if !Content.shared.radio.isEmpty {
+                                EntryTile(title: "Radio", icon: "radio", hint: radioHint) { start(.radio) }
+                            }
                         }
                     }
                     .padding(.top, 18)

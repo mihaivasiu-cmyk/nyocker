@@ -43,11 +43,17 @@ def check():
     for event in content["events"]:
         if event.get("spot") not in spots:
             problems.append(f"regular {event['id']}: unknown spot {event.get('spot')}")
-    for release in content["radio"]:
-        if not re.fullmatch(r"(track|album)=\d+", release["player"]):
-            problems.append(f"radio {release['release']}: bad Bandcamp player id {release['player']}")
-        if not re.fullmatch(r"a\d+", release.get("art", "")):
-            problems.append(f"radio {release['release']}: missing or bad Bandcamp cover id")
+    radio = content["radio"]
+    if (ROOT / "docs/radio.json").exists():
+        radio = radio + read("docs/radio.json")["items"]
+    for release in radio:
+        if not re.fullmatch(r"[a-z0-9-]+", release.get("id", "")):
+            problems.append(f"radio {release['release']}: id must be lower-case letters, digits and dashes")
+        for key in ("cover", "url"):
+            if release.get(key) and not release[key].startswith("https://"):
+                problems.append(f"radio {release['release']}: {key} must be https")
+        if any(t.get("url") and not t["url"].startswith("https://") for t in release.get("tracks", [])):
+            problems.append(f"radio {release['release']}: song files must be https")
         if not release.get("label") or not isinstance(release.get("year"), int):
             problems.append(f"radio {release['release']}: needs a label and a year")
         if not release.get("tracks") or any(t["seconds"] <= 0 or not t["title"] for t in release["tracks"]):

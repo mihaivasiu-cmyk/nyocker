@@ -361,15 +361,14 @@
  ],
  "radio": [
   {
+   "id": "lego-lassi-lego-lassi",
    "artist": "Lego Lassi",
-   "art": "a1241791334",
+   "release": "Lego Lassi",
+   "meta": "2024. Budapest space jazz.",
    "color": "#4cc9f0",
    "label": "Self-released",
-   "meta": "2024. Budapest space jazz.",
-   "player": "album=2399067455",
-   "release": "Lego Lassi",
+   "year": 2024,
    "url": "https://legolassi.bandcamp.com/album/lego-lassi",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Konaho",
@@ -383,19 +382,17 @@
      "title": "Spiderfuck",
      "seconds": 527
     }
-   ],
-   "year": 2024
+   ]
   },
   {
+   "id": "het-hat-club-schengen-shuffle",
    "artist": "Hét Hat Club",
-   "art": "a1138909648",
+   "release": "Schengen Shuffle",
+   "meta": "2019. Balkan dance party from street musicians who met in Budapest.",
    "color": "#ff7a59",
    "label": "Self-released",
-   "meta": "2019. Balkan dance party from street musicians who met in Budapest.",
-   "player": "album=1053993976",
-   "release": "Schengen Shuffle",
+   "year": 2019,
    "url": "https://hethatclub.bandcamp.com/album/schengen-shuffle",
-   "via": "Bandcamp",
    "heard": [
     {
      "spot": "golya",
@@ -457,19 +454,17 @@
      "title": "Butchi Butchi Mix.",
      "seconds": 344
     }
-   ],
-   "year": 2019
+   ]
   },
   {
+   "id": "decolonize-your-mind-society-a-second-invitation",
    "artist": "Decolonize Your Mind Society",
-   "art": "a3744399368",
+   "release": "A Second Invitation To An Uninterrupted Katabatic Lens",
+   "meta": "2023. Microtonal psych jazz.",
    "color": "#ff5fa2",
    "label": "Self-released",
-   "meta": "2023. Microtonal psych jazz.",
-   "player": "album=3484831750",
-   "release": "A Second Invitation To An Uninterrupted Katabatic Lens",
+   "year": 2023,
    "url": "https://decolonizeyourmind.bandcamp.com/album/a-second-invitation-to-an-uninterrupted-katabatic-lens",
-   "via": "Bandcamp",
    "heard": [
     {
      "spot": "turbina",
@@ -518,37 +513,33 @@
      "title": "Exploring The Rivers Of The Üglü Mountains",
      "seconds": 299
     }
-   ],
-   "year": 2023
+   ]
   },
   {
+   "id": "zakhorov-catalin",
    "artist": "Zakhorov",
-   "art": "a0908589198",
+   "release": "Catalin",
+   "meta": "2025. Debut solo single from Budapest flautist Fanni Zahár.",
    "color": "#5be37d",
    "label": "Self-released",
-   "meta": "2025. Debut solo single from Budapest flautist Fanni Zahár.",
-   "player": "track=2480828434",
-   "release": "Catalin",
+   "year": 2025,
    "url": "https://zakhorov.bandcamp.com/track/catalin",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Catalin",
      "seconds": 296
     }
-   ],
-   "year": 2025
+   ]
   },
   {
+   "id": "jazzbois-still-blunted",
    "artist": "Jazzbois",
-   "art": "a2141480801",
+   "release": "Still Blunted",
+   "meta": "2024. Budapest trio where jam sessions meet hip-hop.",
    "color": "#ffd23f",
    "label": "Self-released",
-   "meta": "2024. Budapest trio where jam sessions meet hip-hop.",
-   "player": "album=3361646642",
-   "release": "Still Blunted",
+   "year": 2024,
    "url": "https://jazzbois.bandcamp.com/album/still-blunted",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "SHANGRI LA (feat Dom Beats)",
@@ -594,19 +585,17 @@
      "title": "BUDAPEST PULL UP (feat Dom Beats)",
      "seconds": 250
     }
-   ],
-   "year": 2024
+   ]
   },
   {
+   "id": "zeitgeist-freedom-energy-exchange-inspire-radicalise",
    "artist": "Zeitgeist Freedom Energy Exchange",
-   "art": "a2947931866",
+   "release": "INSPIRE // RADICALISE",
+   "meta": "2025. Broken beat and dub from London and Berlin, with keyboardist Szabolcs Bognár.",
    "color": "#f8b800",
    "label": "Self-released",
-   "meta": "2025. Broken beat and dub from London and Berlin, with keyboardist Szabolcs Bognár.",
-   "player": "album=483183889",
-   "release": "INSPIRE // RADICALISE",
+   "year": 2025,
    "url": "https://zeitgeistfreedomenergyexchange.bandcamp.com/album/inspire-radicalise",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Astras Theme",
@@ -680,19 +669,17 @@
      "title": "Midas Touch",
      "seconds": 276
     }
-   ],
-   "year": 2025
+   ]
   },
   {
+   "id": "sauropoda-the-overstory",
    "artist": "Sauropoda",
-   "art": "a1281805475",
+   "release": "The Overstory",
+   "meta": "2024. Second album, on Budapest label Blue Sun.",
    "color": "#4cc9f0",
    "label": "Blue Sun",
-   "meta": "2024. Second album, on Budapest label Blue Sun.",
-   "player": "album=4124888280",
-   "release": "The Overstory",
+   "year": 2024,
    "url": "https://bluesun.bandcamp.com/album/the-overstory",
-   "via": "Bandcamp",
    "heard": [
     {
      "spot": "lumen",
@@ -725,19 +712,17 @@
      "title": "The Overstory",
      "seconds": 225
     }
-   ],
-   "year": 2024
+   ]
   },
   {
+   "id": "jazzbois-live-in-montreal",
    "artist": "Jazzbois",
-   "art": "a1253518441",
+   "release": "Live in Montreal",
+   "meta": "2026. Recorded during the Montreal Jazz Festival.",
    "color": "#ffd23f",
    "label": "Self-released",
-   "meta": "2026. Recorded during the Montreal Jazz Festival.",
-   "player": "album=65497198",
-   "release": "Live in Montreal",
+   "year": 2026,
    "url": "https://jazzbois.bandcamp.com/album/live-in-montreal",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Raindance",
@@ -767,19 +752,17 @@
      "title": "Kulka (JBHQ Version)",
      "seconds": 217
     }
-   ],
-   "year": 2026
+   ]
   },
   {
+   "id": "het-hat-club-balkanouche",
    "artist": "Hét Hat Club",
-   "art": "a0344137558",
+   "release": "Balkanouche",
+   "meta": "2018. Jazz manouche meets Balkan folk.",
    "color": "#ff7a59",
    "label": "Self-released",
-   "meta": "2018. Jazz manouche meets Balkan folk.",
-   "player": "album=547285191",
-   "release": "Balkanouche",
+   "year": 2018,
    "url": "https://hethatclub.bandcamp.com/album/balkanouche",
-   "via": "Bandcamp",
    "heard": [
     {
      "spot": "golya",
@@ -829,19 +812,17 @@
      "title": "Balkanski Cocek",
      "seconds": 212
     }
-   ],
-   "year": 2018
+   ]
   },
   {
+   "id": "various-artists-the-underground-jazz-scene-in-budapest-today",
    "artist": "Various artists",
-   "art": "a0018025926",
+   "release": "The Underground Jazz Scene in Budapest Today",
+   "meta": "2023. A 12-track map of the scene, from Bujdosó Trio to Dorota and Qiyan.",
    "color": "#e6e3f6",
    "label": "Inverted Spectrum",
-   "meta": "2023. A 12-track map of the scene, from Bujdosó Trio to Dorota and Qiyan.",
-   "player": "album=1311631843",
-   "release": "The Underground Jazz Scene in Budapest Today",
+   "year": 2023,
    "url": "https://invertedspectrumrecords.bandcamp.com/album/the-underground-jazz-scene-in-budapest-today-an-adventurous-introduction",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Bujdosó Trió - Full Time Scapegoating",
@@ -891,19 +872,17 @@
      "title": "Decolonize Your Mind Society - Crazy",
      "seconds": 262
     }
-   ],
-   "year": 2023
+   ]
   },
   {
+   "id": "hakumba-the-garden",
    "artist": "Hakumba",
-   "art": "a2796476628",
+   "release": "The Garden",
+   "meta": "2026. Afrobeat and Ethiopian-style spiritual jazz, now on Blue Sun.",
    "color": "#e9a23b",
    "label": "Blue Sun",
-   "meta": "2026. Afrobeat and Ethiopian-style spiritual jazz, now on Blue Sun.",
-   "player": "album=1783978453",
-   "release": "The Garden",
+   "year": 2026,
    "url": "https://bluesun.bandcamp.com/album/the-garden",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Do I Get A Say In?",
@@ -921,19 +900,17 @@
      "title": "Hippophae",
      "seconds": 414
     }
-   ],
-   "year": 2026
+   ]
   },
   {
+   "id": "attila-gyarfas-trio-randomity",
    "artist": "Attila Gyárfás Trio",
-   "art": "a1403674712",
+   "release": "RANDOMITY",
+   "meta": "2020. Improvised jazz for guitar, double bass, drums and electronics.",
    "color": "#9b8cff",
    "label": "Self-released",
-   "meta": "2020. Improvised jazz for guitar, double bass, drums and electronics.",
-   "player": "album=3607399599",
-   "release": "RANDOMITY",
+   "year": 2020,
    "url": "https://attilagyarfas.bandcamp.com/album/randomity",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Etude No.1",
@@ -1015,19 +992,17 @@
      "title": "Improvisation No.10",
      "seconds": 255
     }
-   ],
-   "year": 2020
+   ]
   },
   {
+   "id": "adam-gollob-impressions",
    "artist": "Adam Gollob",
-   "art": "a3108680403",
+   "release": "Impressions",
+   "meta": "2025. Dreamy psych-rock solo debut from the Fingerfisher guitarist.",
    "color": "#f28482",
    "label": "Blue Sun",
-   "meta": "2025. Dreamy psych-rock solo debut from the Fingerfisher guitarist.",
-   "player": "album=484772813",
-   "release": "Impressions",
+   "year": 2025,
    "url": "https://bluesun.bandcamp.com/album/impressions",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Opening",
@@ -1065,19 +1040,17 @@
      "title": "Particles",
      "seconds": 285
     }
-   ],
-   "year": 2025
+   ]
   },
   {
+   "id": "qiyan-qiyan",
    "artist": "Qiyan",
-   "art": "a1962204017",
+   "release": "Qiyan",
+   "meta": "2020. Bassist Péter Ajtai's big band takes on old Arab-Jewish song.",
    "color": "#2ec4b6",
    "label": "Hunnia Records",
-   "meta": "2020. Bassist Péter Ajtai's big band takes on old Arab-Jewish song.",
-   "player": "album=813685254",
-   "release": "Qiyan",
+   "year": 2020,
    "url": "https://qiyan.bandcamp.com/album/qiyan",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Yedi Kulé - In:C - Kol Dodi",
@@ -1099,19 +1072,17 @@
      "title": "Una mantica de Ruda",
      "seconds": 452
     }
-   ],
-   "year": 2020
+   ]
   },
   {
+   "id": "saltedherb-safe-road-ep",
    "artist": "Saltedherb",
-   "art": "a2348426428",
+   "release": "Safe Road EP",
+   "meta": "2025. Trip-hop that opened Blue Sun's hand-stamped Orange Series.",
    "color": "#ff9f1c",
    "label": "Blue Sun",
-   "meta": "2025. Trip-hop that opened Blue Sun's hand-stamped Orange Series.",
-   "player": "album=3055077612",
-   "release": "Safe Road EP",
+   "year": 2025,
    "url": "https://bluesun.bandcamp.com/album/safe-road-ep",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Safe Road",
@@ -1125,37 +1096,33 @@
      "title": "Blue Bubbles",
      "seconds": 312
     }
-   ],
-   "year": 2025
+   ]
   },
   {
+   "id": "dorota-good",
    "artist": "Dorota",
-   "art": "a1829306955",
+   "release": "Good",
+   "meta": "2023. Experimental trio, from art funk to spoken-word punk.",
    "color": "#e5383b",
    "label": "Self-released",
-   "meta": "2023. Experimental trio, from art funk to spoken-word punk.",
-   "player": "album=1666033913",
-   "release": "Good",
+   "year": 2023,
    "url": "https://dorota.bandcamp.com/album/good",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Good",
      "seconds": 1152
     }
-   ],
-   "year": 2023
+   ]
   },
   {
+   "id": "reti-virag-peremido",
    "artist": "Réti Virág",
-   "art": "a2640759961",
+   "release": "Peremidő",
+   "meta": "2026. Ambient and new age, the first record in Blue Sun's vinyl Blue Series.",
    "color": "#5e9eff",
    "label": "Blue Sun",
-   "meta": "2026. Ambient and new age, the first record in Blue Sun's vinyl Blue Series.",
-   "player": "album=3924900622",
-   "release": "Peremidő",
+   "year": 2026,
    "url": "https://bluesun.bandcamp.com/album/peremid",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Hajnali kabócák",
@@ -1181,19 +1148,17 @@
      "title": "Holdvárók",
      "seconds": 300
     }
-   ],
-   "year": 2026
+   ]
   },
   {
+   "id": "trio-bujdoso-national-amnesia-institute",
    "artist": "Trio Bujdosó",
-   "art": "a3223173949",
+   "release": "National Amnesia Institute",
+   "meta": "2019. Avant-jazz with a surf-guitar streak and long, winding tracks.",
    "color": "#c9e265",
    "label": "Self-released",
-   "meta": "2019. Avant-jazz with a surf-guitar streak and long, winding tracks.",
-   "player": "album=3872813887",
-   "release": "National Amnesia Institute",
+   "year": 2019,
    "url": "https://triobujdoso.bandcamp.com/album/national-amnesia-institute",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "HUMAN WURLITZER VIRUS",
@@ -1227,19 +1192,17 @@
      "title": "SHOEBOX HARMONY",
      "seconds": 311
     }
-   ],
-   "year": 2019
+   ]
   },
   {
+   "id": "erol-leen-dream-wash",
    "artist": "Erol Leen",
-   "art": "a2922862851",
+   "release": "Dream Wash",
+   "meta": "2026. Balearic downtempo in the Café del Mar tradition.",
    "color": "#ffcf56",
    "label": "Blue Sun",
-   "meta": "2026. Balearic downtempo in the Café del Mar tradition.",
-   "player": "album=203429011",
-   "release": "Dream Wash",
+   "year": 2026,
    "url": "https://bluesun.bandcamp.com/album/dream-wash",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Dream Wash",
@@ -1257,44 +1220,39 @@
      "title": "Smoked Sunrise",
      "seconds": 333
     }
-   ],
-   "year": 2026
+   ]
   },
   {
+   "id": "hanussen-kozmo-d-kixtape",
    "artist": "Hanussen & Kozmo D",
-   "art": "a0406565775",
+   "release": "KIXTAPE",
+   "meta": "2024. A 48-minute sound collage by Blue Sun's two founders, built from a film score.",
    "color": "#7b8cde",
    "label": "Blue Sun",
-   "meta": "2024. A 48-minute sound collage by Blue Sun's two founders, built from a film score.",
-   "player": "album=2455233207",
-   "release": "KIXTAPE",
+   "year": 2024,
    "url": "https://bluesun.bandcamp.com/album/kixtape",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "KIXTAPE Sound Collage",
      "seconds": 2897
     }
-   ],
-   "year": 2024
+   ]
   },
   {
+   "id": "zosia-sosem-pihen",
    "artist": "Zosia",
-   "art": "a0660904903",
+   "release": "Sosem pihen",
+   "meta": "2026. Downtempo and spoken word from a Budapest-born artist now in Copenhagen.",
    "color": "#f4acb7",
    "label": "Blue Sun",
-   "meta": "2026. Downtempo and spoken word from a Budapest-born artist now in Copenhagen.",
-   "player": "track=2759272498",
-   "release": "Sosem pihen",
+   "year": 2026,
    "url": "https://bluesun.bandcamp.com/track/sosem-pihen",
-   "via": "Bandcamp",
    "tracks": [
     {
      "title": "Zosia - Sosem pihen",
      "seconds": 174
     }
-   ],
-   "year": 2026
+   ]
   }
  ],
  "spots": [

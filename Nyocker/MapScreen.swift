@@ -75,7 +75,7 @@ struct MapScreen: View {
             // A pin opens the venue page, not only the short card underneath.
             if spot.discoverPage != nil { discovering = spot }
         }
-        .sheet(item: $events) { WebPage(url: $0).ignoresSafeArea() }
+        .opensInSafari($events)
         .sheet(item: $spotEvents) { spot in
             SpotEventsSheet(spot: spot).environmentObject(eventFeed).environment(\.theme, theme)
         }

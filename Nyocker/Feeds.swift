@@ -132,7 +132,7 @@ struct EventsScreen: View {
             .padding(16)
         }
         .background(theme.bg.ignoresSafeArea())
-        .sheet(item: $reading) { WebPage(url: $0).ignoresSafeArea() }
+        .opensInSafari($reading)
     }
 
     private func card(pill: String, pillColor: Color, title: String, place: String, detail: String?,
@@ -255,7 +255,7 @@ struct AgendaRow: View {
             // The map pin's colour, so the agenda and the map read the same.
             RoundedRectangle(cornerRadius: 2).fill(spot?.category.color ?? theme.line).frame(width: 4).padding(.vertical, 14)
         }
-        .sheet(item: $reading) { WebPage(url: $0).ignoresSafeArea() }
+        .opensInSafari($reading)
     }
 
     /// The spot's Discover hero, cropped square; a category sign if the event has no spot.
@@ -350,7 +350,7 @@ struct SpotEventsSheet: View {
             }
         }
         .background(ground.ignoresSafeArea())
-        .sheet(item: $reading) { WebPage(url: $0).ignoresSafeArea() }
+        .opensInSafari($reading)
     }
 
     private var header: some View {

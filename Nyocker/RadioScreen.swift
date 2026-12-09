@@ -1,46 +1,234 @@
-import SafariServices
+import AVFoundation
+import MediaPlayer
 import SwiftUI
-import WebKit
+import UIKit
 
-/// One Bandcamp player for the whole app, so a record keeps playing on the map.
+/// Nyócker's own radio player. It streams the files artists send us directly, so nothing from
+/// another service runs inside the app. One player for the whole app keeps a record going while
+/// you walk the map, and it answers the lock screen, Control Centre and headphone buttons.
 final class RadioStation: ObservableObject {
+    /// The record in the bar: the one playing, or the one that plays when you press play.
     @Published var index = 0
-    @Published var active = false
+    @Published private(set) var track = 0
+    /// A record is loaded (playing or paused).
+    @Published private(set) var active = false
+    @Published private(set) var playing = false
+    /// The bar is open into the full player.
     @Published var expanded = false
-    /// Goes up to load the same release again from its first track.
-    @Published private(set) var take = 0
+    @Published private(set) var elapsed: Double = 0
+    @Published private(set) var duration: Double = 0
     let releases = Content.shared.radio
-
-    var now: Release { releases[index] }
 
     /// The order previous and next move through: the album list the record was played from.
     @Published private(set) var queue: [Int] = []
 
+    private let player = AVPlayer()
+    private var timeObserver: Any?
+    private var observers: [NSObjectProtocol] = []
+    private var statusObservation: NSKeyValueObservation?
+
+    init() {
+        timeObserver = player.addPeriodicTimeObserver(forInterval: CMTime(seconds: 0.5, preferredTimescale: 600),
+                                                      queue: .main) { [weak self] time in
+            guard let self else { return }
+            self.elapsed = time.seconds.isFinite ? time.seconds : 0
+            if let length = self.player.currentItem?.duration.seconds, length.isFinite, length > 0 {
+                self.duration = length
+            }
+        }
+        observers.append(NotificationCenter.default.addObserver(forName: .AVPlayerItemDidPlayToEndTime, object: nil,
+                                                                queue: .main) { [weak self] note in
+            guard let self, let item = note.object as? AVPlayerItem, item === self.player.currentItem else { return }
+            self.nextTrack()
+        })
+        observers.append(NotificationCenter.default.addObserver(forName: AVAudioSession.interruptionNotification,
+                                                                object: nil, queue: .main) { [weak self] note in
+            guard let self, self.active,
+                  let raw = note.userInfo?[AVAudioSessionInterruptionOptionKey] as? UInt,
+                  AVAudioSession.InterruptionOptions(rawValue: raw).contains(.shouldResume) else { return }
+            self.player.play()
+        })
+        statusObservation = player.observe(\.timeControlStatus, options: [.new]) { [weak self] player, _ in
+            DispatchQueue.main.async {
+                guard let self else { return }
+                self.playing = player.timeControlStatus != .paused
+                self.updateNowPlaying()
+            }
+        }
+        setUpRemoteCommands()
+    }
+
+    deinit {
+        if let timeObserver { player.removeTimeObserver(timeObserver) }
+        for observer in observers { NotificationCenter.default.removeObserver(observer) }
+    }
+
+    var now: Release { releases[min(index, releases.count - 1)] }
+    var songs: [Release.Track] { now.tracks ?? [] }
+    var nowTrack: Release.Track? { songs.indices.contains(track) ? songs[track] : nil }
+
     func show(_ index: Int) {
+        guard !active else { return }
         self.index = index
     }
 
-    /// Previous or next release. While playing, the next one starts by itself.
+    /// Previous or next record, in the order of the list it was played from.
+    /// While a record is loaded, the new one starts playing.
     func step(_ by: Int) {
         let order = queue.contains(index) ? queue : Array(releases.indices)
         guard let at = order.firstIndex(of: index) else { return }
-        index = order[(at + by + order.count) % order.count]
+        let next = order[(at + by + order.count) % order.count]
+        if active { play(next) } else { index = next }
     }
 
-    /// Back to the start of the track that's playing.
+    /// Back to the start of the song that's playing.
     func rewind() {
-        if active { take += 1 } else { play(index) }
+        if active { seek(to: 0) } else { play(index) }
     }
 
-    func play(_ index: Int, in queue: [Int]? = nil) {
+    func play(_ index: Int, in queue: [Int]? = nil, track number: Int = 0) {
+        guard releases.indices.contains(index) else { return }
         if let queue { self.queue = queue }
         self.index = index
-        active = true
+        track = number
+        load()
+        resume()
+    }
+
+    func toggle() {
+        if !active {
+            play(index)
+        } else if playing {
+            player.pause()
+        } else {
+            resume()
+        }
+    }
+
+    /// The next song; after the last one, the next record, like a radio.
+    func nextTrack() {
+        if track + 1 < songs.count {
+            track += 1
+            load()
+            resume()
+        } else {
+            step(1)
+        }
+    }
+
+    /// The start of this song, or the one before if it has only just begun.
+    func previousTrack() {
+        if elapsed > 3 || track == 0 {
+            seek(to: 0)
+        } else {
+            track -= 1
+            load()
+            resume()
+        }
+    }
+
+    func seek(to seconds: Double) {
+        elapsed = seconds
+        player.seek(to: CMTime(seconds: seconds, preferredTimescale: 600)) { [weak self] _ in
+            DispatchQueue.main.async { self?.updateNowPlaying() }
+        }
     }
 
     func stop() {
+        player.pause()
+        player.replaceCurrentItem(with: nil)
         active = false
+        playing = false
         expanded = false
+        elapsed = 0
+        duration = 0
+        MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
+        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+    }
+
+    private func load() {
+        guard let url = nowTrack?.link else { return }
+        player.replaceCurrentItem(with: AVPlayerItem(url: url))
+        elapsed = 0
+        duration = Double(nowTrack?.seconds ?? 0)
+        active = true
+        updateNowPlaying()
+    }
+
+    private func resume() {
+        let session = AVAudioSession.sharedInstance()
+        try? session.setCategory(.playback, mode: .default)
+        try? session.setActive(true)
+        player.play()
+    }
+
+    // MARK: Lock screen and Control Centre
+
+    private var artwork: (id: String, image: UIImage)?
+
+    private func setUpRemoteCommands() {
+        let center = MPRemoteCommandCenter.shared()
+        center.playCommand.addTarget { [weak self] _ in
+            guard let self, self.active else { return .noActionableNowPlayingItem }
+            self.resume()
+            return .success
+        }
+        center.pauseCommand.addTarget { [weak self] _ in
+            self?.player.pause()
+            return .success
+        }
+        center.togglePlayPauseCommand.addTarget { [weak self] _ in
+            guard let self, self.active else { return .noActionableNowPlayingItem }
+            self.toggle()
+            return .success
+        }
+        center.nextTrackCommand.addTarget { [weak self] _ in
+            guard let self, self.active else { return .noActionableNowPlayingItem }
+            self.nextTrack()
+            return .success
+        }
+        center.previousTrackCommand.addTarget { [weak self] _ in
+            guard let self, self.active else { return .noActionableNowPlayingItem }
+            self.previousTrack()
+            return .success
+        }
+        center.changePlaybackPositionCommand.addTarget { [weak self] event in
+            guard let self, let event = event as? MPChangePlaybackPositionCommandEvent else { return .commandFailed }
+            self.seek(to: event.positionTime)
+            return .success
+        }
+    }
+
+    private func updateNowPlaying() {
+        guard active, let song = nowTrack else { return }
+        var info: [String: Any] = [
+            MPMediaItemPropertyTitle: song.title,
+            MPMediaItemPropertyArtist: now.artist,
+            MPMediaItemPropertyAlbumTitle: now.release,
+            MPNowPlayingInfoPropertyElapsedPlaybackTime: elapsed,
+            MPNowPlayingInfoPropertyPlaybackRate: playing ? 1.0 : 0.0,
+        ]
+        if duration > 0 { info[MPMediaItemPropertyPlaybackDuration] = duration }
+        if let artwork, artwork.id == now.id {
+            info[MPMediaItemPropertyArtwork] = MPMediaItemArtwork(boundsSize: artwork.image.size) { _ in artwork.image }
+        } else {
+            loadArtwork(for: now)
+        }
+        MPNowPlayingInfoCenter.default().nowPlayingInfo = info
+    }
+
+    /// The artist's cover for the lock screen, fetched once per record.
+    private func loadArtwork(for release: Release) {
+        guard let url = release.coverURL else { return }
+        let id = release.id
+        URLSession.shared.dataTask(with: url) { [weak self] data, _, _ in
+            guard let data, let image = UIImage(data: data) else { return }
+            DispatchQueue.main.async {
+                guard let self, self.now.id == id else { return }
+                self.artwork = (id, image)
+                self.updateNowPlaying()
+            }
+        }.resume()
     }
 }
 
@@ -102,7 +290,7 @@ struct RadioScreen: View {
     var body: some View {
         VStack(spacing: 0) {
             if let open {
-                AlbumPage(index: open, back: { self.open = nil }, play: { station.play(open, in: albums) }, showOnMap: showOnMap)
+                AlbumPage(index: open, queue: albums, back: { self.open = nil }, showOnMap: showOnMap)
             } else {
                 header
                 ScrollView {
@@ -271,26 +459,28 @@ struct RadioScreen: View {
         .overlay(alignment: .bottom) { Rectangle().fill(theme.line.opacity(0.35)).frame(height: 0.5).padding(.leading, 16) }
     }
 
-    /// One line per label, from the label's own Bandcamp page or the record's credits.
+    /// One line per label, from the label's own page or the record's credits.
     private static let about: [String: String] = [
         "Blue Sun": "Budapest concept label for slow, atmospheric and psychedelic sounds, run by Hanussen & Kozmo D.",
         "Inverted Spectrum": "Experimental label with releases from Serbia, North Macedonia, Turkey, Georgia and Budapest.",
         "Hunnia Records": "Credited with Qiyan's 2020 album.",
-        "Self-released": "Artists who put their records out themselves, straight from their own Bandcamp pages.",
+        "Self-released": "Artists who put their records out themselves.",
     ]
 }
 
-/// One record: cover, credits, where it was heard in the district, the tracklist, play and buy.
+/// One record: cover, credits, where it was heard in the district, the songs, play.
 private struct AlbumPage: View {
     @Environment(\.theme) private var theme
+    @Environment(\.openURL) private var openURL
     @EnvironmentObject private var station: RadioStation
-    @State private var buying: URL?
     let index: Int
+    /// The album list this page was opened from; previous and next follow it.
+    let queue: [Int]
     let back: () -> Void
-    let play: () -> Void
     let showOnMap: (Spot) -> Void
 
     private var release: Release { station.releases[index] }
+    private var loaded: Bool { station.active && station.index == index }
 
     var body: some View {
         ScrollView {
@@ -302,7 +492,7 @@ private struct AlbumPage: View {
                 .buttonStyle(.plain)
 
                 HStack(alignment: .top, spacing: 14) {
-                    Cover(release: release, size: 16).frame(width: 136, height: 136).clipShape(RoundedRectangle(cornerRadius: 4))
+                    Cover(release: release).frame(width: 136, height: 136).clipShape(RoundedRectangle(cornerRadius: 4))
                     VStack(alignment: .leading, spacing: 5) {
                         Text(release.release).font(.title3.weight(.heavy)).foregroundStyle(theme.text)
                             .fixedSize(horizontal: false, vertical: true)
@@ -320,11 +510,16 @@ private struct AlbumPage: View {
                     .fixedSize(horizontal: false, vertical: true)
 
                 HStack(spacing: 10) {
-                    Button(action: play) {
-                        Label(station.active && station.index == index ? "Now playing" : "Play", systemImage: "play.fill")
+                    Button {
+                        if loaded { station.toggle() } else { station.play(index, in: queue) }
+                    } label: {
+                        Label(loaded && station.playing ? "Pause" : "Play",
+                              systemImage: loaded && station.playing ? "pause.fill" : "play.fill")
                     }
                     .buttonStyle(PrimaryButton())
-                    Button("Buy on Bandcamp") { buying = release.link }.buttonStyle(OutlineButton())
+                    if let page = release.link {
+                        Button("Artist's page") { openURL(page) }.buttonStyle(OutlineButton())
+                    }
                 }
 
                 if let heard = release.heard, !heard.isEmpty {
@@ -342,37 +537,47 @@ private struct AlbumPage: View {
                 if let tracks = release.tracks, !tracks.isEmpty {
                     VStack(spacing: 0) {
                         ForEach(Array(tracks.enumerated()), id: \.offset) { n, track in
-                            HStack(spacing: 10) {
-                                Text(String(format: "%02d", n + 1)).foregroundStyle(theme.muted)
-                                    .font(.system(size: 12, design: .monospaced))
-                                Text(track.title).font(.subheadline).foregroundStyle(theme.text).lineLimit(1)
-                                Spacer(minLength: 6)
-                                Text(String(format: "%d:%02d", track.seconds / 60, track.seconds % 60))
-                                    .font(.system(size: 12, design: .monospaced)).foregroundStyle(theme.muted)
+                            let current = loaded && station.track == n
+                            Button { station.play(index, in: queue, track: n) } label: {
+                                HStack(spacing: 10) {
+                                    if current {
+                                        Image(systemName: "waveform").font(.system(size: 12, weight: .bold))
+                                            .foregroundStyle(theme.accent).frame(width: 18)
+                                    } else {
+                                        Text(String(format: "%02d", n + 1)).foregroundStyle(theme.muted)
+                                            .font(.system(size: 12, design: .monospaced)).frame(width: 18)
+                                    }
+                                    Text(track.title).font(.subheadline.weight(current ? .bold : .regular))
+                                        .foregroundStyle(current ? theme.accent : theme.text).lineLimit(1)
+                                    Spacer(minLength: 6)
+                                    Text(String(format: "%d:%02d", track.seconds / 60, track.seconds % 60))
+                                        .font(.system(size: 12, design: .monospaced)).foregroundStyle(theme.muted)
+                                }
+                                .frame(minHeight: 44)
+                                .contentShape(Rectangle())
                             }
-                            .frame(minHeight: 38)
+                            .buttonStyle(.plain)
                             .overlay(alignment: .bottom) { Rectangle().fill(theme.line.opacity(0.35)).frame(height: 0.5) }
-                            .accessibilityElement(children: .combine)
+                            .accessibilityLabel("\(track.title), \(track.seconds / 60) minutes")
+                            .accessibilityAddTraits(current ? .isSelected : [])
                         }
                     }
                 }
 
-                Text("Cover, music and tracklist from Bandcamp. Streams and purchases support the artist.")
+                Text(release.rights ?? "Played on Nyócker with the artist's permission.")
                     .font(.footnote).foregroundStyle(theme.muted)
             }
             .padding(16)
         }
-        .sheet(item: $buying) { WebPage(url: $0).ignoresSafeArea() }
     }
 }
 
-/// A release's cover, loaded from Bandcamp. Until it arrives, or without a network, the record's own colour.
+/// A record's cover, as the artist sent it. Until it arrives, or without one, the record's own colour.
 struct Cover: View {
     let release: Release
-    var size = 9
 
     var body: some View {
-        AsyncImage(url: release.cover(size), transaction: Transaction(animation: .easeOut(duration: 0.2))) { phase in
+        AsyncImage(url: release.coverURL, transaction: Transaction(animation: .easeOut(duration: 0.2))) { phase in
             if let image = phase.image {
                 image.resizable().scaledToFill()
             } else {
@@ -384,46 +589,15 @@ struct Cover: View {
     }
 }
 
-/// Stays mounted across tabs. Collapsing it hides the player without destroying playback.
+/// Stays mounted across tabs, just above the tab bar. Opens into the full player.
 struct RadioDock: View {
     @Environment(\.theme) private var theme
     @ObservedObject var station: RadioStation
 
     var body: some View {
         VStack(spacing: 0) {
-            if station.expanded {
-                HStack {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(station.now.artist).font(.headline).foregroundStyle(.white).lineLimit(1)
-                        Text(station.now.release).font(.subheadline).foregroundStyle(.white.opacity(0.7)).lineLimit(1)
-                    }
-                    Spacer(minLength: 8)
-                    Button("Hide") { station.expanded = false }
-                        .font(.system(size: 15, weight: .bold))
-                        .foregroundStyle(Color(hex: 0xFFD23F))
-                        .frame(minWidth: 44, minHeight: 44)
-                    Button("Stop") { station.stop() }
-                        .font(.system(size: 15, weight: .bold))
-                        .foregroundStyle(.white.opacity(0.8))
-                        .frame(minWidth: 44, minHeight: 44)
-                }
-                .padding(.horizontal, 16)
-                .padding(.top, 8)
-            }
-
-            // Only while playing. Kept in the hierarchy when the bar is collapsed, so the web view is
-            // not recreated and the record keeps going.
-            if station.active {
-                BandcampEmbeddedPlayer(release: station.now, take: station.take)
-                    .frame(maxWidth: .infinity)
-                    .frame(height: station.expanded ? 460 : 1)
-                    .opacity(station.expanded ? 1 : 0.01)
-                    .accessibilityHidden(!station.expanded)
-                    .allowsHitTesting(station.expanded)
-                    .clipped()
-            }
-
-            if !station.expanded { bar }
+            if station.expanded && station.active { player }
+            bar
         }
         .background(theme.surface.ignoresSafeArea(edges: .horizontal))
         .overlay(alignment: .top) { Rectangle().fill(theme.line.opacity(0.4)).frame(height: 0.5) }
@@ -432,22 +606,60 @@ struct RadioDock: View {
     /// Height of the collapsed bar, which screens keep clear at their bottom edge.
     static let barHeight: CGFloat = 64
 
-    /// The always-on bar: what's on, then back, rewind, play or stop, and forward.
+    /// The open player: the song, where it is, and song controls.
+    private var player: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(alignment: .top) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("SONG \(station.track + 1) OF \(station.songs.count)")
+                        .font(.system(size: 10, weight: .bold, design: .monospaced)).tracking(1).foregroundStyle(theme.accent)
+                    Text(station.nowTrack?.title ?? "").font(.headline).foregroundStyle(theme.text).lineLimit(2)
+                }
+                Spacer(minLength: 8)
+                Button("Hide") { station.expanded = false }
+                    .font(.system(size: 15, weight: .bold)).foregroundStyle(theme.accent)
+                    .frame(minWidth: 44, minHeight: 44)
+                Button("Stop") { station.stop() }
+                    .font(.system(size: 15, weight: .bold)).foregroundStyle(theme.muted)
+                    .frame(minWidth: 44, minHeight: 44)
+            }
+            Slider(value: Binding(get: { min(station.elapsed, max(station.duration, 1)) },
+                                  set: { station.seek(to: $0) }),
+                   in: 0...max(station.duration, 1))
+                .tint(theme.accent)
+                .accessibilityLabel("Position in song")
+            HStack {
+                Text(Self.clock(station.elapsed))
+                Spacer()
+                Text(Self.clock(station.duration))
+            }
+            .font(.system(size: 11, design: .monospaced)).foregroundStyle(theme.muted)
+            HStack(spacing: 28) {
+                control("backward.fill", "Previous song", size: 20) { station.previousTrack() }
+                control("forward.fill", "Next song", size: 20) { station.nextTrack() }
+            }
+            .frame(maxWidth: .infinity)
+        }
+        .padding(.horizontal, 16).padding(.top, 12)
+    }
+
+    /// The always-on bar: what's on, then previous record, rewind, play or pause, and next record.
     private var bar: some View {
         HStack(spacing: 2) {
             Button {
-                if station.active { station.expanded = true } else { station.play(station.index) }
+                if station.active { station.expanded.toggle() } else { station.play(station.index) }
             } label: {
                 HStack(spacing: 10) {
                     Cover(release: station.now)
                         .frame(width: 42, height: 42)
                         .clipShape(RoundedRectangle(cornerRadius: 3))
                     VStack(alignment: .leading, spacing: 1) {
-                        Text(station.active ? "ON AIR" : "RÁDIÓ NYÓCKER")
+                        Text(station.playing ? "ON AIR" : "RÁDIÓ NYÓCKER")
                             .font(.system(size: 9, weight: .bold, design: .monospaced)).tracking(1)
-                            .foregroundStyle(station.active ? theme.accent : theme.muted)
-                        Text(station.now.artist).font(.subheadline.weight(.bold)).foregroundStyle(theme.text).lineLimit(1)
-                        Text(station.now.release).font(.caption).foregroundStyle(theme.muted).lineLimit(1)
+                            .foregroundStyle(station.playing ? theme.accent : theme.muted)
+                        Text(station.active ? (station.nowTrack?.title ?? station.now.release) : station.now.release)
+                            .font(.subheadline.weight(.bold)).foregroundStyle(theme.text).lineLimit(1)
+                        Text(station.now.artist).font(.caption).foregroundStyle(theme.muted).lineLimit(1)
                     }
                     Spacer(minLength: 0)
                 }
@@ -458,31 +670,35 @@ struct RadioDock: View {
             .accessibilityHint(station.active ? "Opens the player" : "Plays this release")
 
             control("backward.end.fill", "Previous release") { station.step(-1) }
-            control("backward.fill", "Rewind to the start") { station.rewind() }
-            Button {
-                if station.active { station.stop() } else { station.play(station.index) }
-            } label: {
-                Image(systemName: station.active ? "stop.fill" : "play.fill")
+            control("backward.fill", "Back to the start of the song") { station.rewind() }
+            Button { station.toggle() } label: {
+                Image(systemName: station.playing ? "pause.fill" : "play.fill")
                     .font(.system(size: 17, weight: .bold))
                     .foregroundStyle(Color.ink)
                     .frame(width: 44, height: 44)
                     .background(theme.fill, in: Circle())
             }
-            .accessibilityLabel(station.active ? "Stop" : "Play")
+            .accessibilityLabel(station.playing ? "Pause" : "Play")
             control("forward.end.fill", "Next release") { station.step(1) }
         }
         .padding(.leading, 12).padding(.trailing, 8)
         .frame(height: Self.barHeight)
     }
 
-    private func control(_ symbol: String, _ label: String, action: @escaping () -> Void) -> some View {
+    private func control(_ symbol: String, _ label: String, size: CGFloat = 15, action: @escaping () -> Void) -> some View {
         Button(action: action) {
             Image(systemName: symbol)
-                .font(.system(size: 15, weight: .semibold))
+                .font(.system(size: size, weight: .semibold))
                 .foregroundStyle(theme.text)
                 .frame(width: 40, height: 44)
         }
         .accessibilityLabel(label)
+    }
+
+    private static func clock(_ seconds: Double) -> String {
+        guard seconds.isFinite, seconds > 0 else { return "0:00" }
+        let whole = Int(seconds.rounded())
+        return String(format: "%d:%02d", whole / 60, whole % 60)
     }
 }
 
@@ -493,7 +709,7 @@ extension RadioDock {
 
         func body(content: Self.Content) -> some View {
             content.safeAreaInset(edge: .bottom) {
-                Color.clear.frame(height: station.expanded ? 0 : RadioDock.barHeight)
+                Color.clear.frame(height: station.releases.isEmpty ? 0 : RadioDock.barHeight)
             }
         }
     }
@@ -513,117 +729,24 @@ struct Vinyl: View {
     }
 }
 
-/// Apple's in-app Safari, so releases and articles open on their own sites.
-struct WebPage: UIViewControllerRepresentable {
-    let url: URL
-
-    func makeUIViewController(context: Context) -> SFSafariViewController {
-        let page = SFSafariViewController(url: url)
-        page.preferredBarTintColor = UIColor(red: 0.063, green: 0.055, blue: 0.149, alpha: 1)
-        page.preferredControlTintColor = UIColor(red: 1, green: 0.824, blue: 0.247, alpha: 1)
-        return page
+extension View {
+    /// Outside pages (news articles, venue sites, Facebook events) open in Safari, never inside Nyócker.
+    func opensInSafari(_ url: Binding<URL?>) -> some View {
+        background(SafariOpener(url: url))
     }
-
-    func updateUIViewController(_ page: SFSafariViewController, context: Context) {}
 }
 
+private struct SafariOpener: View {
+    @Binding var url: URL?
+    @Environment(\.openURL) private var openURL
 
-/// Bandcamp's official embedded player, loaded as its own page so Nyócker can press its play button:
-/// music starts as soon as you tap Play. Audio stays on Bandcamp; Nyócker does not copy it.
-struct BandcampEmbeddedPlayer: UIViewRepresentable {
-    let release: Release
-    /// A new take starts the current track again from the top.
-    var take = 0
-
-    func makeCoordinator() -> Coordinator { Coordinator() }
-
-    func makeUIView(context: Context) -> WKWebView {
-        let configuration = WKWebViewConfiguration()
-        configuration.allowsInlineMediaPlayback = true
-        configuration.mediaTypesRequiringUserActionForPlayback = []
-        // Keep Bandcamp cookies and storage in memory only, never on disk between sessions.
-        configuration.websiteDataStore = .nonPersistent()
-        configuration.userContentController.addUserScript(
-            WKUserScript(source: Self.watchAudio, injectionTime: .atDocumentStart, forMainFrameOnly: true))
-        let webView = WKWebView(frame: .zero, configuration: configuration)
-        webView.isOpaque = false
-        webView.backgroundColor = UIColor(red: 16/255, green: 14/255, blue: 38/255, alpha: 1)
-        webView.scrollView.backgroundColor = webView.backgroundColor
-        webView.navigationDelegate = context.coordinator
-        webView.uiDelegate = context.coordinator
-        context.coordinator.load(release, take: take, in: webView)
-        return webView
-    }
-
-    func updateUIView(_ webView: WKWebView, context: Context) {
-        let coordinator = context.coordinator
-        if coordinator.player != release.player {
-            coordinator.load(release, take: take, in: webView)
-        } else if coordinator.take != take {
-            coordinator.take = take
-            webView.evaluateJavaScript(Self.restart)
-        }
-    }
-
-    static func embedURL(_ release: Release) -> URL? {
-        guard release.player.range(of: #"^(track|album)=[0-9]+$"#, options: .regularExpression) != nil else { return nil }
-        return URL(string: "https://bandcamp.com/EmbeddedPlayer/\(release.player)/size=large/bgcol=100e26/linkcol=ffd23f/tracklist=true/transparent=true/")
-    }
-
-    /// Remembers the audio element the player starts, so Nyócker knows whether it is playing.
-    private static let watchAudio = """
-    (function(){var p=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){window.__nyAudio=this;return p.apply(this,arguments);};})();
-    """
-
-    /// Presses Bandcamp's play button once the player is ready. Stops trying as soon as audio has started,
-    /// so it never presses twice and pauses the record.
-    fileprivate static let start = """
-    (function(){var tries=0;function go(){if(window.__nyAudio)return;var b=document.getElementById('big_play_button');if(b)b.click();if(++tries<8)setTimeout(go,600);}go();})();
-    """
-
-    private static let restart = """
-    (function(){var a=window.__nyAudio;if(a){a.currentTime=0;a.play();}else{var b=document.getElementById('big_play_button');if(b)b.click();}})();
-    """
-
-    final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate {
-        var player: String?
-        var take = 0
-
-        func load(_ release: Release, take: Int, in webView: WKWebView) {
-            player = release.player
-            self.take = take
-            if let url = BandcampEmbeddedPlayer.embedURL(release) {
-                webView.load(URLRequest(url: url))
-            } else {
-                webView.loadHTMLString("""
-                <!doctype html><html><body style="background:#100e26;color:white;font:16px -apple-system;padding:24px">
-                This Bandcamp release has an invalid player identifier.
-                </body></html>
-                """, baseURL: nil)
+    var body: some View {
+        Color.clear
+            .onChange(of: url) { link in
+                guard let link else { return }
+                openURL(link)
+                url = nil
             }
-        }
-
-        func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
-            webView.evaluateJavaScript(BandcampEmbeddedPlayer.start)
-        }
-
-        /// The player page itself stays here; its links (buy, artist, share) open in Safari.
-        func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction,
-                     decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
-            guard let url = action.request.url else { return decisionHandler(.cancel) }
-            let isPlayer = url.host == "bandcamp.com" && url.path.hasPrefix("/EmbeddedPlayer/")
-            if action.targetFrame?.isMainFrame == false || isPlayer || url.scheme == "about" {
-                decisionHandler(.allow)
-            } else {
-                if url.scheme == "https" { UIApplication.shared.open(url) }
-                decisionHandler(.cancel)
-            }
-        }
-
-        func webView(_ webView: WKWebView, createWebViewWith configuration: WKWebViewConfiguration,
-                     for action: WKNavigationAction, windowFeatures: WKWindowFeatures) -> WKWebView? {
-            if let url = action.request.url, url.scheme == "https" { UIApplication.shared.open(url) }
-            return nil
-        }
+            .accessibilityHidden(true)
     }
 }

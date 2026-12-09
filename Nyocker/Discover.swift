@@ -182,7 +182,7 @@ struct DiscoverScreen: View {
             .accessibilityLabel("Close")
             .padding(.trailing, 10).padding(.top, 10)
         }
-        .sheet(item: $reading) { WebPage(url: $0).ignoresSafeArea() }
+        .opensInSafari($reading)
         .sheet(isPresented: $listing) {
             SpotEventsSheet(spot: spot).environmentObject(eventFeed).environment(\.theme, theme)
         }

@@ -1,16 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-09T20:59:08Z",
+ "updated": "2026-12-10T09:38:44Z",
  "items": [
-  {
-   "id": "c5532bb14206",
-   "title": "Karaoke",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-09T20:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge",
-   "note": "Gyertek pajtások daloljatok!"
-  },
   {
    "id": "94e5e2bea627",
    "title": "Texas Blues",

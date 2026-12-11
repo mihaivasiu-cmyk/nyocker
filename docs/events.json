@@ -1,24 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T05:53:25Z",
+ "updated": "2026-12-11T23:31:43Z",
  "items": [
-  {
-   "id": "dbe8cc74dd16",
-   "title": "Dj spacecowboy",
-   "venue": "Kék Ló",
-   "start": "2026-12-11T00:00+01:00",
-   "source": "sheet:Kék Ló",
-   "link": "https://fb.me/e/bAaWlmaEN"
-  },
-  {
-   "id": "34a0499066ca",
-   "title": "Adventi gyimesi táncház",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-11T20:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge",
-   "note": "Adventi hangulatú énekes-hangszeres Gyimesi muzsika, Korsós Kingával, Nyíri Lacival, Martus Évivel, Wimmer Zórával. Táncot tanít: Molnár Balázs Vendég muzsikus: Kerényi Róbert ‼️ Hangszerek:…"
-  },
   {
    "id": "003b1077bd24",
    "title": "Freetek buli zsoter szabolcs",
@@ -118,6 +101,20 @@
    "title": "Extravagant tropical carnival",
    "venue": "Kék Ló",
    "start": "2026-12-23T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "97cb3fc0baad",
+   "title": "Zenit-TQ",
+   "venue": "Kék Ló",
+   "start": "2026-12-26T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "07f69bf7eb8a",
+   "title": "Filmklub",
+   "venue": "Kék Ló",
+   "start": "2026-12-28T19:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

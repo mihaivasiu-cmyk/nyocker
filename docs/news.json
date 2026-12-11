@@ -1,7 +1,21 @@
 {
  "version": 1,
- "updated": "2026-12-10T09:38:42Z",
+ "updated": "2026-12-11T05:53:21Z",
  "items": [
+  {
+   "id": "ea78cf941252",
+   "title": "Megegyezhet Józsefváros a beruházási minisztériummal a Pázmány Campus ügyében",
+   "source": "Telex",
+   "url": "https://telex.hu/belfold/2026/12/10/budapest-viii-kerulet-jozsefvaros-pazmany-campus-kozigazgatasi-per-megegyezes",
+   "date": "2026-12-10T12:03:45Z"
+  },
+  {
+   "id": "2cf250586404",
+   "title": "Milyen legyen Józsefváros a fiatalok szerint?",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/milyen-legyen-jozsefvaros-a-fiatalok-szerint/",
+   "date": "2026-12-10T10:10:00Z"
+  },
   {
    "id": "5cba92640177",
    "title": "Négyen kapták meg az „Év Rendőre” elismerést 2026-ban",
@@ -419,20 +433,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/allatos-kulcstarto-es-hajdisz-keszites/",
    "date": "2026-11-20T09:33:52Z"
-  },
-  {
-   "id": "1b2b851ecd39",
-   "title": "Gyermekjogok Világnapja Józsefvárosban – a gyerekeké a főszerep!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/gyermekjogok-vilagnapja-jozsefvarosban-a-gyerekeke-a-foszerep/",
-   "date": "2026-11-20T08:54:00Z"
-  },
-  {
-   "id": "56712324902e",
-   "title": "Temporary changes to normal opening hours at certain departments of the Municipality of Józsefváros",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/temporary-changes-to-normal-opening-hours-at-certain-departments-of-the-municipality-of-jozsefvaros/",
-   "date": "2026-11-19T13:49:50Z"
   }
  ]
 }

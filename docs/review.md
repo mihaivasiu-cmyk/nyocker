@@ -3,6 +3,11 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Félbemaradt Pázmány Campus: így vághatják át a gordiuszi csomót — Infostart (2026-12-10) <https://infostart.hu/belfold/2026/12/10/felbemaradt-pazmany-campus-igy-vaghatjak-at-a-gordiuszi-csomot> `11f34fa53cfd`
+- [ ] Hatályon kívül helyezhetik a Pázmány Campus építési engedélyét — kontroll.hu (2026-12-10) <https://kontroll.hu/cikk/belfold/2026/12/10/hatalyon-kivuel-helyezhetik-a-pazmany-campus-epitesi-engedelyet> `632325a5d551`
+- [ ] Kiderült, hogy áll a Pázmány Campus építésének ügye a Lázár János minisztériuma ellen indított per után — hirnavigator.hu (2026-12-10) <https://hirnavigator.hu/hir/11128958-kiderult-hogy-all-a-pazmany-campus-epitesenek-ugye-a-lazar-janos-miniszteriuma-ellen-inditott-per-utan> `c29ac3660263`
+- [ ] Egy online rádió közösségi hálót sző – A Pók Büfében, a Lahmacun Radio bázisán jártunk — We Love Budapest (2026-12-10) <https://welovebudapest.com/cikk/2026/12/10/pok-bufe-lahmacun-radio-kavezo-kozossegi-ter-jozsefvaros/> `115d75833aff`
+- [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — Hírstart (2026-12-10) <https://www.hirstart.hu/hk/20261210_leket_kapott_sullyedoben_lazar_janos_nagy_ingatlanbiznisze> `881d5416036f`
 - [ ] Ezért tesznek alufóliát a WiFi router tetejére: Mire jó ez az egész, és működik-e egyáltalán? — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125919-ezert-tesznek-alufoliat-a-wifi-router-tetejere-mire-jo-ez-az-egesz-es-mukodik-e-egyaltalan> `4bf5903b016f`
 - [ ] Nikitscher Tamás neve is felmerülhetett az Újpestnél, de több tényező közbeszólhat — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125841-nikitscher-tamas-neve-is-felmerulhetett-az-ujpestnel-de-tobb-tenyezo-kozbeszolhat> `51791aa59286`
 - [ ] Józsefváros polgármestere: a rendőrség azonosította a villamoson támadó férfit — novekedes.hu (2026-12-09) <https://novekedes.hu/hirek/jozsefvaros-polgarmestere-a-rendorseg-azonositotta-a-4-6-os-villamoson-tobbeket-megtamado-ferfit> `46560b453bc2`
@@ -10,6 +15,7 @@ Untouched stories disappear after 14 days.
 - [ ] Csütörtökön ülésezik a tartományi képviselőház — Hírstart (2026-12-09) <https://www.hirstart.hu/hk/20261209_csutortokon_ulesezik_a_tartomanyi_kepviselohaz> `7e154a27fdc9`
 - [ ] Mit remélt az Orbán-kormány a csádi missziótól? Nonszensznek nevezte Gyarmati István a döntést — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125863-mit-remelt-az-orban-kormany-a-csadi-missziotol-nonszensznek-nevezte-gyarmati-istvan-a-dontest> `c71523f36959`
 - [ ] Elfogatóparancsot adtak ki a 4–6-oson félmeztelenül randalírozó férfi ellen, szemtanúkat keres a rendőrség — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125724-elfogatoparancsot-adtak-ki-a-46-oson-felmeztelenul-randalirozo-ferfi-ellen-szemtanukat-keres-a-rendorseg> `12f8f90eda4c`
+- [ ] Az emberi intelligencia ára a nullához közelít, miközben az MI elszabadítja a deflációt — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125571-az-emberi-intelligencia-ara-a-nullahoz-kozelit-mikozben-az-mi-elszabaditja-a-deflaciot> `d981ee19ab02`
 - [ ] Megúszhatja a fűtési büntetőszorzót két váci társasház, haladékot kaphatnak a távfűtéses lakók — budapestkornyeke.hu (2026-12-08) <https://budapestkornyeke.hu/meguszhatja-a-futesi-buntetoszorzot-ket-vaci-tarsashaz-haladekot-kaphatnak-a-tavfuteses-lakok/> `2232d5145f09`
 - [ ] Téli sportok Budapesten: korcsolya, hó, bringa és termálfürdők idén télen — budappest.hu (2026-12-08) <https://budappest.hu/teli-sportok-budapesten-korcsolya-ho-bringa-es-termalfurdok-iden-telen/> `6b6c7feb2253`
 - [ ] Egyre több budapesti kerület szigorít a rövid távú lakáskiadáson, a Várban 2028-tól teljes tilalom jön — budapestkornyeke.hu (2026-12-08) <https://budapestkornyeke.hu/egyre-tobb-budapesti-kerulet-szigorit-a-rovid-tavu-lakaskiadason-a-varban-2028-tol-teljes-tilalom-jon/> `ed6c89ecd487`
@@ -38,20 +44,5 @@ Untouched stories disappear after 14 days.
 - [ ] Jelentős trolibuszfejlesztéssel léphet előre Kőbánya és Józsefváros — magyarepitok.hu (2026-11-27) <https://magyarepitok.hu/kotott-palya/2026/11/jelentos-trolibuszfejlesztessel-lephet-elore-kobanya-es-jozsefvaros> `2fcce53f38b9`
 - [ ] Döntött a Corvin Plaza, hajléktalanok helyett csak a "megbízhatónak tűnő" embereket engedik be éjszakára — Hírstart (2026-11-27) <https://www.hirstart.hu/hk/20261127_ejszakara_lezarjak_a_corvin_plaza_passzazsat_de_a_megbizhatonak_tuno_embereket_atengedik> `bc88bd7556c1`
 - [ ] Aki csönget, átmehet: zárás után is átengedik az embereket a Corvin Plazán — Blikk (2026-11-27) <https://www.blikk.hu/aktualis/belfold/corvin-plaza-passzazsat-ejszakara-lezarjak-de-atengedik-az-embereket/h33vmv6> `9ae8f619f03d`
-- [ ] Airbnb hírek — Hírstart (2026-11-26) <https://www.hirstart.hu/fk/airbnb> `76454eebb584`
-- [ ] Módosulnak a helyi adók Józsefvárosban 2027-től — tht.hu (2026-11-26) <https://www.tht.hu/hirek/modosulnak-a-helyi-adok-jozsefvarosban-2027-tol/3330> `0a1283087481`
-- [ ] Eldőlt: korlátozzák az Airbnb-zést Józsefvárosban – íme a részletek — Infostart (2026-11-26) <https://infostart.hu/belfold/2026/11/26/eldolt-korlatozzak-az-airbnb-zest-jozsefvarosban-ime-a-reszletek> `7e6c125c9c22`
-- [ ] Vége a korlátlan airbnb-zésnek Józsefvárosban, 2027-től szigorú szabályok lépnek életbe — Index (2026-11-26) <https://index.hu/belfold/2026/11/26/jozsefvaros-viii-kerulet-piko-andras-airbnb-szabalyozas/> `6167e78cdbf4`
-- [ ] Újabb budapesti kerület döntött arról, hogy mi lesz az Airbnb-szállásokkal — privatbankar.hu (2026-11-26) <https://privatbankar.hu/cikkek/ingatlan/ujabb-budapesti-kerulet-dontott-arrol-hogy-mi-lesz-az-airbnb-szallasokkal.html> `1068f90118f2`
-- [ ] Eldőlt a józsefvárosi Airbnb-lakások sorsa — mfor.hu (2026-11-26) <https://mfor.hu/cikkek/ingatlan/eldolt-a-jozsefvarosi-airbnb-lakasok-sorsa.html> `77eeef220422`
-- [ ] Ingyenes korcsolyapályák Budapesten: itt csúszkálhatsz belépő nélkül idén télen — femina.hu (2026-11-26) <https://femina.hu/terasz/ingyenes-korcsolyapalyak-budapesten/> `85c1a4a60561`
-- [ ] Józsefvárosban megszületett a döntés az Airbnb-lakásokról — economx.hu (2026-11-26) <https://www.economx.hu/belfold/2026/11/26/jozsefvaros-airbnb-korlatozas-tilalom-engedely-rovid-tavu-kiadas/> `298796c3a12e`
-- [ ] Upor László az SZFE-ről: Akik rengeteget veszítettek, azoknak igenis jár, hogy elhangozzék, kiálltatok valamiért, amiért ki kell állni — 444 (2026-11-26) <https://444.hu/2026/11?before=WyIyMDI2LTExLTI2IDEwOjQyOjUyIl0%3D> `cfb614c7b707`
-- [ ] Börtönbe megy az ápoló, aki 20-25 ezer forintért árulta a hamis védettségi igazolványokat — hirnavigator.hu (2026-11-26) <https://hirnavigator.hu/hir/11071803-bortonbe-megy-az-apolo-aki-20-25-ezer-forintert-arulta-a-hamis-vedettsegi-igazolvanyokat> `18c69bf17bcd`
-- [ ] Új séfduóval és fogásokkal frissült az Arquitecto Pitpit, de a spanyol életérzés marad — We Love Budapest (2026-11-26) <https://welovebudapest.com/cikk/2026/11/26/arquitecto-pitpit-tapasbar-uj-sef-szegho-marton-boros-andras-uj-etlap/> `4b6d6bbba03b`
-- [ ] Több mint három hónap után ideiglenesen megnyílt a hajóút a Dunán Paksnál — hirnavigator.hu (2026-11-26) <https://hirnavigator.hu/hir/11075060-tobb-mint-harom-honap-utan-ideiglenesen-megnyilt-a-hajout-a-dunan-paksnal> `a734e68b51e5`
-- [ ] Újabb kerületben szavazták meg az Airbnb-korlátozást — piacesprofit.hu (2026-11-26) <https://piacesprofit.hu/cikkek/gazdasag/ujabb-keruletben-szavaztak-meg-az-airbnb-korlatozast.html> `ed9d091f346e`
-- [ ] A független színházak is kifogásolják a Tisza-kormány támogatási rendszerének átláthatatlanságát — hirnavigator.hu (2026-11-26) <https://hirnavigator.hu/hir/11071334-a-fuggetlen-szinhazak-is-kifogasoljak-a-tisza-kormany-tamogatasi-rendszerenek-atlathatatlansagat> `4f9daa852e0c`
-- [ ] Upor László az SZFE-ről: Akik rengeteget veszítettek, azoknak igenis jár, hogy elhangozzék, kiálltatok valamiért, amiért ki kell állni — 444 (2026-11-26) <https://444.hu/2026/11?after=WyIyMDI2LTExLTI2IDE0OjMxOjU1Il0%3D> `580713e517ab`
 
 <!-- rejected:  -->

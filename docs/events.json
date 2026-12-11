@@ -1,16 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T09:38:44Z",
+ "updated": "2026-12-11T05:53:25Z",
  "items": [
-  {
-   "id": "94e5e2bea627",
-   "title": "Texas Blues",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-10T20:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge",
-   "note": "Amikor először jöttek a Zsírba játszani megkérdeztük a srácokat milyen zenét játszanak. A válasz az volt, hogy ez ilyen Texas Blues. Nem tudom, hogy volt e lent igazi texaszi arc, hogy validálja…"
-  },
   {
    "id": "dbe8cc74dd16",
    "title": "Dj spacecowboy",
@@ -68,7 +59,8 @@
    "title": "Tuzko sali vertesi feri nandi klausz mate jam",
    "venue": "Kék Ló",
    "start": "2026-12-17T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://www.facebook.com/share/1CWebehi43/?mibextid=wwXIfr"
   },
   {
    "id": "5f9e9114fccb",

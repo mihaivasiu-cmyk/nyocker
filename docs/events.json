@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T05:57:52Z",
+ "updated": "2026-12-13T21:37:33Z",
  "items": [
   {
    "id": "b62a65217ac5",
@@ -84,13 +84,21 @@
    "title": "Extravagant tropical carnival",
    "venue": "Kék Ló",
    "start": "2026-12-23T00:00+01:00",
-   "source": "sheet:Kék Ló"
+   "source": "sheet:Kék Ló",
+   "link": "https://www.facebook.com/share/19RFnMxJnv/?mibextid=wwXIfr"
   },
   {
    "id": "97cb3fc0baad",
    "title": "Zenit-TQ",
    "venue": "Kék Ló",
    "start": "2026-12-26T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "0fe9d6388e35",
+   "title": "Marg spanjai djznek",
+   "venue": "Kék Ló",
+   "start": "2026-12-27T00:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

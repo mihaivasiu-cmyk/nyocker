@@ -42,6 +42,5 @@ Untouched stories disappear after 14 days.
 - [ ] Verekedések, drog, prostitúció és alkohol: a közbiztonság romlását a belvárosi trafikok érzik meg a legjobban – így is a bevételeiket féltik a dohányboltosok — Világgazdaság (2026-11-30) <https://www.vg.hu/kereskedelem/2026/12/trafik-dohanybolt-nyitvatartas-buncselekmenyek> `12614bbedc65`
 - [ ] Antoni Rita: „Giséle Pelicot egy hős, és igenis érdemes őt meghallgatni” — glamour.hu (2026-11-30) <https://www.glamour.hu/eletmod/antoni-rita-gisele-pelicot-magyarorszagi-latogatas/7m6khzz> `88885ca6691f`
 - [ ] Hanuka 2026 / 5787 – ünnepi programkavalkád — mazsihisz.hu (2026-11-29) <https://mazsihisz.hu/hanuka-2026-5787-unnepi-programkavalkad/> `8648a3068c64`
-- [ ] Hűtés, szellőzés, szabályozás – mitől működik jól egy épület gépészete? — magyarepitok.hu (2026-11-28) <https://magyarepitok.hu/aktualis/2026/11/hutes-szellozes-szabalyozas-mitol-mukodik-jol-egy-epulet-gepeszete> `5ea1365e1e6a`
 
 <!-- rejected:  -->

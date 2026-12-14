@@ -1,7 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-11T23:31:39Z",
+ "updated": "2026-12-14T14:06:12Z",
  "items": [
+  {
+   "id": "a5cec67b8ad1",
+   "title": "Elkészült a Józsefvárosi Lelki Egészség Térkép",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/elkeszult-a-jozsefvarosi-lelki-egeszseg-terkep/",
+   "date": "2026-12-14T13:41:03Z"
+  },
   {
    "id": "909260ce1836",
    "title": "Frissítés! 2026. december 11-én pénteken 9 órától zárva a JEK",
@@ -426,13 +433,6 @@
    "source": "Józsefváros Újság",
    "url": "https://jozsefvarosujsag.hu/a-varosi-eso-nyomaban/",
    "date": "2026-11-22T16:00:00Z"
-  },
-  {
-   "id": "fb1ff8f1f73b",
-   "title": "Tízmillió forintot fordít Józsefváros a szerhasználókat segítő programokra",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/tizmillio-forintot-fordit-jozsefvaros-a-szerhasznalokat-segito-programokra/",
-   "date": "2026-11-21T05:55:00Z"
   }
  ]
 }

@@ -3,7 +3,11 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Krasznahorkai Emma: Itt az ideje létrehozni a működő drogellenes stratégiát, mielőtt még nagy baj lesz — Index (2026-12-14) <https://index.hu/velemeny/2026/12/14/krasznahorkai-emma-kabitoszer-drogproblema-szocialis-valsag-jozsefvaros-piko-andras/> `d58f26fdc82f`
+- [ ] Fontos bejelentést tett a Lidl: megváltozik az üzletek nyitvatartása karácsony előtt — mindmegette.hu (2026-12-14) <https://www.mindmegette.hu/erdekessegek/lidl-unnepi-nyitvatartas-karacsony-2026> `e6980e7b6f45`
+- [ ] A Ptk. szerinti működésre térhet át egy józsefvárosi társasház — tht.hu (2026-12-13) <https://www.tht.hu/hirek/a-ptk-szerinti-mukodesre-terhet-at-egy-jozsefvarosi-tarsashaz/3425> `caa05b71ac97`
 - [ ] Már csak kincsvadászok járnak az Ecserire – megnéztük, mi van most Budapest legendás bolhapiacával — hirnavigator.hu (2026-12-12) <https://hirnavigator.hu/hir/11136089-mar-csak-kincsvadaszok-jarnak-az-ecserire-megneztuk-mi-van-most-budapest-legendas-bolhapiacaval> `a2208ca6f43e`
+- [ ] Vándorló mobilvécével hadakoznak a józsefvárosiak — Origo (2026-12-12) <https://www.origo.hu/itthon/2026/12/mobilvece-jozsefvaros-tiltakozas> `94e79da893a8`
 - [ ] Félbemaradt Pázmány Campus: így vághatják át a gordiuszi csomót — Infostart (2026-12-10) <https://infostart.hu/belfold/2026/12/10/felbemaradt-pazmany-campus-igy-vaghatjak-at-a-gordiuszi-csomot> `11f34fa53cfd`
 - [ ] Hatályon kívül helyezhetik a Pázmány Campus építési engedélyét — kontroll.hu (2026-12-10) <https://kontroll.hu/cikk/belfold/2026/12/10/hatalyon-kivuel-helyezhetik-a-pazmany-campus-epitesi-engedelyet> `632325a5d551`
 - [ ] Kiderült, hogy áll a Pázmány Campus építésének ügye a Lázár János minisztériuma ellen indított per után — hirnavigator.hu (2026-12-10) <https://hirnavigator.hu/hir/11128958-kiderult-hogy-all-a-pazmany-campus-epitesenek-ugye-a-lazar-janos-miniszteriuma-ellen-inditott-per-utan> `c29ac3660263`
@@ -18,6 +22,7 @@ Untouched stories disappear after 14 days.
 - [ ] Mit remélt az Orbán-kormány a csádi missziótól? Nonszensznek nevezte Gyarmati István a döntést — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125863-mit-remelt-az-orban-kormany-a-csadi-missziotol-nonszensznek-nevezte-gyarmati-istvan-a-dontest> `c71523f36959`
 - [ ] Elfogatóparancsot adtak ki a 4–6-oson félmeztelenül randalírozó férfi ellen, szemtanúkat keres a rendőrség — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125724-elfogatoparancsot-adtak-ki-a-46-oson-felmeztelenul-randalirozo-ferfi-ellen-szemtanukat-keres-a-rendorseg> `12f8f90eda4c`
 - [ ] Az emberi intelligencia ára a nullához közelít, miközben az MI elszabadítja a deflációt — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125571-az-emberi-intelligencia-ara-a-nullahoz-kozelit-mikozben-az-mi-elszabaditja-a-deflaciot> `d981ee19ab02`
+- [ ] Változik az energiaszámlák kifizetéséhez nyújtott támogatás összege — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125573-valtozik-az-energiaszamlak-kifizetesehez-nyujtott-tamogatas-osszege> `c91ebd04a2da`
 - [ ] Megúszhatja a fűtési büntetőszorzót két váci társasház, haladékot kaphatnak a távfűtéses lakók — budapestkornyeke.hu (2026-12-08) <https://budapestkornyeke.hu/meguszhatja-a-futesi-buntetoszorzot-ket-vaci-tarsashaz-haladekot-kaphatnak-a-tavfuteses-lakok/> `2232d5145f09`
 - [ ] Téli sportok Budapesten: korcsolya, hó, bringa és termálfürdők idén télen — budappest.hu (2026-12-08) <https://budappest.hu/teli-sportok-budapesten-korcsolya-ho-bringa-es-termalfurdok-iden-telen/> `6b6c7feb2253`
 - [ ] Egyre több budapesti kerület szigorít a rövid távú lakáskiadáson, a Várban 2028-tól teljes tilalom jön — budapestkornyeke.hu (2026-12-08) <https://budapestkornyeke.hu/egyre-tobb-budapesti-kerulet-szigorit-a-rovid-tavu-lakaskiadason-a-varban-2028-tol-teljes-tilalom-jon/> `ed6c89ecd487`
@@ -41,6 +46,5 @@ Untouched stories disappear after 14 days.
 - [ ] Megszűnik az Airbnb Budapesten? – Kiderült, mi várhat az albérletpiacra — Világgazdaság (2026-12-02) <https://www.vg.hu/ingatlan/2026/12/airbnb-budapest-alberletpiac> `9a0cba04b38a`
 - [ ] Verekedések, drog, prostitúció és alkohol: a közbiztonság romlását a belvárosi trafikok érzik meg a legjobban – így is a bevételeiket féltik a dohányboltosok — Világgazdaság (2026-11-30) <https://www.vg.hu/kereskedelem/2026/12/trafik-dohanybolt-nyitvatartas-buncselekmenyek> `12614bbedc65`
 - [ ] Antoni Rita: „Giséle Pelicot egy hős, és igenis érdemes őt meghallgatni” — glamour.hu (2026-11-30) <https://www.glamour.hu/eletmod/antoni-rita-gisele-pelicot-magyarorszagi-latogatas/7m6khzz> `88885ca6691f`
-- [ ] Hanuka 2026 / 5787 – ünnepi programkavalkád — mazsihisz.hu (2026-11-29) <https://mazsihisz.hu/hanuka-2026-5787-unnepi-programkavalkad/> `8648a3068c64`
 
 <!-- rejected:  -->

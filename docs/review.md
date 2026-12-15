@@ -5,6 +5,8 @@ Untouched stories disappear after 14 days.
 
 - [ ] Krasznahorkai Emma: Itt az ideje létrehozni a működő drogellenes stratégiát, mielőtt még nagy baj lesz — Index (2026-12-14) <https://index.hu/velemeny/2026/12/14/krasznahorkai-emma-kabitoszer-drogproblema-szocialis-valsag-jozsefvaros-piko-andras/> `d58f26fdc82f`
 - [ ] Fontos bejelentést tett a Lidl: megváltozik az üzletek nyitvatartása karácsony előtt — mindmegette.hu (2026-12-14) <https://www.mindmegette.hu/erdekessegek/lidl-unnepi-nyitvatartas-karacsony-2026> `e6980e7b6f45`
+- [ ] „Boldog karácsonyt?” – csoportos leépítés jöhet a józsefvárosi önkormányzati cégnél — Index (2026-12-14) <https://index.hu/belfold/2026/12/14/leepites-letszamleepites-jozsefvaros-viii-kerulet-piko-andras-tiltakozas-szocialis-dolgozok/> `1f9cc3ebe050`
+- [ ] Váratlan hidegzuhany karácsony előtt: azonnal elküld 400 dolgozót a Spotify, és jövőre folytatódik a leépítés — hirnavigator.hu (2026-12-13) <https://hirnavigator.hu/hir/11141265-varatlan-hidegzuhany-karacsony-elott-azonnal-elkuld-400-dolgozot-a-spotify-es-jovore-folytatodik-a-leepites> `8bb89502b926`
 - [ ] A Ptk. szerinti működésre térhet át egy józsefvárosi társasház — tht.hu (2026-12-13) <https://www.tht.hu/hirek/a-ptk-szerinti-mukodesre-terhet-at-egy-jozsefvarosi-tarsashaz/3425> `caa05b71ac97`
 - [ ] Már csak kincsvadászok járnak az Ecserire – megnéztük, mi van most Budapest legendás bolhapiacával — hirnavigator.hu (2026-12-12) <https://hirnavigator.hu/hir/11136089-mar-csak-kincsvadaszok-jarnak-az-ecserire-megneztuk-mi-van-most-budapest-legendas-bolhapiacaval> `a2208ca6f43e`
 - [ ] Vándorló mobilvécével hadakoznak a józsefvárosiak — Origo (2026-12-12) <https://www.origo.hu/itthon/2026/12/mobilvece-jozsefvaros-tiltakozas> `94e79da893a8`
@@ -14,6 +16,7 @@ Untouched stories disappear after 14 days.
 - [ ] Egy online rádió közösségi hálót sző – A Pók Büfében, a Lahmacun Radio bázisán jártunk — We Love Budapest (2026-12-10) <https://welovebudapest.com/cikk/2026/12/10/pok-bufe-lahmacun-radio-kavezo-kozossegi-ter-jozsefvaros/> `115d75833aff`
 - [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — Hírstart (2026-12-10) <https://www.hirstart.hu/hk/20261210_leket_kapott_sullyedoben_lazar_janos_nagy_ingatlanbiznisze> `881d5416036f`
 - [ ] Egyezség születhet a Pázmány Campus ügyében indult perben — Index (2026-12-10) <https://index.hu/belfold/2026/12/10/budapest-viii-kerulet-pazmany-peter-katolikus-egyetem-campus/> `f6a8c75653e6`
+- [ ] Etikai eljárást indított a DK Varju László pártelnök ellen — kontroll.hu (2026-12-10) <https://kontroll.hu/cikk/belfold/2026/12/10/etikai-eljarast-inditott-a-dk-varju-laszlo-partelnoek-ellen> `1dc68c9f44e9`
 - [ ] Ezért tesznek alufóliát a WiFi router tetejére: Mire jó ez az egész, és működik-e egyáltalán? — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125919-ezert-tesznek-alufoliat-a-wifi-router-tetejere-mire-jo-ez-az-egesz-es-mukodik-e-egyaltalan> `4bf5903b016f`
 - [ ] Nikitscher Tamás neve is felmerülhetett az Újpestnél, de több tényező közbeszólhat — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125841-nikitscher-tamas-neve-is-felmerulhetett-az-ujpestnel-de-tobb-tenyezo-kozbeszolhat> `51791aa59286`
 - [ ] Józsefváros polgármestere: a rendőrség azonosította a villamoson támadó férfit — novekedes.hu (2026-12-09) <https://novekedes.hu/hirek/jozsefvaros-polgarmestere-a-rendorseg-azonositotta-a-4-6-os-villamoson-tobbeket-megtamado-ferfit> `46560b453bc2`
@@ -44,7 +47,5 @@ Untouched stories disappear after 14 days.
 - [ ] „Vödörrel öntik az emberi ürüléket az udvarra” – A kibírhatatlan szomszéd megkeseríti a többiek életét Erzsébetvárosban – A Niedermüller Péter vezette ... — budapestkornyeke.hu (2026-12-02) <https://budapestkornyeke.hu/vodorrel-ontik-az-emberi-uruleket-az-udvarra-a-kibirhatatlan-szomszed-megkeseriti-a-tobbiek-eletet-erzsebetvarosban-a-niedermuller-peter-vezette-onkormanyzat-nem-foglalkozik-erdemben-a-panaszo/> `950a7a29bf51`
 - [ ] Száműznék a drogfogyasztáshoz használt üvegpipákat a trafikokból — Index (2026-12-02) <https://index.hu/belfold/2026/12/02/uvegpipa-jozsefvaros-dohanybolt-trafik/> `4e86a0529dfe`
 - [ ] Megszűnik az Airbnb Budapesten? – Kiderült, mi várhat az albérletpiacra — Világgazdaság (2026-12-02) <https://www.vg.hu/ingatlan/2026/12/airbnb-budapest-alberletpiac> `9a0cba04b38a`
-- [ ] Verekedések, drog, prostitúció és alkohol: a közbiztonság romlását a belvárosi trafikok érzik meg a legjobban – így is a bevételeiket féltik a dohányboltosok — Világgazdaság (2026-11-30) <https://www.vg.hu/kereskedelem/2026/12/trafik-dohanybolt-nyitvatartas-buncselekmenyek> `12614bbedc65`
-- [ ] Antoni Rita: „Giséle Pelicot egy hős, és igenis érdemes őt meghallgatni” — glamour.hu (2026-11-30) <https://www.glamour.hu/eletmod/antoni-rita-gisele-pelicot-magyarorszagi-latogatas/7m6khzz> `88885ca6691f`
 
 <!-- rejected:  -->

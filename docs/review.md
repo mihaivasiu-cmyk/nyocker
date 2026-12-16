@@ -3,6 +3,19 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Milliárdos megszorítás jön Józsefvárosban – több mint száz dolgozó kerülhet utcára — novekedes.hu (2026-12-16) <https://novekedes.hu/hirek/milliardos-megszoritas-jon-jozsefvarosban-tobb-mint-szaz-dolgozo-kerulhet-utcara> `312a88f5a111`
+- [ ] Fidesz: Magyar Péter lemondott Magyarország szuverenitásáról — hirnavigator.hu (2026-12-16) <https://hirnavigator.hu/hir/11153165-fidesz-magyar-peter-lemondott-magyarorszag-szuverenitasarol> `8e768dab81af`
+- [ ] Leépítések lesznek a józsefvárosi önkormányzati cégeknél — Index (2026-12-16) <https://index.hu/belfold/2026/12/16/jozsefvarosi-onkormanyzat-letszamleepites-piko-andras/> `08acefc12163`
+- [ ] Hazaárulózás és salakanyagozás miatt is fellépett most a Médiatanács — Magyar Hang (2026-12-16) <https://hang.hu/belfold/hazaarulozas-es-salakanyagozas-miatt-is-fellepett-most-a-mediatanacs-194693> `90c05c5e0477`
+- [ ] Beütött a megszorítás: csak Józsefváros több embert rúg ki, mint a Fővárosi Önkormányzat — economx.hu (2026-12-16) <https://www.economx.hu/belfold/2026/12/16/megszoritas-jozsefvaros-megtakaritas-elbocsatas/> `addced1d14c1`
+- [ ] Több mint száz önkormányzati dolgozót rúgnak ki Józsefvárosban — mfor.hu (2026-12-16) <https://mfor.hu/cikkek/makro/tobb-mint-szaz-onkormanyzati-dolgozot-rugnak-ki-jozsefvarosban.html> `6edcd67db0ab`
+- [ ] Milliárdos spórolás és leépítések Józsefvárosban — Magyar Hang (2026-12-16) <https://hang.hu/belfold/milliardos-sporolas-es-leepitesek-jozsefvarosban-194686> `5e12382354e2`
+- [ ] Több mint száz dolgozót küldhetnek el a józsefvárosi önkormányzattól — Portfolio (2026-12-16) <https://www.portfolio.hu/gazdasag/20261216/tobb-mint-szaz-dolgozot-kuldhetnek-el-a-jozsefvarosi-onkormanyzattol-884000> `cf732c1e8c1e`
+- [ ] És Miskolcon? Leépítések lesznek a józsefvárosi önkormányzati cégeknél — eszakhirnok.com (2026-12-16) <https://www.eszakhirnok.com/2026/12/16/es-miskolcon-leepitesek-lesznek-a-jozsefvarosi-onkormanyzati-cegeknel/> `4e515b3d4da8`
+- [ ] Öt polgármester vétózza a fővárosi parkolás átalakítását, a köztársasági elnökhöz fordultak — Hírstart (2026-12-16) <https://www.hirstart.hu/hk/20261216_az_alkotmanybirosag_ele_vinnek_a_parkolasi_bevetelek_elvonasanak_ugyet_a_keruletvezetok> `ff121a02e8a4`
+- [ ] Létszámleépítést jelentett be a józsefvárosi önkormányzat — maikurir.hu (2026-12-16) <https://maikurir.hu/letszamleepitest-jelentett-be-a-jozsefvarosi-onkormanyzat/> `de0337752fa1`
+- [ ] Baka Andráshoz fordulnak az elkeseredett polgármesterek – milliárdokat bukhatnak a budapesti kerületek — Világgazdaság (2026-12-15) <https://www.vg.hu/kozelet/2026/12/baka-andras-polgarmesterek-parkolasi-rendszer-fovaros> `90669523b8a0`
+- [ ] Leépítések lesznek a józsefvárosi önkormányzati cégeknél — 444 (2026-12-15) <https://444.hu/2026/12/16/leepitesek-lesznek-a-jozsefvarosi-onkormanyzati-cegeknel> `b6d3bfedb881`
 - [ ] Hiteles a Merkely Béla mellett kiálló dolgozók levele – most a professzor testvére is üzent — hirnavigator.hu (2026-12-15) <https://hirnavigator.hu/hir/11149460-hiteles-a-merkely-bela-mellett-kiallo-dolgozok-levele-most-a-professzor-testvere-is-uzent> `c791c372dfe7`
 - [ ] Nincs elég pénze, ezért jövőre leépítésekbe kezd a Józsefváros: az egyik önkormányzati cégtől a dolgozók 35 százalékát elküldik — hirnavigator.hu (2026-12-15) <https://hirnavigator.hu/hir/11149174-nincs-eleg-penze-ezert-jovore-leepitesekbe-kezd-a-jozsefvaros-az-egyik-onkormanyzati-cegtol-a-dolgozok-35-szazalekat-elkuldik> `c7422e5038e3`
 - [ ] Orbán Krisztián szerint megkezdődött a kijózanodás az illiberalizmusból — maikurir.hu (2026-12-15) <https://maikurir.hu/orban-krisztian-szerint-megkezdodott-a-kijozanodas-az-illiberalizmusbol/> `7d1097e829c2`

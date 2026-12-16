@@ -1,7 +1,42 @@
 {
  "version": 1,
- "updated": "2026-12-16T05:57:08Z",
+ "updated": "2026-12-16T17:14:32Z",
  "items": [
+  {
+   "id": "db09e4a9f6ee",
+   "title": "Józsefváros Is Here to Help, Even in Winter! 2026/27",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/12/jozsefvaros-is-here-to-help-even-in-winter-2026-27/",
+   "date": "2026-12-16T14:45:45Z"
+  },
+  {
+   "id": "ea77dcae2269",
+   "title": "Leépítésekbe kezd a józsefvárosi önkormányzat",
+   "source": "24.hu",
+   "url": "https://24.hu/belfold/2026/12/16/leepites-jozsefvaros-onkormanyzat/",
+   "date": "2026-12-16T10:16:10Z"
+  },
+  {
+   "id": "d40328ab70be",
+   "title": "Megerősítette a józsefvárosi önkormányzat, hogy leépítések lesznek",
+   "source": "Telex",
+   "url": "https://telex.hu/belfold/2026/12/16/jozsefvaros-leepitesek-piko-andras",
+   "date": "2026-12-16T09:29:50Z"
+  },
+  {
+   "id": "68c195c4dcea",
+   "title": "Karácsonyi adomány a Család- és Gyermekjóléti Szolgálatnak és Központnak",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/karacsonyi-adomany-a-csalad-es-gyermekjoleti-szolgalatnak-es-kozpontnak/",
+   "date": "2026-12-16T09:13:55Z"
+  },
+  {
+   "id": "46bf7f7dfac1",
+   "title": "A Józsefvárosi Rendészet 2026. november 30. – december 13. közötti intézkedési statisztikája",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/a-jozsefvarosi-rendeszet-2026-november-30-december-13-kozotti-intezkedesi-statisztikaja/",
+   "date": "2026-12-16T08:06:00Z"
+  },
   {
    "id": "484bb3cc51bb",
    "title": "Nincs elég pénze a VIII. kerületnek, úgyhogy leépítésekbe kezd az önkormányzati cégeknél",
@@ -392,44 +427,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/a-danko-klub-decemberi-programjai/",
    "date": "2026-11-25T11:14:44Z"
-  },
-  {
-   "id": "d26202bff5c0",
-   "title": "Elmarad a Tiétek a Pálya szavazása!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/elmarad-a-tietek-a-palya-szavazasa/",
-   "date": "2026-11-25T10:57:24Z"
-  },
-  {
-   "id": "e79b8898ccf7",
-   "title": "Közlemény",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/kozlemeny-2/",
-   "date": "2026-11-25T09:57:24Z"
-  },
-  {
-   "id": "14892d119c94",
-   "title": "Színházi előadáson beszélgethetünk a józsefvárosi közbiztonságról",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/szinhazi-eloadason-beszelgethetunk-a-jozsefvarosi-kozbiztonsagrol/",
-   "date": "2026-11-25T09:12:00Z"
-  },
-  {
-   "id": "56bbb76cac81",
-   "title": "A képviselő- testületi ülés közérthető napirendje 2026. november 26.",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/a-kepviselo-testuleti-ules-kozertheto-napirendje-2026-november-26/",
-   "date": "2026-11-25T09:08:58Z"
-  },
-  {
-   "id": "94c3eaedb46f",
-   "title": "Christmas Teleki Zsibi Flea Market- Saturday 12 December",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/christmas-teleki-zsibi-flea-market-saturday-12-december/",
-   "date": "2026-11-24T09:50:20Z",
-   "spots": [
-    "teleki"
-   ]
   }
  ]
 }

@@ -3,6 +3,12 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Hiteles a Merkely Béla mellett kiálló dolgozók levele – most a professzor testvére is üzent — hirnavigator.hu (2026-12-15) <https://hirnavigator.hu/hir/11149460-hiteles-a-merkely-bela-mellett-kiallo-dolgozok-levele-most-a-professzor-testvere-is-uzent> `c791c372dfe7`
+- [ ] Nincs elég pénze, ezért jövőre leépítésekbe kezd a Józsefváros: az egyik önkormányzati cégtől a dolgozók 35 százalékát elküldik — hirnavigator.hu (2026-12-15) <https://hirnavigator.hu/hir/11149174-nincs-eleg-penze-ezert-jovore-leepitesekbe-kezd-a-jozsefvaros-az-egyik-onkormanyzati-cegtol-a-dolgozok-35-szazalekat-elkuldik> `c7422e5038e3`
+- [ ] Orbán Krisztián szerint megkezdődött a kijózanodás az illiberalizmusból — maikurir.hu (2026-12-15) <https://maikurir.hu/orban-krisztian-szerint-megkezdodott-a-kijozanodas-az-illiberalizmusbol/> `7d1097e829c2`
+- [ ] Létszámleépítést kezd az önkormányzati cégeknél a VIII. kerület a forráshiány miatt — maikurir.hu (2026-12-15) <https://maikurir.hu/letszamleepitest-kezd-az-onkormanyzati-cegeknel-a-viii-kerulet-a-forrashiany-miatt/> `cd9fcd924d06`
+- [ ] A Józsefvárosi Önkormányzat több mint száz embert bocsát el 2027 elejéig — okoshir.hu (2026-12-15) <https://www.okoshir.hu/2026/12/15/a-jozsefvarosi-onkormanyzat-tobb-mint-szaz-embert-bocsat-el-2027-elejeig/> `f7f2ebea4261`
+- [ ] Visszaütött az Airbnb-szigorítás: az illegális szálláskiadás terjedésére figyelmeztet a szakma – közös fellépést sürget az MTÜ — Világgazdaság (2026-12-15) <https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/airbnb-tiltas-gazdasagi-hatasai-mtu-hatterbeszelgetes> `d24004c299fa`
 - [ ] Krasznahorkai Emma: Itt az ideje létrehozni a működő drogellenes stratégiát, mielőtt még nagy baj lesz — Index (2026-12-14) <https://index.hu/velemeny/2026/12/14/krasznahorkai-emma-kabitoszer-drogproblema-szocialis-valsag-jozsefvaros-piko-andras/> `d58f26fdc82f`
 - [ ] Fontos bejelentést tett a Lidl: megváltozik az üzletek nyitvatartása karácsony előtt — mindmegette.hu (2026-12-14) <https://www.mindmegette.hu/erdekessegek/lidl-unnepi-nyitvatartas-karacsony-2026> `e6980e7b6f45`
 - [ ] „Boldog karácsonyt?” – csoportos leépítés jöhet a józsefvárosi önkormányzati cégnél — Index (2026-12-14) <https://index.hu/belfold/2026/12/14/leepites-letszamleepites-jozsefvaros-viii-kerulet-piko-andras-tiltakozas-szocialis-dolgozok/> `1f9cc3ebe050`

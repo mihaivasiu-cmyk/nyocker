@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T13:05:52Z",
+ "updated": "2026-12-17T19:44:56Z",
  "items": [
   {
    "id": "7ea33315c621",
@@ -43,6 +43,13 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/12/strict-rules-on-new-years-eve-fireworks-remain-in-force-in-jozsefvaros-this-year/",
    "date": "2026-12-17T08:03:00Z"
+  },
+  {
+   "id": "0f87735feb1d",
+   "title": "Józsefváros nagy részén idén is tilos lesz a szilveszteri tűzijátékozás",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/jozsefvaros-nagy-reszen-iden-is-tilos-lesz-a-szilveszteri-tuzijatekozas/",
+   "date": "2026-12-17T05:19:00Z"
   },
   {
    "id": "8e812413d1c6",
@@ -417,13 +424,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/jozsefvaros-telen-is-segit-2026-27/",
    "date": "2026-11-26T17:06:42Z"
-  },
-  {
-   "id": "2e1b3fd2346b",
-   "title": "Idén is megnyitott Józsefvárosban az Életmentő Pont",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/iden-is-megnyitott-jozsefvarosban-az-eletmento-pont/",
-   "date": "2026-11-26T16:56:52Z"
   }
  ]
 }

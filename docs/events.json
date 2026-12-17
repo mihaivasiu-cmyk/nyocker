@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T00:05:26Z",
+ "updated": "2026-12-17T19:45:04Z",
  "items": [
   {
    "id": "576493977241",
@@ -37,8 +37,16 @@
    "note": "Ok"
   },
   {
-   "id": "bdfd8da5bf2a",
-   "title": "Gyphop&Kaiusleppah",
+   "id": "02d5840bf015",
+   "title": "Gyphop",
+   "venue": "Kék Ló",
+   "start": "2026-12-19T00:00+01:00",
+   "source": "sheet:Kék Ló",
+   "link": "https://www.facebook.com/share/1ED6cCaWWh/?mibextid=wwXIfr"
+  },
+  {
+   "id": "2ae514a6b969",
+   "title": "Kaiusleppah",
    "venue": "Kék Ló",
    "start": "2026-12-19T00:00+01:00",
    "source": "sheet:Kék Ló",
@@ -52,6 +60,13 @@
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge",
    "note": "A Tarafrázis repertoárja legalább akkora területet fed le, mint amekkora földrajzi távolság a tagokat elválasztja. Gyere el az új Rotterdam - Budapest tengelyen kialakult felállás első kísérleti…"
+  },
+  {
+   "id": "fae290868287",
+   "title": "Karaokedd",
+   "venue": "Kék Ló",
+   "start": "2026-12-22T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "c3eef68b3a78",
@@ -89,6 +104,13 @@
    "title": "Filmklub",
    "venue": "Kék Ló",
    "start": "2026-12-28T19:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "0fb03a9e987e",
+   "title": "Karaokedd",
+   "venue": "Kék Ló",
+   "start": "2026-12-29T00:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

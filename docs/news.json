@@ -1,7 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-16T17:14:32Z",
+ "updated": "2026-12-17T00:05:18Z",
  "items": [
+  {
+   "id": "8e812413d1c6",
+   "title": "Száz embert küldhetnek el a józsefvárosi önkormányzattól",
+   "source": "24.hu",
+   "url": "https://24.hu/belfold/2026/12/16/jozsefvaros-letszamleepites-onkormanyzat-megtakaritas/",
+   "date": "2026-12-16T17:57:05Z"
+  },
   {
    "id": "db09e4a9f6ee",
    "title": "Józsefváros Is Here to Help, Even in Winter! 2026/27",
@@ -420,13 +427,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/decemberi-programok-a-h13-kultpontban/",
    "date": "2026-11-25T13:44:06Z"
-  },
-  {
-   "id": "9bfe32613c12",
-   "title": "A Dankó Klub decemberi programjai",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/a-danko-klub-decemberi-programjai/",
-   "date": "2026-11-25T11:14:44Z"
   }
  ]
 }

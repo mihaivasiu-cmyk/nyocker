@@ -14,6 +14,10 @@ Untouched stories disappear after 14 days.
 - [ ] És Miskolcon? Leépítések lesznek a józsefvárosi önkormányzati cégeknél — eszakhirnok.com (2026-12-16) <https://www.eszakhirnok.com/2026/12/16/es-miskolcon-leepitesek-lesznek-a-jozsefvarosi-onkormanyzati-cegeknel/> `4e515b3d4da8`
 - [ ] Öt polgármester vétózza a fővárosi parkolás átalakítását, a köztársasági elnökhöz fordultak — Hírstart (2026-12-16) <https://www.hirstart.hu/hk/20261216_az_alkotmanybirosag_ele_vinnek_a_parkolasi_bevetelek_elvonasanak_ugyet_a_keruletvezetok> `ff121a02e8a4`
 - [ ] Létszámleépítést jelentett be a józsefvárosi önkormányzat — maikurir.hu (2026-12-16) <https://maikurir.hu/letszamleepitest-jelentett-be-a-jozsefvarosi-onkormanyzat/> `de0337752fa1`
+- [ ] Kőkemény eszközzel, „jogi bombával” kényszerítenék térdre Karácsony Gergelyt a rebellis kerületvezetők — atv.hu (2026-12-16) <https://www.atv.hu/belfold/20261216/karacsony-gergelyt-keruletvezetok/> `ab3e3ece6a80`
+- [ ] Száz munkavállalót elbocsát a józsefvárosi önkormányzat az új év elején — Infostart (2026-12-16) <https://infostart.hu/belfold/2026/12/16/szaz-munkavallalot-elbocsat-a-jozsefvarosi-onkormanyzat-az-uj-ev-elejen> `cee5fa8fd231`
+- [ ] Aláírták az EU legnagyobb kereskedelmi egyezségét — hirnavigator.hu (2026-12-16) <https://hirnavigator.hu/hir/11153113-alairtak-az-eu-legnagyobb-kereskedelmi-egyezseget> `19778af55b81`
+- [ ] A romániaiak több mint fele nem látja, mikor javulhat a gazdasági helyzet — hirnavigator.hu (2026-12-16) <https://hirnavigator.hu/hir/11152936-a-romaniaiak-tobb-mint-fele-nem-latja-mikor-javulhat-a-gazdasagi-helyzet> `86e7affeada7`
 - [ ] Baka Andráshoz fordulnak az elkeseredett polgármesterek – milliárdokat bukhatnak a budapesti kerületek — Világgazdaság (2026-12-15) <https://www.vg.hu/kozelet/2026/12/baka-andras-polgarmesterek-parkolasi-rendszer-fovaros> `90669523b8a0`
 - [ ] Leépítések lesznek a józsefvárosi önkormányzati cégeknél — 444 (2026-12-15) <https://444.hu/2026/12/16/leepitesek-lesznek-a-jozsefvarosi-onkormanyzati-cegeknel> `b6d3bfedb881`
 - [ ] Hiteles a Merkely Béla mellett kiálló dolgozók levele – most a professzor testvére is üzent — hirnavigator.hu (2026-12-15) <https://hirnavigator.hu/hir/11149460-hiteles-a-merkely-bela-mellett-kiallo-dolgozok-levele-most-a-professzor-testvere-is-uzent> `c791c372dfe7`
@@ -63,8 +67,5 @@ Untouched stories disappear after 14 days.
 - [ ] Kilenc iskolának küldött bombafenyegetést egy kamasz, börtönre ítélték — budapestkornyeke.hu (2026-12-03) <https://budapestkornyeke.hu/kilenc-iskolanak-kuldott-bombafenyegetest-egy-kamasz-bortonre-iteltek/> `26a6c474f761`
 - [ ] Kisvendéglő spanyolul – Egy világjáró család és egy apró konyha története — We Love Budapest (2026-12-03) <https://welovebudapest.com/cikk/2026/12/03/padron-budapest-spanyol-tapasbar-etterem-tortenete/> `a162fe8416f4`
 - [ ] Pénteken indul a Mikulástroli Budapesten, cipősdobozba csomagolt ajándékokat is gyűjt — budapestkornyeke.hu (2026-12-03) <https://budapestkornyeke.hu/penteken-indul-a-mikulastroli-budapesten-ciposdobozba-csomagolt-ajandekokat-is-gyujt/> `bd2fda5b10d5`
-- [ ] „Vödörrel öntik az emberi ürüléket az udvarra” – A kibírhatatlan szomszéd megkeseríti a többiek életét Erzsébetvárosban – A Niedermüller Péter vezette ... — budapestkornyeke.hu (2026-12-02) <https://budapestkornyeke.hu/vodorrel-ontik-az-emberi-uruleket-az-udvarra-a-kibirhatatlan-szomszed-megkeseriti-a-tobbiek-eletet-erzsebetvarosban-a-niedermuller-peter-vezette-onkormanyzat-nem-foglalkozik-erdemben-a-panaszo/> `950a7a29bf51`
-- [ ] Száműznék a drogfogyasztáshoz használt üvegpipákat a trafikokból — Index (2026-12-02) <https://index.hu/belfold/2026/12/02/uvegpipa-jozsefvaros-dohanybolt-trafik/> `4e86a0529dfe`
-- [ ] Megszűnik az Airbnb Budapesten? – Kiderült, mi várhat az albérletpiacra — Világgazdaság (2026-12-02) <https://www.vg.hu/ingatlan/2026/12/airbnb-budapest-alberletpiac> `9a0cba04b38a`
 
 <!-- rejected:  -->

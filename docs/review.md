@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Közel ötven dolgozót küldhetnek el Pikó Andrásék — Magyar Nemzet (2026-12-16) <https://magyarnemzet.hu/belfold/2026/12/letszamleepites-viii-kerulet-piko-andras-jozsefvaros-kozossegeiert-nonprofit-zrt> `f03dd9706d11`
 - [ ] Milliárdos megszorítás jön Józsefvárosban – több mint száz dolgozó kerülhet utcára — novekedes.hu (2026-12-16) <https://novekedes.hu/hirek/milliardos-megszoritas-jon-jozsefvarosban-tobb-mint-szaz-dolgozo-kerulhet-utcara> `312a88f5a111`
 - [ ] Fidesz: Magyar Péter lemondott Magyarország szuverenitásáról — hirnavigator.hu (2026-12-16) <https://hirnavigator.hu/hir/11153165-fidesz-magyar-peter-lemondott-magyarorszag-szuverenitasarol> `8e768dab81af`
 - [ ] Leépítések lesznek a józsefvárosi önkormányzati cégeknél — Index (2026-12-16) <https://index.hu/belfold/2026/12/16/jozsefvarosi-onkormanyzat-letszamleepites-piko-andras/> `08acefc12163`
@@ -18,6 +19,7 @@ Untouched stories disappear after 14 days.
 - [ ] Száz munkavállalót elbocsát a józsefvárosi önkormányzat az új év elején — Infostart (2026-12-16) <https://infostart.hu/belfold/2026/12/16/szaz-munkavallalot-elbocsat-a-jozsefvarosi-onkormanyzat-az-uj-ev-elejen> `cee5fa8fd231`
 - [ ] Aláírták az EU legnagyobb kereskedelmi egyezségét — hirnavigator.hu (2026-12-16) <https://hirnavigator.hu/hir/11153113-alairtak-az-eu-legnagyobb-kereskedelmi-egyezseget> `19778af55b81`
 - [ ] A romániaiak több mint fele nem látja, mikor javulhat a gazdasági helyzet — hirnavigator.hu (2026-12-16) <https://hirnavigator.hu/hir/11152936-a-romaniaiak-tobb-mint-fele-nem-latja-mikor-javulhat-a-gazdasagi-helyzet> `86e7affeada7`
+- [ ] Justin Timberlake megtörte a csendet Britney Spears abortuszáról – egészen máshogy emlékszik a történtekre — hirnavigator.hu (2026-12-16) <https://hirnavigator.hu/hir/11152378-justin-timberlake-megtorte-a-csendet-britney-spears-abortuszarol-egeszen-mashogy-emlekszik-a-tortentekre> `b76012ea47e0`
 - [ ] Baka Andráshoz fordulnak az elkeseredett polgármesterek – milliárdokat bukhatnak a budapesti kerületek — Világgazdaság (2026-12-15) <https://www.vg.hu/kozelet/2026/12/baka-andras-polgarmesterek-parkolasi-rendszer-fovaros> `90669523b8a0`
 - [ ] Leépítések lesznek a józsefvárosi önkormányzati cégeknél — 444 (2026-12-15) <https://444.hu/2026/12/16/leepitesek-lesznek-a-jozsefvarosi-onkormanyzati-cegeknel> `b6d3bfedb881`
 - [ ] Hiteles a Merkely Béla mellett kiálló dolgozók levele – most a professzor testvére is üzent — hirnavigator.hu (2026-12-15) <https://hirnavigator.hu/hir/11149460-hiteles-a-merkely-bela-mellett-kiallo-dolgozok-levele-most-a-professzor-testvere-is-uzent> `c791c372dfe7`

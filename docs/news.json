@@ -1,7 +1,49 @@
 {
  "version": 1,
- "updated": "2026-12-17T00:05:18Z",
+ "updated": "2026-12-17T13:05:52Z",
  "items": [
+  {
+   "id": "7ea33315c621",
+   "title": "Állattartási kisokos 2026",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/szolgaltatasok-es-intezmenyek/kutyaval-a-keruletben/2026/12/allattartasi-kisokos-2026/",
+   "date": "2026-12-17T12:59:05Z"
+  },
+  {
+   "id": "e7003fe126ba",
+   "title": "A Dankó Klub januári programjai",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/a-danko-klub-januari-programjai/",
+   "date": "2026-12-17T12:01:29Z"
+  },
+  {
+   "id": "247658afcea0",
+   "title": "Holiday Opening Hours at the Mayor’s Office of the Municipality of Józsefváros and Its Institutions 2026/2027",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/12/holiday-opening-hours-at-the-mayors-office-of-the-municipality-of-jozsefvaros-and-its-institutions-2025-2026-2/",
+   "date": "2026-12-17T10:12:37Z"
+  },
+  {
+   "id": "1a4985cf5eda",
+   "title": "A tervezett lakásrendeletről szóló társadalmi egyeztetés első körében beérkező válaszok összefoglalója",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/a-tervezett-lakasrendeletrol-szolo-tarsadalmi-egyeztetes-elso-koreben-beerkezo-valaszok-osszefoglaloja/",
+   "date": "2026-12-17T08:58:58Z"
+  },
+  {
+   "id": "23851fce3567",
+   "title": "Józsefvárosban idén is szigorú szabályok vonatkoznak a szilveszteri tűzijátékozásra",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/12/jozsefvarosban-iden-is-szigoru-szabalyok-vonatkoznak-a-szilveszteri-tuzijatekozasra/",
+   "date": "2026-12-17T08:35:00Z"
+  },
+  {
+   "id": "510862d21f1e",
+   "title": "Strict Rules on New Year’s Eve Fireworks Remain in Force in Józsefváros This Year",
+   "source": "Józsefváros",
+   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/12/strict-rules-on-new-years-eve-fireworks-remain-in-force-in-jozsefvaros-this-year/",
+   "date": "2026-12-17T08:03:00Z"
+  },
   {
    "id": "8e812413d1c6",
    "title": "Száz embert küldhetnek el a józsefvárosi önkormányzattól",
@@ -382,51 +424,6 @@
    "source": "Józsefváros",
    "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/iden-is-megnyitott-jozsefvarosban-az-eletmento-pont/",
    "date": "2026-11-26T16:56:52Z"
-  },
-  {
-   "id": "3be353a1d780",
-   "title": "Megvannak a 2026-os józsefvárosi Részvételi költségvetés nyertes ötletei",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/megvannak-a-2026-os-jozsefvarosi-reszveteli-koltsegvetes-nyertes-otletei/",
-   "date": "2026-11-26T15:28:17Z"
-  },
-  {
-   "id": "05dca5e3a8c6",
-   "title": "Meghalt Lantos László Triceps, a magyar underground egyik meghatározó alakja",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/meghalt-lantos-laszlo-triceps-a-magyar-underground-egyik-meghatarozo-alakja/",
-   "date": "2026-11-26T02:57:00Z"
-  },
-  {
-   "id": "d548f706b0e9",
-   "title": "Nem dőltünk be a diktatúrának, csak éltük a saját életünket",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/nem-doltunk-be-a-diktaturanak-csak-eltuk-a-sajat-eletunket/",
-   "date": "2026-11-25T23:55:00Z"
-  },
-  {
-   "id": "36f9ebe1cbaa",
-   "title": "A Józsefvárosi Múzeum decemberi programjai",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/a-jozsefvarosi-muzeum-decemberi-programjai-2/",
-   "date": "2026-11-25T16:08:59Z",
-   "spots": [
-    "museum"
-   ]
-  },
-  {
-   "id": "069f534b6810",
-   "title": "Átadtuk a Jó tanuló, jó sportoló jutalmakat Józsefvárosban",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/atadtuk-a-jo-tanulo-jo-sportolo-jutalmakat-jozsefvarosban/",
-   "date": "2026-11-25T14:13:03Z"
-  },
-  {
-   "id": "96f50ceb7608",
-   "title": "Decemberi programok a H13 Kultpontban",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/decemberi-programok-a-h13-kultpontban/",
-   "date": "2026-11-25T13:44:06Z"
   }
  ]
 }

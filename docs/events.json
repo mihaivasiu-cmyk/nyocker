@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T00:35:55Z",
+ "updated": "2026-12-18T09:36:58Z",
  "items": [
   {
    "id": "d4f9689356b0",
@@ -171,6 +171,13 @@
    "title": "Null ; Hertz (Renato)",
    "venue": "Kék Ló",
    "start": "2027-01-23T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "c24106773d88",
+   "title": "New wave jazz csutortok sali",
+   "venue": "Kék Ló",
+   "start": "2027-01-28T00:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

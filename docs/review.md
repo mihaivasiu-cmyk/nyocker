@@ -72,8 +72,5 @@ Untouched stories disappear after 14 days.
 - [ ] Józsefváros hírek — Hírstart (2026-12-05) <https://www.hirstart.hu/fk/jozsefvaros> `6c2fc55d0f89`
 - [ ] Airbnb-szabályozás Budapesten: új korlátok a VIII. kerületben 2027-től — budappest.hu (2026-12-05) <https://budappest.hu/airbnb-szabalyozas-budapesten-uj-korlatok-a-viii-keruletben-2027-tol/> `a8134eb19d26`
 - [ ] Kamerafelvételek buktattak le illegális szemetelőket Józsefvárosban, reagált a polgármester — Index (2026-12-05) <https://index.hu/belfold/2026/12/05/illegalis-szemetlerakas-hulladek-lomtalanitas-jozsefvaros-piko-andras/> `c2bdc4d0fab7`
-- [ ] Kilenc iskolának küldött bombafenyegetést egy kamasz, börtönre ítélték — budapestkornyeke.hu (2026-12-03) <https://budapestkornyeke.hu/kilenc-iskolanak-kuldott-bombafenyegetest-egy-kamasz-bortonre-iteltek/> `26a6c474f761`
-- [ ] Kisvendéglő spanyolul – Egy világjáró család és egy apró konyha története — We Love Budapest (2026-12-03) <https://welovebudapest.com/cikk/2026/12/03/padron-budapest-spanyol-tapasbar-etterem-tortenete/> `a162fe8416f4`
-- [ ] Pénteken indul a Mikulástroli Budapesten, cipősdobozba csomagolt ajándékokat is gyűjt — budapestkornyeke.hu (2026-12-03) <https://budapestkornyeke.hu/penteken-indul-a-mikulastroli-budapesten-ciposdobozba-csomagolt-ajandekokat-is-gyujt/> `bd2fda5b10d5`
 
 <!-- rejected:  -->

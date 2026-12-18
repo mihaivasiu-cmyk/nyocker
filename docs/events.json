@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18T09:36:58Z",
+ "updated": "2026-12-18T17:43:15Z",
  "items": [
   {
    "id": "d4f9689356b0",
@@ -129,6 +129,13 @@
    "link": "https://fb.me/2uRmjNunIFKB0wR"
   },
   {
+   "id": "f6891a808001",
+   "title": "Holl vivien dj ceruza",
+   "venue": "Kék Ló",
+   "start": "2027-01-07T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "fede24943a67",
    "title": "Savalo 3",
    "venue": "Kék Ló",
@@ -144,6 +151,13 @@
    "link": "https://fb.me/e/4yIN8lp6V"
   },
   {
+   "id": "9c84a30b9bde",
+   "title": "Jam",
+   "venue": "Kék Ló",
+   "start": "2027-01-13T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "918d4101ed1e",
    "title": "Savatar",
    "venue": "Kék Ló",
@@ -152,12 +166,19 @@
    "link": "https://fb.me/e/8Fi92q1jP"
   },
   {
-   "id": "b74fae6ce808",
-   "title": "Goa Night with Toge,Oleg,Lissza",
+   "id": "eeb1825e465c",
+   "title": "Goa After with Toge,Oleg,Lissza",
    "venue": "Kék Ló",
    "start": "2027-01-16T00:00+01:00",
    "source": "sheet:Kék Ló",
    "link": "https://facebook.com/events/s/orion-elefant-a-kek-loban/1528436455766362/"
+  },
+  {
+   "id": "f8c693d898d2",
+   "title": "Jam",
+   "venue": "Kék Ló",
+   "start": "2027-01-20T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "cb74811b19fd",
@@ -171,6 +192,13 @@
    "title": "Null ; Hertz (Renato)",
    "venue": "Kék Ló",
    "start": "2027-01-23T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "d8c664e46d00",
+   "title": "Jam",
+   "venue": "Kék Ló",
+   "start": "2027-01-27T00:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

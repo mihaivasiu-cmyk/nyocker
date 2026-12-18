@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Pikó András a józsefvárosi spórolás okát és módját magyarázza: magukon kezdték, másokon folytatják — hirnavigator.hu (2026-12-18) <https://hirnavigator.hu/hir/11161521-piko-andras-a-jozsefvarosi-sporolas-okat-es-modjat-magyarazza-magukon-kezdtek-masokon-folytatjak> `511da2960d93`
 - [ ] Kilenc embert vittek kórházba szén-monoxid-mérgezés miatt Józsefvárosból — Hírstart (2026-12-17) <https://www.hirstart.hu/hk/20261217_kilenc_embert_vittek_korhazba_szen-monoxid-mergezes_miatt_jozsefvarosbol> `88dff2b5d231`
 - [ ] A vasúthálózat közel 44 százalékán van sebességkorlátozás – jövőre 80 milliárd forint jut pálya- és állomásfelújításra — magyarepitok.hu (2026-12-17) <https://magyarepitok.hu/kotott-palya/2026/12/a-vasuthalozat-kozel-44-szazalekan-van-sebessegkorlatozas-jovore-80-milliard-forint-jut-palya-es-allomasfelujitasra> `be25f35b33b6`
 - [ ] Intézménybezárás is jöhet a józsefvárosi önkormányzatnál, miközben novemberben még új dolgozókat vettek fel — Portfolio (2026-12-17) <https://www.portfolio.hu/gazdasag/20261217/intezmenybezaras-is-johet-a-jozsefvarosi-onkormanyzatnal-mikozben-novemberben-meg-uj-dolgozokat-vettek-fel-884304> `39b068234077`
@@ -49,6 +50,7 @@ Untouched stories disappear after 14 days.
 - [ ] Egyezség születhet a Pázmány Campus ügyében indult perben — Index (2026-12-10) <https://index.hu/belfold/2026/12/10/budapest-viii-kerulet-pazmany-peter-katolikus-egyetem-campus/> `f6a8c75653e6`
 - [ ] Etikai eljárást indított a DK Varju László pártelnök ellen — kontroll.hu (2026-12-10) <https://kontroll.hu/cikk/belfold/2026/12/10/etikai-eljarast-inditott-a-dk-varju-laszlo-partelnoek-ellen> `1dc68c9f44e9`
 - [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — piacesprofit.hu (2026-12-10) <https://piacesprofit.hu/cikkek/gazdasag/leket-kapott-sullyedoben-lazar-janos-nagy-ingatlanbiznisze.html> `1607aa380646`
+- [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — Hírstart (2026-12-10) <https://www.hirstart.hu/hk/20261210_leket_kapott_sullyedoben_lazar_janos_nagy_ingatlanbiznisze&hk=1> `db2e7f815e24`
 - [ ] Ezért tesznek alufóliát a WiFi router tetejére: Mire jó ez az egész, és működik-e egyáltalán? — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125919-ezert-tesznek-alufoliat-a-wifi-router-tetejere-mire-jo-ez-az-egesz-es-mukodik-e-egyaltalan> `4bf5903b016f`
 - [ ] Nikitscher Tamás neve is felmerülhetett az Újpestnél, de több tényező közbeszólhat — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125841-nikitscher-tamas-neve-is-felmerulhetett-az-ujpestnel-de-tobb-tenyezo-kozbeszolhat> `51791aa59286`
 - [ ] Józsefváros polgármestere: a rendőrség azonosította a villamoson támadó férfit — novekedes.hu (2026-12-09) <https://novekedes.hu/hirek/jozsefvaros-polgarmestere-a-rendorseg-azonositotta-a-4-6-os-villamoson-tobbeket-megtamado-ferfit> `46560b453bc2`

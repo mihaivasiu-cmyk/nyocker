@@ -1,7 +1,21 @@
 {
  "version": 1,
- "updated": "2026-12-17T19:44:56Z",
+ "updated": "2026-12-18T17:43:08Z",
  "items": [
+  {
+   "id": "f0f34cac9a76",
+   "title": "Illetéktelen behatolók miatt lezárták Rigó utca 3-at",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/illetektelen-behatolok-miatt-lezartak-rigo-utca-3-at/",
+   "date": "2026-12-18T06:57:00Z"
+  },
+  {
+   "id": "1e4ab63681a7",
+   "title": "Megvan a lakásrendelet véleményezésének az eredménye",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/megvan-a-lakasrendelet-velemenyezesenek-az-eredmenye/",
+   "date": "2026-12-18T04:34:00Z"
+  },
   {
    "id": "7ea33315c621",
    "title": "Állattartási kisokos 2026",
@@ -410,20 +424,6 @@
    "source": "Józsefváros Újság",
    "url": "https://jozsefvarosujsag.hu/megnyitott-az-eletmento-pont/",
    "date": "2026-11-27T09:00:00Z"
-  },
-  {
-   "id": "27295e4be268",
-   "title": "A 2026-os őszi civil pályázat eredményei",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/a-2026-os-oszi-civil-palyazat-eredmenyei/",
-   "date": "2026-11-27T08:46:00Z"
-  },
-  {
-   "id": "b49a6327178f",
-   "title": "Józsefváros télen is segít! 2026/27",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/otthon/hirdetotabla/hirek/2026/11/jozsefvaros-telen-is-segit-2026-27/",
-   "date": "2026-11-26T17:06:42Z"
   }
  ]
 }

@@ -1,24 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-18T17:43:15Z",
+ "updated": "2026-12-19T05:13:01Z",
  "items": [
-  {
-   "id": "d4f9689356b0",
-   "title": "Ben dover",
-   "venue": "Kék Ló",
-   "start": "2026-12-18T00:00+01:00",
-   "source": "sheet:Kék Ló",
-   "link": "https://www.facebook.com/share/1KRRoAgvEq/?mibextid=wwXIfr"
-  },
-  {
-   "id": "eb0fac3c52a0",
-   "title": "Cselke táncház",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-18T20:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge",
-   "note": "Ok"
-  },
   {
    "id": "02d5840bf015",
    "title": "Gyphop",

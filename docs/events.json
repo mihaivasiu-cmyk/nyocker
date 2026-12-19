@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T05:13:01Z",
+ "updated": "2026-12-19T17:05:47Z",
  "items": [
   {
    "id": "02d5840bf015",
@@ -87,6 +87,14 @@
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge",
    "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
+   "id": "1e2846c7db99",
+   "title": "Samba de Peste",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-30T00:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "644367f26ae3",

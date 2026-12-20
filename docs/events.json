@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T05:00:32Z",
+ "updated": "2026-12-20T21:37:08Z",
  "items": [
   {
    "id": "fae290868287",
@@ -193,6 +193,13 @@
    "title": "Mássalhangzok vol2",
    "venue": "Kék Ló",
    "start": "2027-02-13T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "0722025cbd59",
+   "title": "Gyp hop",
+   "venue": "Kék Ló",
+   "start": "2027-02-20T00:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

@@ -3,6 +3,8 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Ezeken a helyeken tilos tűzijátékozni Budapesten: akár 200 ezer forintos bírságot kockáztat, aki megszegi a szabályt — hovege.hu (2026-12-20) <https://hovege.hu/sporolj/2026/12/20/hol-lehet-tuzijatekozni-budapesten/> `493ddc631a10`
+- [ ] Közel tízmilliárd forintból újulhat meg a Nagykörút — Hírstart (2026-12-20) <https://www.hirstart.hu/hk/20261220_nagykorutra_541_milliard_forint_unios_penz_johet_fasorok_es_jardak_is_megujulhatn> `1d2380e2cea1`
 - [ ] Pikó András a józsefvárosi spórolás okát és módját magyarázza: magukon kezdték, másokon folytatják — hirnavigator.hu (2026-12-18) <https://hirnavigator.hu/hir/11161521-piko-andras-a-jozsefvarosi-sporolas-okat-es-modjat-magyarazza-magukon-kezdtek-masokon-folytatjak> `511da2960d93`
 - [ ] A Fidesz és a DK is nekiment Karácsonynak a 20 milliárdos spórolásról szóló intézkedések miatt a Fővárosi Közgyűlésben — Hírstart (2026-12-18) <https://www.hirstart.hu/hk/20261218_budapest_aranykora_emberek_kirugasaval_kezdodott_es_dijemelesekkel_folytatodik_heves_vita_volt_a_20_milliardos_sporolasrol_a_fovarosi_kozgyulesb> `4d91c0452844`
 - [ ] Kilenc embert vittek kórházba szén-monoxid-mérgezés miatt Józsefvárosból — Hírstart (2026-12-17) <https://www.hirstart.hu/hk/20261217_kilenc_embert_vittek_korhazba_szen-monoxid-mergezes_miatt_jozsefvarosbol> `88dff2b5d231`

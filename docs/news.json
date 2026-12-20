@@ -1,7 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-18T17:43:08Z",
+ "updated": "2026-12-20T17:24:45Z",
  "items": [
+  {
+   "id": "85931fca2185",
+   "title": "A két ünnep között is fizetni kell a parkolásért Józsefvárosban",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/a-ket-unnep-kozott-is-fizetni-kell-a-parkolasert-jozsefvarosban/",
+   "date": "2026-12-20T06:30:00Z"
+  },
   {
    "id": "f0f34cac9a76",
    "title": "Illetéktelen behatolók miatt lezárták Rigó utca 3-at",
@@ -417,13 +424,6 @@
    "source": "Telex",
    "url": "https://telex.hu/belfold/2026/11/27/amint-lesz-ra-eleg-penz-uj-trolivezetekek-epulhetnek-jozsefvarosban-es-kobanyan",
    "date": "2026-11-27T11:44:12Z"
-  },
-  {
-   "id": "46de838c9318",
-   "title": "Megnyitott az Életmentő Pont",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/megnyitott-az-eletmento-pont/",
-   "date": "2026-11-27T09:00:00Z"
   }
  ]
 }

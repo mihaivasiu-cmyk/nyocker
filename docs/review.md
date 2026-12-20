@@ -72,9 +72,5 @@ Untouched stories disappear after 14 days.
 - [ ] „A Tisza a legnagyobb hibát azzal követheti el, ha elhanyagolja a bázisát” — napunk.dennikn.sk (2026-12-06) <https://napunk.dennikn.sk/hu/5733420/a-tisza-a-legnagyobb-hibat-azzal-kovetheti-el-ha-elhanyagolja-a-bazisat/> `25a74a4661b2`
 - [ ] Újabb támadás a 4-es 6-os villamoson – hol voltak a rendészek és a rendőrjárőrök? — Origo (2026-12-06) <https://www.origo.hu/belpol/2026/12/nagykorut-tamadas-4-es-6-os-villamos-rendor-megkereses> `e0d43a6698fb`
 - [ ] Tudta, hogy a Vidéki prókátor Antall József-rajongó? — hirnavigator.hu (2026-12-06) <https://hirnavigator.hu/hir/11111535-tudta-hogy-a-videki-prokator-antall-jozsef-rajongo> `f8d3c98c87a2`
-- [ ] MOL Bubi Budapesten télen: Rákosmente marad, Józsefváros és Óbuda bővül — budappest.hu (2026-12-05) <https://budappest.hu/mol-bubi-budapesten-telen-rakosmente-marad-jozsefvaros-es-obuda-bovul/> `febef5b4b1b8`
-- [ ] Józsefváros hírek — Hírstart (2026-12-05) <https://www.hirstart.hu/fk/jozsefvaros> `6c2fc55d0f89`
-- [ ] Airbnb-szabályozás Budapesten: új korlátok a VIII. kerületben 2027-től — budappest.hu (2026-12-05) <https://budappest.hu/airbnb-szabalyozas-budapesten-uj-korlatok-a-viii-keruletben-2027-tol/> `a8134eb19d26`
-- [ ] Kamerafelvételek buktattak le illegális szemetelőket Józsefvárosban, reagált a polgármester — Index (2026-12-05) <https://index.hu/belfold/2026/12/05/illegalis-szemetlerakas-hulladek-lomtalanitas-jozsefvaros-piko-andras/> `c2bdc4d0fab7`
 
 <!-- rejected:  -->

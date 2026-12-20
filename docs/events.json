@@ -1,32 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-19T17:05:47Z",
+ "updated": "2026-12-20T05:00:32Z",
  "items": [
-  {
-   "id": "02d5840bf015",
-   "title": "Gyphop",
-   "venue": "Kék Ló",
-   "start": "2026-12-19T00:00+01:00",
-   "source": "sheet:Kék Ló",
-   "link": "https://www.facebook.com/share/1ED6cCaWWh/?mibextid=wwXIfr"
-  },
-  {
-   "id": "2ae514a6b969",
-   "title": "Kaiusleppah",
-   "venue": "Kék Ló",
-   "start": "2026-12-19T00:00+01:00",
-   "source": "sheet:Kék Ló",
-   "link": "https://www.facebook.com/share/1537u5iZFht/?mibextid=wwXIfr"
-  },
-  {
-   "id": "b4961c1a64a7",
-   "title": "Tarafázis koncert",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-19T20:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge",
-   "note": "A Tarafrázis repertoárja legalább akkora területet fed le, mint amekkora földrajzi távolság a tagokat elválasztja. Gyere el az új Rotterdam - Budapest tengelyen kialakult felállás első kísérleti…"
-  },
   {
    "id": "fae290868287",
    "title": "Karaokedd",

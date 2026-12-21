@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Debrecen is bekerült a stand-up comedy magyar központjainak 10-es toplistájába — hajdupress.hu (2026-12-21) <https://hajdupress.hu/cikk/debrecen-is-bekerult-a-stand-up-comedy-magyar-kozpontjainak-10-es-toplistajaba> `9b1ccb3ec76f`
 - [ ] Ezeken a helyeken tilos tűzijátékozni Budapesten: akár 200 ezer forintos bírságot kockáztat, aki megszegi a szabályt — hovege.hu (2026-12-20) <https://hovege.hu/sporolj/2026/12/20/hol-lehet-tuzijatekozni-budapesten/> `493ddc631a10`
 - [ ] Közel tízmilliárd forintból újulhat meg a Nagykörút — Hírstart (2026-12-20) <https://www.hirstart.hu/hk/20261220_nagykorutra_541_milliard_forint_unios_penz_johet_fasorok_es_jardak_is_megujulhatn> `1d2380e2cea1`
 - [ ] Százakat érinthetnek az elbocsátások, még a múzeum is bezárhat, közben milliók mennek videógyártásra Józsefvárosban — Origo (2026-12-20) <https://www.origo.hu/belpol/2026/12/jozsefvaros-piko-andras-letszamleepites-vii-kerulet> `6d3c2c469e7c`

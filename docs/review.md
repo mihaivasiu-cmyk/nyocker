@@ -5,6 +5,7 @@ Untouched stories disappear after 14 days.
 
 - [ ] Ezeken a helyeken tilos tűzijátékozni Budapesten: akár 200 ezer forintos bírságot kockáztat, aki megszegi a szabályt — hovege.hu (2026-12-20) <https://hovege.hu/sporolj/2026/12/20/hol-lehet-tuzijatekozni-budapesten/> `493ddc631a10`
 - [ ] Közel tízmilliárd forintból újulhat meg a Nagykörút — Hírstart (2026-12-20) <https://www.hirstart.hu/hk/20261220_nagykorutra_541_milliard_forint_unios_penz_johet_fasorok_es_jardak_is_megujulhatn> `1d2380e2cea1`
+- [ ] Százakat érinthetnek az elbocsátások, még a múzeum is bezárhat, közben milliók mennek videógyártásra Józsefvárosban — Origo (2026-12-20) <https://www.origo.hu/belpol/2026/12/jozsefvaros-piko-andras-letszamleepites-vii-kerulet> `6d3c2c469e7c`
 - [ ] Pikó András a józsefvárosi spórolás okát és módját magyarázza: magukon kezdték, másokon folytatják — hirnavigator.hu (2026-12-18) <https://hirnavigator.hu/hir/11161521-piko-andras-a-jozsefvarosi-sporolas-okat-es-modjat-magyarazza-magukon-kezdtek-masokon-folytatjak> `511da2960d93`
 - [ ] A Fidesz és a DK is nekiment Karácsonynak a 20 milliárdos spórolásról szóló intézkedések miatt a Fővárosi Közgyűlésben — Hírstart (2026-12-18) <https://www.hirstart.hu/hk/20261218_budapest_aranykora_emberek_kirugasaval_kezdodott_es_dijemelesekkel_folytatodik_heves_vita_volt_a_20_milliardos_sporolasrol_a_fovarosi_kozgyulesb> `4d91c0452844`
 - [ ] Kilenc embert vittek kórházba szén-monoxid-mérgezés miatt Józsefvárosból — Hírstart (2026-12-17) <https://www.hirstart.hu/hk/20261217_kilenc_embert_vittek_korhazba_szen-monoxid-mergezes_miatt_jozsefvarosbol> `88dff2b5d231`
@@ -71,8 +72,5 @@ Untouched stories disappear after 14 days.
 - [ ] Józsefváros 2027-es költségvetéséről és a Pázmány-kampusz perről is tárgyal csütörtökön a testület — hirnavigator.hu (2026-12-08) <https://hirnavigator.hu/hir/11121443-jozsefvaros-2027-es-koltsegveteserol-es-a-pazmany-kampusz-perrol-is-targyal-csutortokon-a-testulet> `8e0bcd46cebc`
 - [ ] Több mint százmilliós kristálybizniszt számoltak fel a ráckevei nyomozók, az egész család benne volt a drogbizniszben — budapestkornyeke.hu (2026-12-08) <https://budapestkornyeke.hu/tobb-mint-szazmillios-kristalybizniszt-szamoltak-fel-a-rackevei-nyomozok-negy-embert-vittek-el/> `88b1d686f4ce`
 - [ ] Vannak még jó emberek ebben az országban, akik idegeneknek is odaadják a telefonjukat, de ha ez így megy tovább, akkor hamarosan nem lesznek — 444 (2026-12-07) <https://444.hu/2026/12/08/vannak-meg-jo-emberek-ebben-az-orszagban-akik-idegeneknek-is-odaadjak-a-telefonjukat-de-ha-ez-igy-megy-tovabb-akkor-hamarosan-nem-lesznek> `9cf34e3f59d1`
-- [ ] „A Tisza a legnagyobb hibát azzal követheti el, ha elhanyagolja a bázisát” — napunk.dennikn.sk (2026-12-06) <https://napunk.dennikn.sk/hu/5733420/a-tisza-a-legnagyobb-hibat-azzal-kovetheti-el-ha-elhanyagolja-a-bazisat/> `25a74a4661b2`
-- [ ] Újabb támadás a 4-es 6-os villamoson – hol voltak a rendészek és a rendőrjárőrök? — Origo (2026-12-06) <https://www.origo.hu/belpol/2026/12/nagykorut-tamadas-4-es-6-os-villamos-rendor-megkereses> `e0d43a6698fb`
-- [ ] Tudta, hogy a Vidéki prókátor Antall József-rajongó? — hirnavigator.hu (2026-12-06) <https://hirnavigator.hu/hir/11111535-tudta-hogy-a-videki-prokator-antall-jozsef-rajongo> `f8d3c98c87a2`
 
 <!-- rejected:  -->

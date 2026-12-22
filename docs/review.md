@@ -4,6 +4,7 @@ Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
 - [ ] Az Airbnb-korszak vége Budapesten. Mit jelent ez a tulajdonosnak, a lakónak és a városnak? — hellomagyar.hu (2026-12-22) <https://hellomagyar.hu/2026/12/22/airbnb-korszak-vege-budapesten/> `4bf92fa90212`
+- [ ] Változik a gyógyszertárak nyitvatartása az ünnepek alatt, így találhat ügyeletes patikát — atv.hu (2026-12-22) <https://www.atv.hu/belfold/20261222/ugyeletes-gyogyszertarak-karacsony/> `900514475819`
 - [ ] Debrecen is bekerült a stand-up comedy magyar központjainak 10-es toplistájába — hajdupress.hu (2026-12-21) <https://hajdupress.hu/cikk/debrecen-is-bekerult-a-stand-up-comedy-magyar-kozpontjainak-10-es-toplistajaba> `9b1ccb3ec76f`
 - [ ] Bezárná a Babóca Bölcsődét az önkormányzat, a képviselők rendkívüli ülést kezdeményeztek — Hírstart (2026-12-21) <https://www.hirstart.hu/hk/20261221_bezarna_a_baboca_bolcsodet_az_onkormanyzat_a_kepviselok_rendkivuli_ulest_kezdemenyeztek> `ea0c703109b4`
 - [ ] Ezeken a helyeken tilos tűzijátékozni Budapesten: akár 200 ezer forintos bírságot kockáztat, aki megszegi a szabályt — hovege.hu (2026-12-20) <https://hovege.hu/sporolj/2026/12/20/hol-lehet-tuzijatekozni-budapesten/> `493ddc631a10`

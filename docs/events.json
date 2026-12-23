@@ -1,23 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-22T19:20:09Z",
+ "updated": "2026-12-23T01:24:41Z",
  "items": [
-  {
-   "id": "fae290868287",
-   "title": "Karaokedd",
-   "venue": "Kék Ló",
-   "start": "2026-12-22T00:00+01:00",
-   "source": "sheet:Kék Ló"
-  },
-  {
-   "id": "c3eef68b3a78",
-   "title": "Phat Tuesdays- Open mic a Zsírban minden kedden",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-22T20:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge",
-   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
-  },
   {
    "id": "3e08735da8dd",
    "title": "Extravagant tropical carnival",

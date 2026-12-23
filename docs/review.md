@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Ingyen kérhetsz influenza és Covid elleni oltást Gödöllőn a két ünnep között — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/ingyen-kerhetsz-influenza-es-covid-elleni-oltast-godollon-a-ket-unnep-kozott/> `e640c25ab448`
 - [ ] Az Airbnb-korszak vége Budapesten. Mit jelent ez a tulajdonosnak, a lakónak és a városnak? — hellomagyar.hu (2026-12-22) <https://hellomagyar.hu/2026/12/22/airbnb-korszak-vege-budapesten/> `4bf92fa90212`
 - [ ] Változik a gyógyszertárak nyitvatartása az ünnepek alatt, így találhat ügyeletes patikát — atv.hu (2026-12-22) <https://www.atv.hu/belfold/20261222/ugyeletes-gyogyszertarak-karacsony/> `900514475819`
 - [ ] Debrecen is bekerült a stand-up comedy magyar központjainak 10-es toplistájába — hajdupress.hu (2026-12-21) <https://hajdupress.hu/cikk/debrecen-is-bekerult-a-stand-up-comedy-magyar-kozpontjainak-10-es-toplistajaba> `9b1ccb3ec76f`

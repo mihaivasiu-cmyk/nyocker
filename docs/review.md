@@ -3,7 +3,10 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Éjjel-nappal nyitva tart egy patika Dunaharasztin az ünnepek alatt is, sürgős esetben ezt a számot kell hívni — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/ejjel-nappal-nyitva-tart-egy-patika-dunaharasztin-az-unnepek-alatt-is-surgos-esetben-ezt-a-szamot-kell-hivni/> `aeb1acfe185f`
 - [ ] Ingyen kérhetsz influenza és Covid elleni oltást Gödöllőn a két ünnep között — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/ingyen-kerhetsz-influenza-es-covid-elleni-oltast-godollon-a-ket-unnep-kozott/> `e640c25ab448`
+- [ ] Január 1-jétől 132 környékbeli település közlekedését is a BKK szervezi, a fővárosi buszok Érdig vagy Dunakesziig is kijárhatnak — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/januar-1-jetol-132-kornyekbeli-telepules-kozlekedeset-is-a-bkk-szervezi-a-fovarosi-buszok-erdig-vagy-dunakesziig-is-kijarhatnak/> `d9043fea3999`
+- [ ] Hol lehet gyógyszert venni karácsonykor Józsefvárosban? — Hírstart (2026-12-23) <https://www.hirstart.hu/hk/20261223_hol_lehet_gyogyszert_venni_karacsonykor_jozsefvarosban> `1a898dfa1148`
 - [ ] Az Airbnb-korszak vége Budapesten. Mit jelent ez a tulajdonosnak, a lakónak és a városnak? — hellomagyar.hu (2026-12-22) <https://hellomagyar.hu/2026/12/22/airbnb-korszak-vege-budapesten/> `4bf92fa90212`
 - [ ] Változik a gyógyszertárak nyitvatartása az ünnepek alatt, így találhat ügyeletes patikát — atv.hu (2026-12-22) <https://www.atv.hu/belfold/20261222/ugyeletes-gyogyszertarak-karacsony/> `900514475819`
 - [ ] Debrecen is bekerült a stand-up comedy magyar központjainak 10-es toplistájába — hajdupress.hu (2026-12-21) <https://hajdupress.hu/cikk/debrecen-is-bekerult-a-stand-up-comedy-magyar-kozpontjainak-10-es-toplistajaba> `9b1ccb3ec76f`
@@ -60,14 +63,5 @@ Untouched stories disappear after 14 days.
 - [ ] Etikai eljárást indított a DK Varju László pártelnök ellen — kontroll.hu (2026-12-10) <https://kontroll.hu/cikk/belfold/2026/12/10/etikai-eljarast-inditott-a-dk-varju-laszlo-partelnoek-ellen> `1dc68c9f44e9`
 - [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — piacesprofit.hu (2026-12-10) <https://piacesprofit.hu/cikkek/gazdasag/leket-kapott-sullyedoben-lazar-janos-nagy-ingatlanbiznisze.html> `1607aa380646`
 - [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — Hírstart (2026-12-10) <https://www.hirstart.hu/hk/20261210_leket_kapott_sullyedoben_lazar_janos_nagy_ingatlanbiznisze&hk=1> `db2e7f815e24`
-- [ ] Ezért tesznek alufóliát a WiFi router tetejére: Mire jó ez az egész, és működik-e egyáltalán? — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125919-ezert-tesznek-alufoliat-a-wifi-router-tetejere-mire-jo-ez-az-egesz-es-mukodik-e-egyaltalan> `4bf5903b016f`
-- [ ] Nikitscher Tamás neve is felmerülhetett az Újpestnél, de több tényező közbeszólhat — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125841-nikitscher-tamas-neve-is-felmerulhetett-az-ujpestnel-de-tobb-tenyezo-kozbeszolhat> `51791aa59286`
-- [ ] Józsefváros polgármestere: a rendőrség azonosította a villamoson támadó férfit — novekedes.hu (2026-12-09) <https://novekedes.hu/hirek/jozsefvaros-polgarmestere-a-rendorseg-azonositotta-a-4-6-os-villamoson-tobbeket-megtamado-ferfit> `46560b453bc2`
-- [ ] Nem a félmeztelenül őrjöngő férfi volt az egyetlen eset – naponta 20 incidens történik a 4-6-os villamoson — Origo (2026-12-09) <https://www.origo.hu/belpol/2026/12/bkk-origo-felkereses-tamadas-nagykorut-4-es-6-os> `42e5522988bc`
-- [ ] Csütörtökön ülésezik a tartományi képviselőház — Hírstart (2026-12-09) <https://www.hirstart.hu/hk/20261209_csutortokon_ulesezik_a_tartomanyi_kepviselohaz> `7e154a27fdc9`
-- [ ] Mit remélt az Orbán-kormány a csádi missziótól? Nonszensznek nevezte Gyarmati István a döntést — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125863-mit-remelt-az-orban-kormany-a-csadi-missziotol-nonszensznek-nevezte-gyarmati-istvan-a-dontest> `c71523f36959`
-- [ ] Elfogatóparancsot adtak ki a 4–6-oson félmeztelenül randalírozó férfi ellen, szemtanúkat keres a rendőrség — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125724-elfogatoparancsot-adtak-ki-a-46-oson-felmeztelenul-randalirozo-ferfi-ellen-szemtanukat-keres-a-rendorseg> `12f8f90eda4c`
-- [ ] Az emberi intelligencia ára a nullához közelít, miközben az MI elszabadítja a deflációt — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125571-az-emberi-intelligencia-ara-a-nullahoz-kozelit-mikozben-az-mi-elszabaditja-a-deflaciot> `d981ee19ab02`
-- [ ] Változik az energiaszámlák kifizetéséhez nyújtott támogatás összege — hirnavigator.hu (2026-12-09) <https://hirnavigator.hu/hir/11125573-valtozik-az-energiaszamlak-kifizetesehez-nyujtott-tamogatas-osszege> `c91ebd04a2da`
 
 <!-- rejected:  -->

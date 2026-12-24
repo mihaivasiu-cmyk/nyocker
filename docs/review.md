@@ -3,6 +3,8 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Ingyenes szabadtéri bulival búcsúztatja az évet Dunakeszi, lézershow is lesz a Katonadombon — budapestkornyeke.hu (2026-12-24) <https://budapestkornyeke.hu/ingyenes-szabadteri-bulival-bucsuztatja-az-evet-dunakeszi-lezershow-is-lesz-a-katonadombon/> `1779c361326f`
+- [ ] Meghalt egy 47 éves nő a Bajcsy-Zsilinszky Kórház sürgősségi osztályán, miután hosszú várakozás után nem került sorra – megszólalt a miniszter — budapestkornyeke.hu (2026-12-24) <https://budapestkornyeke.hu/meghalt-egy-47-eves-no-a-bajcsy-zsilinszky-korhaz-surgossegi-osztalyan-miutan-hosszu-varakozas-utan-nem-kerult-sorra-megszolalt-a-miniszter/> `bc0b149c56be`
 - [ ] Éjjel-nappal nyitva tart egy patika Dunaharasztin az ünnepek alatt is, sürgős esetben ezt a számot kell hívni — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/ejjel-nappal-nyitva-tart-egy-patika-dunaharasztin-az-unnepek-alatt-is-surgos-esetben-ezt-a-szamot-kell-hivni/> `aeb1acfe185f`
 - [ ] Ingyen kérhetsz influenza és Covid elleni oltást Gödöllőn a két ünnep között — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/ingyen-kerhetsz-influenza-es-covid-elleni-oltast-godollon-a-ket-unnep-kozott/> `e640c25ab448`
 - [ ] Január 1-jétől 132 környékbeli település közlekedését is a BKK szervezi, a fővárosi buszok Érdig vagy Dunakesziig is kijárhatnak — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/januar-1-jetol-132-kornyekbeli-telepules-kozlekedeset-is-a-bkk-szervezi-a-fovarosi-buszok-erdig-vagy-dunakesziig-is-kijarhatnak/> `d9043fea3999`

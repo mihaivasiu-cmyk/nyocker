@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T01:29:04Z",
+ "updated": "2026-12-24T18:44:52Z",
  "items": [
   {
    "id": "97cb3fc0baad",
@@ -15,6 +15,14 @@
    "venue": "Kék Ló",
    "start": "2026-12-27T00:00+01:00",
    "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "41b8ea549ee2",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-27T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "07f69bf7eb8a",
@@ -71,6 +79,14 @@
    "link": "https://fb.me/2uRmjNunIFKB0wR"
   },
   {
+   "id": "2365a83f921f",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-03T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "8060d4fd47ef",
    "title": "Holl vivien buli",
    "venue": "Kék Ló",
@@ -91,6 +107,14 @@
    "start": "2027-01-09T00:00+01:00",
    "source": "sheet:Kék Ló",
    "link": "https://fb.me/e/4yIN8lp6V"
+  },
+  {
+   "id": "a9d9979fe438",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-10T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "9c84a30b9bde",
@@ -116,6 +140,14 @@
    "link": "https://facebook.com/events/s/orion-elefant-a-kek-loban/1528436455766362/"
   },
   {
+   "id": "eca68088c141",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-17T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "f8c693d898d2",
    "title": "Jam",
    "venue": "Kék Ló",
@@ -137,6 +169,14 @@
    "source": "sheet:Kék Ló"
   },
   {
+   "id": "fa65b90c860f",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-24T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "d8c664e46d00",
    "title": "Jam",
    "venue": "Kék Ló",
@@ -151,11 +191,27 @@
    "source": "sheet:Kék Ló"
   },
   {
+   "id": "943a0a5dd2dd",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-31T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "867a8b9e9724",
    "title": "Rebirth!",
    "venue": "Kék Ló",
    "start": "2027-02-06T00:00+01:00",
    "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "c1eee1088290",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-07T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "0d0a847a2a9b",
@@ -172,6 +228,14 @@
    "source": "sheet:Kék Ló"
   },
   {
+   "id": "30a978bbfd17",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-14T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "0722025cbd59",
    "title": "Gyp hop",
    "venue": "Kék Ló",
@@ -179,11 +243,83 @@
    "source": "sheet:Kék Ló"
   },
   {
+   "id": "8da22a046fbf",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-21T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "f4bea3f408c5",
    "title": "Kaius leppah",
    "venue": "Kék Ló",
    "start": "2027-02-26T00:00+01:00",
    "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "80afca92c1e4",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-28T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "02c97f0ded0c",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-07T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "8c1c650c2961",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-14T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "a8c48ef578bc",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-21T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "42da17996c73",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-28T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "3839755fd7c2",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-04T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "b40df93d4550",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-11T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "0a8204a3c902",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-18T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "1ef1d8d04c0a",

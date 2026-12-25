@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] „Golyónyomok, golyónyomok, ronda golyónyomok” – Golyó szórta falak Budapesten — We Love Budapest (2026-12-24) <https://welovebudapest.com/cikk/2026/12/25/golyonyomok-budapest-ostroma-1956-forradalom/> `acd79ef9b583`
 - [ ] Ingyenes szabadtéri bulival búcsúztatja az évet Dunakeszi, lézershow is lesz a Katonadombon — budapestkornyeke.hu (2026-12-24) <https://budapestkornyeke.hu/ingyenes-szabadteri-bulival-bucsuztatja-az-evet-dunakeszi-lezershow-is-lesz-a-katonadombon/> `1779c361326f`
 - [ ] Meghalt egy 47 éves nő a Bajcsy-Zsilinszky Kórház sürgősségi osztályán, miután hosszú várakozás után nem került sorra – megszólalt a miniszter — budapestkornyeke.hu (2026-12-24) <https://budapestkornyeke.hu/meghalt-egy-47-eves-no-a-bajcsy-zsilinszky-korhaz-surgossegi-osztalyan-miutan-hosszu-varakozas-utan-nem-kerult-sorra-megszolalt-a-miniszter/> `bc0b149c56be`
 - [ ] Ingyen kaphatsz esővízgyűjtő hordót Vecsésen, januárban csak öt napig lehet jelentkezni — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/ingyen-kaphatsz-esovizgyujto-hordot-vecsesen-januarban-csak-ot-napig-lehet-jelentkezni/> `baff10cd4251`

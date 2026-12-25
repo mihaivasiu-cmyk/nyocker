@@ -58,14 +58,5 @@ Untouched stories disappear after 14 days.
 - [ ] Most közölte a Lidl: rendkívüli nyitvatartást vezetnek be - mutatjuk áruházanként az új időpontokat — penzcentrum.hu (2026-12-13) <https://www.penzcentrum.hu/vasarlas/20261213/most-kozolte-a-lidl-rendkivuli-nyitvatartast-vezetnek-be-mutatjuk-aruhazankent-az-uj-idopontokat-1210705> `6452ff9c146c`
 - [ ] Már csak kincsvadászok járnak az Ecserire – megnéztük, mi van most Budapest legendás bolhapiacával — hirnavigator.hu (2026-12-12) <https://hirnavigator.hu/hir/11136089-mar-csak-kincsvadaszok-jarnak-az-ecserire-megneztuk-mi-van-most-budapest-legendas-bolhapiacaval> `a2208ca6f43e`
 - [ ] Vándorló mobilvécével hadakoznak a józsefvárosiak — Origo (2026-12-12) <https://www.origo.hu/itthon/2026/12/mobilvece-jozsefvaros-tiltakozas> `94e79da893a8`
-- [ ] Félbemaradt Pázmány Campus: így vághatják át a gordiuszi csomót — Infostart (2026-12-10) <https://infostart.hu/belfold/2026/12/10/felbemaradt-pazmany-campus-igy-vaghatjak-at-a-gordiuszi-csomot> `11f34fa53cfd`
-- [ ] Hatályon kívül helyezhetik a Pázmány Campus építési engedélyét — kontroll.hu (2026-12-10) <https://kontroll.hu/cikk/belfold/2026/12/10/hatalyon-kivuel-helyezhetik-a-pazmany-campus-epitesi-engedelyet> `632325a5d551`
-- [ ] Kiderült, hogy áll a Pázmány Campus építésének ügye a Lázár János minisztériuma ellen indított per után — hirnavigator.hu (2026-12-10) <https://hirnavigator.hu/hir/11128958-kiderult-hogy-all-a-pazmany-campus-epitesenek-ugye-a-lazar-janos-miniszteriuma-ellen-inditott-per-utan> `c29ac3660263`
-- [ ] Egy online rádió közösségi hálót sző – A Pók Büfében, a Lahmacun Radio bázisán jártunk — We Love Budapest (2026-12-10) <https://welovebudapest.com/cikk/2026/12/10/pok-bufe-lahmacun-radio-kavezo-kozossegi-ter-jozsefvaros/> `115d75833aff`
-- [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — Hírstart (2026-12-10) <https://www.hirstart.hu/hk/20261210_leket_kapott_sullyedoben_lazar_janos_nagy_ingatlanbiznisze> `881d5416036f`
-- [ ] Egyezség születhet a Pázmány Campus ügyében indult perben — Index (2026-12-10) <https://index.hu/belfold/2026/12/10/budapest-viii-kerulet-pazmany-peter-katolikus-egyetem-campus/> `f6a8c75653e6`
-- [ ] Etikai eljárást indított a DK Varju László pártelnök ellen — kontroll.hu (2026-12-10) <https://kontroll.hu/cikk/belfold/2026/12/10/etikai-eljarast-inditott-a-dk-varju-laszlo-partelnoek-ellen> `1dc68c9f44e9`
-- [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — piacesprofit.hu (2026-12-10) <https://piacesprofit.hu/cikkek/gazdasag/leket-kapott-sullyedoben-lazar-janos-nagy-ingatlanbiznisze.html> `1607aa380646`
-- [ ] Léket kapott, süllyedőben Lázár János nagy ingatlanbiznisze — Hírstart (2026-12-10) <https://www.hirstart.hu/hk/20261210_leket_kapott_sullyedoben_lazar_janos_nagy_ingatlanbiznisze&hk=1> `db2e7f815e24`
 
 <!-- rejected:  -->

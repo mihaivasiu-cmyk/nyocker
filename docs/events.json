@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T18:44:52Z",
+ "updated": "2026-12-25T18:43:32Z",
  "items": [
   {
    "id": "97cb3fc0baad",
@@ -87,6 +87,20 @@
    "spot": "kerge"
   },
   {
+   "id": "8a6a62cf4566",
+   "title": "Karaoke",
+   "venue": "Kék Ló",
+   "start": "2027-01-05T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "f6fa82906a1e",
+   "title": "Jam",
+   "venue": "Kék Ló",
+   "start": "2027-01-06T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
    "id": "8060d4fd47ef",
    "title": "Holl vivien buli",
    "venue": "Kék Ló",
@@ -115,6 +129,13 @@
    "start": "2027-01-10T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "a0d14a25ff3a",
+   "title": "Karaoke",
+   "venue": "Kék Ló",
+   "start": "2027-01-12T00:00+01:00",
+   "source": "sheet:Kék Ló"
   },
   {
    "id": "9c84a30b9bde",

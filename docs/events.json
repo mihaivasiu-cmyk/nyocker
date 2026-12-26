@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T18:43:32Z",
+ "updated": "2026-12-26T09:59:20Z",
  "items": [
   {
    "id": "97cb3fc0baad",
@@ -77,6 +77,15 @@
    "start": "2027-01-01T00:00+01:00",
    "source": "sheet:Kék Ló",
    "link": "https://fb.me/2uRmjNunIFKB0wR"
+  },
+  {
+   "id": "5aa54a37c2e6",
+   "title": "Alamatita",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-02T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "Alamatita Live in Zsir — Original Songs in Spanish Chilean singer-songwriter, composer, and poet Alamatita brings an intimate, cozy evening of original songs in Spanish to Zsir to ease into the…"
   },
   {
    "id": "2365a83f921f",

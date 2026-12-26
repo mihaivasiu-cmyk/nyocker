@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T09:59:20Z",
+ "updated": "2026-12-26T17:40:37Z",
  "items": [
   {
    "id": "97cb3fc0baad",
@@ -8,6 +8,15 @@
    "venue": "Kék Ló",
    "start": "2026-12-26T00:00+01:00",
    "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "ae4dbd6d7444",
+   "title": "Transylvanian wind",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-26T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "Saxaphone and drum Carpathian melodies"
   },
   {
    "id": "0fe9d6388e35",
@@ -21,6 +30,14 @@
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2026-12-27T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "6c48c5cc5319",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2026-12-28T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -96,6 +113,14 @@
    "spot": "kerge"
   },
   {
+   "id": "1331793106c4",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-04T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "8a6a62cf4566",
    "title": "Karaoke",
    "venue": "Kék Ló",
@@ -132,10 +157,26 @@
    "link": "https://fb.me/e/4yIN8lp6V"
   },
   {
+   "id": "062268b61022",
+   "title": "Gyp hop",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-09T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "a9d9979fe438",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2027-01-10T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "a9fbafb2682d",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-11T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -178,6 +219,14 @@
    "spot": "kerge"
   },
   {
+   "id": "6492afbed105",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-18T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "f8c693d898d2",
    "title": "Jam",
    "venue": "Kék Ló",
@@ -207,6 +256,14 @@
    "spot": "kerge"
   },
   {
+   "id": "c4a5243dd553",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-25T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "d8c664e46d00",
    "title": "Jam",
    "venue": "Kék Ló",
@@ -229,6 +286,14 @@
    "spot": "kerge"
   },
   {
+   "id": "748e0a568f18",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-01T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "867a8b9e9724",
    "title": "Rebirth!",
    "venue": "Kék Ló",
@@ -240,6 +305,14 @@
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2027-02-07T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "3dd6e8581deb",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-08T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -266,6 +339,14 @@
    "spot": "kerge"
   },
   {
+   "id": "a52f2ccfcffb",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-15T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "0722025cbd59",
    "title": "Gyp hop",
    "venue": "Kék Ló",
@@ -277,6 +358,14 @@
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2027-02-21T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "8d846c43dac2",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-22T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -296,10 +385,26 @@
    "spot": "kerge"
   },
   {
+   "id": "fb661e77196e",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-01T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "02c97f0ded0c",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2027-03-07T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "685e08cfeb43",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-08T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -312,10 +417,26 @@
    "spot": "kerge"
   },
   {
+   "id": "55a97d25ffc3",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-15T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "a8c48ef578bc",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2027-03-21T19:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "af085251183b",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-22T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -328,10 +449,26 @@
    "spot": "kerge"
   },
   {
+   "id": "4009d0566110",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-29T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "3839755fd7c2",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2027-04-04T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "9166a0c3e053",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-05T19:00+02:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },
@@ -344,10 +481,34 @@
    "spot": "kerge"
   },
   {
+   "id": "1415c243fc88",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-12T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
    "id": "0a8204a3c902",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2027-04-18T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "e962aca95abf",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-19T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "ebeec074f3b5",
+   "title": "Manuska Django Jam Club",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-25T19:00+02:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },

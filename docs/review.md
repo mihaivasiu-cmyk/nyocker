@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Mire jutnak milliók a folyamatosan pénzhiányra hivatkozó Józsefvárosban? — Magyar Nemzet (2026-12-25) <https://magyarnemzet.hu/belfold/2026/12/mire-jutnak-milliok-a-folyamatosan-penzhianyra-hivatkozo-jozsefvarosban> `d22bfaf792c1`
 - [ ] „Golyónyomok, golyónyomok, ronda golyónyomok” – Golyó szórta falak Budapesten — We Love Budapest (2026-12-24) <https://welovebudapest.com/cikk/2026/12/25/golyonyomok-budapest-ostroma-1956-forradalom/> `acd79ef9b583`
 - [ ] Ingyenes szabadtéri bulival búcsúztatja az évet Dunakeszi, lézershow is lesz a Katonadombon — budapestkornyeke.hu (2026-12-24) <https://budapestkornyeke.hu/ingyenes-szabadteri-bulival-bucsuztatja-az-evet-dunakeszi-lezershow-is-lesz-a-katonadombon/> `1779c361326f`
 - [ ] Meghalt egy 47 éves nő a Bajcsy-Zsilinszky Kórház sürgősségi osztályán, miután hosszú várakozás után nem került sorra – megszólalt a miniszter — budapestkornyeke.hu (2026-12-24) <https://budapestkornyeke.hu/meghalt-egy-47-eves-no-a-bajcsy-zsilinszky-korhaz-surgossegi-osztalyan-miutan-hosszu-varakozas-utan-nem-kerult-sorra-megszolalt-a-miniszter/> `bc0b149c56be`

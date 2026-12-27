@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-27T05:45:58Z",
+ "updated": "2026-12-27T19:47:27Z",
  "items": [
   {
    "id": "41b8ea549ee2",
@@ -493,6 +493,14 @@
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
    "start": "2027-04-25T19:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
+  },
+  {
+   "id": "9af626890af0",
+   "title": "Népzenetalálkozo",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-26T19:00+02:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
   },

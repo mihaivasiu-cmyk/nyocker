@@ -1,30 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-26T17:40:37Z",
+ "updated": "2026-12-27T05:45:58Z",
  "items": [
-  {
-   "id": "97cb3fc0baad",
-   "title": "Zenit-TQ",
-   "venue": "Kék Ló",
-   "start": "2026-12-26T00:00+01:00",
-   "source": "sheet:Kék Ló"
-  },
-  {
-   "id": "ae4dbd6d7444",
-   "title": "Transylvanian wind",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-26T19:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge",
-   "note": "Saxaphone and drum Carpathian melodies"
-  },
-  {
-   "id": "0fe9d6388e35",
-   "title": "Marg spanjai djznek",
-   "venue": "Kék Ló",
-   "start": "2026-12-27T00:00+01:00",
-   "source": "sheet:Kék Ló"
-  },
   {
    "id": "41b8ea549ee2",
    "title": "Manuska Django Jam Club",
@@ -275,6 +252,13 @@
    "title": "New wave jazz csutortok sali",
    "venue": "Kék Ló",
    "start": "2027-01-28T00:00+01:00",
+   "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "9b8b6e408cfa",
+   "title": "Zenit",
+   "venue": "Kék Ló",
+   "start": "2027-01-30T00:00+01:00",
    "source": "sheet:Kék Ló"
   },
   {

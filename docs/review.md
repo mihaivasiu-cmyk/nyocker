@@ -58,7 +58,5 @@ Untouched stories disappear after 14 days.
 - [ ] Váratlan hidegzuhany karácsony előtt: azonnal elküld 400 dolgozót a Spotify, és jövőre folytatódik a leépítés — hirnavigator.hu (2026-12-13) <https://hirnavigator.hu/hir/11141265-varatlan-hidegzuhany-karacsony-elott-azonnal-elkuld-400-dolgozot-a-spotify-es-jovore-folytatodik-a-leepites> `8bb89502b926`
 - [ ] A Ptk. szerinti működésre térhet át egy józsefvárosi társasház — tht.hu (2026-12-13) <https://www.tht.hu/hirek/a-ptk-szerinti-mukodesre-terhet-at-egy-jozsefvarosi-tarsashaz/3425> `caa05b71ac97`
 - [ ] Most közölte a Lidl: rendkívüli nyitvatartást vezetnek be - mutatjuk áruházanként az új időpontokat — penzcentrum.hu (2026-12-13) <https://www.penzcentrum.hu/vasarlas/20261213/most-kozolte-a-lidl-rendkivuli-nyitvatartast-vezetnek-be-mutatjuk-aruhazankent-az-uj-idopontokat-1210705> `6452ff9c146c`
-- [ ] Már csak kincsvadászok járnak az Ecserire – megnéztük, mi van most Budapest legendás bolhapiacával — hirnavigator.hu (2026-12-12) <https://hirnavigator.hu/hir/11136089-mar-csak-kincsvadaszok-jarnak-az-ecserire-megneztuk-mi-van-most-budapest-legendas-bolhapiacaval> `a2208ca6f43e`
-- [ ] Vándorló mobilvécével hadakoznak a józsefvárosiak — Origo (2026-12-12) <https://www.origo.hu/itthon/2026/12/mobilvece-jozsefvaros-tiltakozas> `94e79da893a8`
 
 <!-- rejected:  -->

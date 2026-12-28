@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T01:06:12Z",
+ "updated": "2026-12-28T22:28:32Z",
  "items": [
   {
    "id": "6c48c5cc5319",
@@ -97,6 +97,15 @@
    "source": "sheet:Kék Ló"
   },
   {
+   "id": "3161ed81f13d",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-05T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "f6fa82906a1e",
    "title": "Jam",
    "venue": "Kék Ló",
@@ -116,6 +125,14 @@
    "venue": "Kék Ló",
    "start": "2027-01-08T00:00+01:00",
    "source": "sheet:Kék Ló"
+  },
+  {
+   "id": "e24320c5915b",
+   "title": "Folkocsma",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-08T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge"
   },
   {
    "id": "1dc8e7d35637",
@@ -157,6 +174,15 @@
    "source": "sheet:Kék Ló"
   },
   {
+   "id": "5c73d8c2289e",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-12T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "9c84a30b9bde",
    "title": "Jam",
    "venue": "Kék Ló",
@@ -196,6 +222,15 @@
    "spot": "kerge"
   },
   {
+   "id": "086027e54618",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-19T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "f8c693d898d2",
    "title": "Jam",
    "venue": "Kék Ló",
@@ -231,6 +266,15 @@
    "start": "2027-01-25T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "46668126d8d8",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-01-26T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "d8c664e46d00",
@@ -270,6 +314,15 @@
    "spot": "kerge"
   },
   {
+   "id": "2aa18fa6a96f",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-02T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "867a8b9e9724",
    "title": "Rebirth!",
    "venue": "Kék Ló",
@@ -291,6 +344,15 @@
    "start": "2027-02-08T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "eac10579a886",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-09T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "0d0a847a2a9b",
@@ -323,6 +385,15 @@
    "spot": "kerge"
   },
   {
+   "id": "bbc358f5565a",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-16T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "0722025cbd59",
    "title": "Gyp hop",
    "venue": "Kék Ló",
@@ -344,6 +415,15 @@
    "start": "2027-02-22T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "a10569f4c3cf",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-02-23T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "f4bea3f408c5",
@@ -369,6 +449,15 @@
    "spot": "kerge"
   },
   {
+   "id": "f2350c361a44",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-02T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "02c97f0ded0c",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
@@ -383,6 +472,15 @@
    "start": "2027-03-08T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "0414f564c5e2",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-09T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "8c1c650c2961",
@@ -401,6 +499,15 @@
    "spot": "kerge"
   },
   {
+   "id": "4ee0031caf41",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-16T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "a8c48ef578bc",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
@@ -415,6 +522,15 @@
    "start": "2027-03-22T19:00+01:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "8a1f37ae272a",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-23T20:00+01:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "42da17996c73",
@@ -433,6 +549,15 @@
    "spot": "kerge"
   },
   {
+   "id": "31cdbff33746",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-03-30T20:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "3839755fd7c2",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
@@ -447,6 +572,15 @@
    "start": "2027-04-05T19:00+02:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "462ca8b91199",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-06T20:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "b40df93d4550",
@@ -465,6 +599,15 @@
    "spot": "kerge"
   },
   {
+   "id": "455a305be14f",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-13T20:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "0a8204a3c902",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
@@ -481,6 +624,15 @@
    "spot": "kerge"
   },
   {
+   "id": "f35253abbe3d",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-20T20:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
+  },
+  {
    "id": "ebeec074f3b5",
    "title": "Manuska Django Jam Club",
    "venue": "Kerge Kulturklub",
@@ -495,6 +647,15 @@
    "start": "2027-04-26T19:00+02:00",
    "source": "calendar:Kerge Kulturklub",
    "spot": "kerge"
+  },
+  {
+   "id": "ad75b9dfb1d3",
+   "title": "Phat Tuesdays- open mic a Zsírban minden kedden",
+   "venue": "Kerge Kulturklub",
+   "start": "2027-04-27T20:00+02:00",
+   "source": "calendar:Kerge Kulturklub",
+   "spot": "kerge",
+   "note": "🇬🇧👇 🇭🇺 OPEN MIC KEDD A ZSÍR - Fővárosi Kulipintyóban! 🎤🎸🎹🎼 Az open mic egy nagyon egyszerű műfaj: bejelentkezel és eljössz zenélni, vagy be sem jelentkezel, és jó eséllyel akkor is zenélsz. Aki…"
   },
   {
    "id": "1ef1d8d04c0a",

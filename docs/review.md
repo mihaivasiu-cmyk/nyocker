@@ -3,6 +3,8 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] A Mesebolt Bábszínház ügyétől az állami ingatlanvagyonig – Kovács Géza sorai — szinhaz.online (2026-12-28) <https://szinhaz.online/mesebolt-babszinhaz-allami-ingatlanvagyon-kovacs-geza/> `58575a93a4f2`
+- [ ] Már 62 éves A farm, ahol élünk copfos kislánya – Így fest ma a Laurát alakító Melissa Gilbert — hirnavigator.hu (2026-12-27) <https://hirnavigator.hu/hir/11189950-mar-62-eves-a-farm-ahol-elunk-copfos-kislanya-igy-fest-ma-a-laurat-alakito-melissa-gilbert> `da913ce1b145`
 - [ ] Mire jutnak milliók a folyamatosan pénzhiányra hivatkozó Józsefvárosban? — Magyar Nemzet (2026-12-25) <https://magyarnemzet.hu/belfold/2026/12/mire-jutnak-milliok-a-folyamatosan-penzhianyra-hivatkozo-jozsefvarosban> `d22bfaf792c1`
 - [ ] „Golyónyomok, golyónyomok, ronda golyónyomok” – Golyó szórta falak Budapesten — We Love Budapest (2026-12-24) <https://welovebudapest.com/cikk/2026/12/25/golyonyomok-budapest-ostroma-1956-forradalom/> `acd79ef9b583`
 - [ ] Ingyenes szabadtéri bulival búcsúztatja az évet Dunakeszi, lézershow is lesz a Katonadombon — budapestkornyeke.hu (2026-12-24) <https://budapestkornyeke.hu/ingyenes-szabadteri-bulival-bucsuztatja-az-evet-dunakeszi-lezershow-is-lesz-a-katonadombon/> `1779c361326f`

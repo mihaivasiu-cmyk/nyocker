@@ -55,8 +55,5 @@ Untouched stories disappear after 14 days.
 - [ ] Krasznahorkai Emma: Itt az ideje létrehozni a működő drogellenes stratégiát, mielőtt még nagy baj lesz — Index (2026-12-14) <https://index.hu/velemeny/2026/12/14/krasznahorkai-emma-kabitoszer-drogproblema-szocialis-valsag-jozsefvaros-piko-andras/> `d58f26fdc82f`
 - [ ] Fontos bejelentést tett a Lidl: megváltozik az üzletek nyitvatartása karácsony előtt — mindmegette.hu (2026-12-14) <https://www.mindmegette.hu/erdekessegek/lidl-unnepi-nyitvatartas-karacsony-2026> `e6980e7b6f45`
 - [ ] „Boldog karácsonyt?” – csoportos leépítés jöhet a józsefvárosi önkormányzati cégnél — Index (2026-12-14) <https://index.hu/belfold/2026/12/14/leepites-letszamleepites-jozsefvaros-viii-kerulet-piko-andras-tiltakozas-szocialis-dolgozok/> `1f9cc3ebe050`
-- [ ] Váratlan hidegzuhany karácsony előtt: azonnal elküld 400 dolgozót a Spotify, és jövőre folytatódik a leépítés — hirnavigator.hu (2026-12-13) <https://hirnavigator.hu/hir/11141265-varatlan-hidegzuhany-karacsony-elott-azonnal-elkuld-400-dolgozot-a-spotify-es-jovore-folytatodik-a-leepites> `8bb89502b926`
-- [ ] A Ptk. szerinti működésre térhet át egy józsefvárosi társasház — tht.hu (2026-12-13) <https://www.tht.hu/hirek/a-ptk-szerinti-mukodesre-terhet-at-egy-jozsefvarosi-tarsashaz/3425> `caa05b71ac97`
-- [ ] Most közölte a Lidl: rendkívüli nyitvatartást vezetnek be - mutatjuk áruházanként az új időpontokat — penzcentrum.hu (2026-12-13) <https://www.penzcentrum.hu/vasarlas/20261213/most-kozolte-a-lidl-rendkivuli-nyitvatartast-vezetnek-be-mutatjuk-aruhazankent-az-uj-idopontokat-1210705> `6452ff9c146c`
 
 <!-- rejected:  -->

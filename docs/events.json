@@ -1,22 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-28T22:28:32Z",
+ "updated": "2026-12-29T07:07:53Z",
  "items": [
-  {
-   "id": "6c48c5cc5319",
-   "title": "Népzenetalálkozo",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-28T19:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
-  },
-  {
-   "id": "07f69bf7eb8a",
-   "title": "Filmklub",
-   "venue": "Kék Ló",
-   "start": "2026-12-28T19:00+01:00",
-   "source": "sheet:Kék Ló"
-  },
   {
    "id": "0fb03a9e987e",
    "title": "Karaokedd",

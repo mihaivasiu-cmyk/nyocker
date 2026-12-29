@@ -5,6 +5,7 @@ Untouched stories disappear after 14 days.
 
 - [ ] A Mesebolt Bábszínház ügyétől az állami ingatlanvagyonig – Kovács Géza sorai — szinhaz.online (2026-12-28) <https://szinhaz.online/mesebolt-babszinhaz-allami-ingatlanvagyon-kovacs-geza/> `58575a93a4f2`
 - [ ] Már 62 éves A farm, ahol élünk copfos kislánya – Így fest ma a Laurát alakító Melissa Gilbert — hirnavigator.hu (2026-12-27) <https://hirnavigator.hu/hir/11189950-mar-62-eves-a-farm-ahol-elunk-copfos-kislanya-igy-fest-ma-a-laurat-alakito-melissa-gilbert> `da913ce1b145`
+- [ ] Rengeteg magyar számára indulhat milliós bírsággal a 2027-es év: erre a szabályra nagyon kevesen figyelnek oda — Hírstart (2026-12-26) <https://www.hirstart.hu/hk/20261226_akar_200_ezer_forintos_birsagot_is_kaphatnak_a_szabalytalanul_tuzijatekozok> `82e3b62a57f2`
 - [ ] Mire jutnak milliók a folyamatosan pénzhiányra hivatkozó Józsefvárosban? — Magyar Nemzet (2026-12-25) <https://magyarnemzet.hu/belfold/2026/12/mire-jutnak-milliok-a-folyamatosan-penzhianyra-hivatkozo-jozsefvarosban> `d22bfaf792c1`
 - [ ] „Golyónyomok, golyónyomok, ronda golyónyomok” – Golyó szórta falak Budapesten — We Love Budapest (2026-12-24) <https://welovebudapest.com/cikk/2026/12/25/golyonyomok-budapest-ostroma-1956-forradalom/> `acd79ef9b583`
 - [ ] Ingyenes szabadtéri bulival búcsúztatja az évet Dunakeszi, lézershow is lesz a Katonadombon — budapestkornyeke.hu (2026-12-24) <https://budapestkornyeke.hu/ingyenes-szabadteri-bulival-bucsuztatja-az-evet-dunakeszi-lezershow-is-lesz-a-katonadombon/> `1779c361326f`
@@ -54,8 +55,5 @@ Untouched stories disappear after 14 days.
 - [ ] Létszámleépítést kezd az önkormányzati cégeknél a VIII. kerület a forráshiány miatt — maikurir.hu (2026-12-15) <https://maikurir.hu/letszamleepitest-kezd-az-onkormanyzati-cegeknel-a-viii-kerulet-a-forrashiany-miatt/> `cd9fcd924d06`
 - [ ] A Józsefvárosi Önkormányzat több mint száz embert bocsát el 2027 elejéig — okoshir.hu (2026-12-15) <https://www.okoshir.hu/2026/12/15/a-jozsefvarosi-onkormanyzat-tobb-mint-szaz-embert-bocsat-el-2027-elejeig/> `f7f2ebea4261`
 - [ ] Visszaütött az Airbnb-szigorítás: az illegális szálláskiadás terjedésére figyelmeztet a szakma – közös fellépést sürget az MTÜ — Világgazdaság (2026-12-15) <https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/airbnb-tiltas-gazdasagi-hatasai-mtu-hatterbeszelgetes> `d24004c299fa`
-- [ ] Krasznahorkai Emma: Itt az ideje létrehozni a működő drogellenes stratégiát, mielőtt még nagy baj lesz — Index (2026-12-14) <https://index.hu/velemeny/2026/12/14/krasznahorkai-emma-kabitoszer-drogproblema-szocialis-valsag-jozsefvaros-piko-andras/> `d58f26fdc82f`
-- [ ] Fontos bejelentést tett a Lidl: megváltozik az üzletek nyitvatartása karácsony előtt — mindmegette.hu (2026-12-14) <https://www.mindmegette.hu/erdekessegek/lidl-unnepi-nyitvatartas-karacsony-2026> `e6980e7b6f45`
-- [ ] „Boldog karácsonyt?” – csoportos leépítés jöhet a józsefvárosi önkormányzati cégnél — Index (2026-12-14) <https://index.hu/belfold/2026/12/14/leepites-letszamleepites-jozsefvaros-viii-kerulet-piko-andras-tiltakozas-szocialis-dolgozok/> `1f9cc3ebe050`
 
 <!-- rejected:  -->

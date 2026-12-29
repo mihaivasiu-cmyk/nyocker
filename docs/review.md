@@ -4,6 +4,7 @@ Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
 - [ ] A Mesebolt Bábszínház ügyétől az állami ingatlanvagyonig – Kovács Géza sorai — szinhaz.online (2026-12-28) <https://szinhaz.online/mesebolt-babszinhaz-allami-ingatlanvagyon-kovacs-geza/> `58575a93a4f2`
+- [ ] Hetvenéves lett Ábrahám Edit, hová tűnt a Barátok közt legendás színésznője? — hirnavigator.hu (2026-12-27) <https://hirnavigator.hu/hir/11189642-hetveneves-lett-abraham-edit-hova-tunt-a-baratok-kozt-legendas-szinesznoje> `7e93f5cb12b0`
 - [ ] Már 62 éves A farm, ahol élünk copfos kislánya – Így fest ma a Laurát alakító Melissa Gilbert — hirnavigator.hu (2026-12-27) <https://hirnavigator.hu/hir/11189950-mar-62-eves-a-farm-ahol-elunk-copfos-kislanya-igy-fest-ma-a-laurat-alakito-melissa-gilbert> `da913ce1b145`
 - [ ] Rengeteg magyar számára indulhat milliós bírsággal a 2027-es év: erre a szabályra nagyon kevesen figyelnek oda — Hírstart (2026-12-26) <https://www.hirstart.hu/hk/20261226_akar_200_ezer_forintos_birsagot_is_kaphatnak_a_szabalytalanul_tuzijatekozok> `82e3b62a57f2`
 - [ ] Mire jutnak milliók a folyamatosan pénzhiányra hivatkozó Józsefvárosban? — Magyar Nemzet (2026-12-25) <https://magyarnemzet.hu/belfold/2026/12/mire-jutnak-milliok-a-folyamatosan-penzhianyra-hivatkozo-jozsefvarosban> `d22bfaf792c1`

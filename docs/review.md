@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Szécsi Pál tragikus sorsa: A bálvány, akinek üres maradt a lelke — hirnavigator.hu (2026-12-29) <https://hirnavigator.hu/hir/11195516-szecsi-pal-tragikus-sorsa-a-balvany-akinek-ures-maradt-a-lelke> `854467282452`
 - [ ] A Mesebolt Bábszínház ügyétől az állami ingatlanvagyonig – Kovács Géza sorai — szinhaz.online (2026-12-28) <https://szinhaz.online/mesebolt-babszinhaz-allami-ingatlanvagyon-kovacs-geza/> `58575a93a4f2`
 - [ ] Hetvenéves lett Ábrahám Edit, hová tűnt a Barátok közt legendás színésznője? — hirnavigator.hu (2026-12-27) <https://hirnavigator.hu/hir/11189642-hetveneves-lett-abraham-edit-hova-tunt-a-baratok-kozt-legendas-szinesznoje> `7e93f5cb12b0`
 - [ ] Már 62 éves A farm, ahol élünk copfos kislánya – Így fest ma a Laurát alakító Melissa Gilbert — hirnavigator.hu (2026-12-27) <https://hirnavigator.hu/hir/11189950-mar-62-eves-a-farm-ahol-elunk-copfos-kislanya-igy-fest-ma-a-laurat-alakito-melissa-gilbert> `da913ce1b145`

@@ -3,10 +3,12 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Több mint 1,6 millió kilométert tekertek a felhasználók a megújult MOL Bubival — Hírstart (2026-12-30) <https://www.hirstart.hu/hk/20261230_tobb_mint_16_millio_kilometert_tekertek_a_felhasznalok_a_megujult_mol_bubival> `690238d74487`
 - [ ] Szécsi Pál tragikus sorsa: A bálvány, akinek üres maradt a lelke — hirnavigator.hu (2026-12-29) <https://hirnavigator.hu/hir/11195516-szecsi-pal-tragikus-sorsa-a-balvany-akinek-ures-maradt-a-lelke> `854467282452`
 - [ ] A Mesebolt Bábszínház ügyétől az állami ingatlanvagyonig – Kovács Géza sorai — szinhaz.online (2026-12-28) <https://szinhaz.online/mesebolt-babszinhaz-allami-ingatlanvagyon-kovacs-geza/> `58575a93a4f2`
 - [ ] Hetvenéves lett Ábrahám Edit, hová tűnt a Barátok közt legendás színésznője? — hirnavigator.hu (2026-12-27) <https://hirnavigator.hu/hir/11189642-hetveneves-lett-abraham-edit-hova-tunt-a-baratok-kozt-legendas-szinesznoje> `7e93f5cb12b0`
 - [ ] Már 62 éves A farm, ahol élünk copfos kislánya – Így fest ma a Laurát alakító Melissa Gilbert — hirnavigator.hu (2026-12-27) <https://hirnavigator.hu/hir/11189950-mar-62-eves-a-farm-ahol-elunk-copfos-kislanya-igy-fest-ma-a-laurat-alakito-melissa-gilbert> `da913ce1b145`
+- [ ] A külföldi vevő visszavonul, a hazatérő magyar megérkezik: Két áramlat rendezi át a magyar prémium ingatlanpiacot — hellomagyar.hu (2026-12-27) <https://hellomagyar.hu/2026/12/27/kulfoldi-vevo-hazatero-magyar-ingatlan/> `1bb30cb47a31`
 - [ ] Rengeteg magyar számára indulhat milliós bírsággal a 2027-es év: erre a szabályra nagyon kevesen figyelnek oda — Hírstart (2026-12-26) <https://www.hirstart.hu/hk/20261226_akar_200_ezer_forintos_birsagot_is_kaphatnak_a_szabalytalanul_tuzijatekozok> `82e3b62a57f2`
 - [ ] Mire jutnak milliók a folyamatosan pénzhiányra hivatkozó Józsefvárosban? — Magyar Nemzet (2026-12-25) <https://magyarnemzet.hu/belfold/2026/12/mire-jutnak-milliok-a-folyamatosan-penzhianyra-hivatkozo-jozsefvarosban> `d22bfaf792c1`
 - [ ] „Golyónyomok, golyónyomok, ronda golyónyomok” – Golyó szórta falak Budapesten — We Love Budapest (2026-12-24) <https://welovebudapest.com/cikk/2026/12/25/golyonyomok-budapest-ostroma-1956-forradalom/> `acd79ef9b583`
@@ -17,6 +19,8 @@ Untouched stories disappear after 14 days.
 - [ ] Ingyen kérhetsz influenza és Covid elleni oltást Gödöllőn a két ünnep között — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/ingyen-kerhetsz-influenza-es-covid-elleni-oltast-godollon-a-ket-unnep-kozott/> `e640c25ab448`
 - [ ] Január 1-jétől 132 környékbeli település közlekedését is a BKK szervezi, a fővárosi buszok Érdig vagy Dunakesziig is kijárhatnak — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/januar-1-jetol-132-kornyekbeli-telepules-kozlekedeset-is-a-bkk-szervezi-a-fovarosi-buszok-erdig-vagy-dunakesziig-is-kijarhatnak/> `d9043fea3999`
 - [ ] Hol lehet gyógyszert venni karácsonykor Józsefvárosban? — Hírstart (2026-12-23) <https://www.hirstart.hu/hk/20261223_hol_lehet_gyogyszert_venni_karacsonykor_jozsefvarosban> `1a898dfa1148`
+- [ ] Négy és fél év után újra vonat jár Dunaharasztin és Délegyházán, az első napokban ingyen lehet utazni — budapestkornyeke.hu (2026-12-23) <https://budapestkornyeke.hu/negy-es-fel-ev-utan-ujra-vonat-jar-dunaharasztin-es-delegyhazan-az-elso-napokban-ingyen-lehet-utazni/> `0b2bdc4c73d2`
+- [ ] December 23-án történt — kultura.hu (2026-12-22) <https://kultura.hu/december-23-an-tortent-2/> `b4311b512ef5`
 - [ ] Az Airbnb-korszak vége Budapesten. Mit jelent ez a tulajdonosnak, a lakónak és a városnak? — hellomagyar.hu (2026-12-22) <https://hellomagyar.hu/2026/12/22/airbnb-korszak-vege-budapesten/> `4bf92fa90212`
 - [ ] Változik a gyógyszertárak nyitvatartása az ünnepek alatt, így találhat ügyeletes patikát — atv.hu (2026-12-22) <https://www.atv.hu/belfold/20261222/ugyeletes-gyogyszertarak-karacsony/> `900514475819`
 - [ ] Debrecen is bekerült a stand-up comedy magyar központjainak 10-es toplistájába — hajdupress.hu (2026-12-21) <https://hajdupress.hu/cikk/debrecen-is-bekerult-a-stand-up-comedy-magyar-kozpontjainak-10-es-toplistajaba> `9b1ccb3ec76f`

@@ -1,7 +1,21 @@
 {
  "version": 1,
- "updated": "2026-12-27T13:17:12Z",
+ "updated": "2026-12-30T20:22:16Z",
  "items": [
+  {
+   "id": "84cc76cc297f",
+   "title": "Több mint 1,6 millió kilométert tekertek idén a MOL Bubi kerékpárokkal",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/tobb-mint-16-millio-kilometert-tekertek-iden-a-mol-bubi-kerekparokkal/",
+   "date": "2026-12-30T06:00:00Z"
+  },
+  {
+   "id": "9dec05cfe1e8",
+   "title": "Mit sem számít százötven év",
+   "source": "Józsefváros Újság",
+   "url": "https://jozsefvarosujsag.hu/mit-sem-szamit-szazotven-ev/",
+   "date": "2026-12-30T02:30:00Z"
+  },
   {
    "id": "284c87dc446a",
    "title": "Józsefváros nagy részén idén is tilos a tűzijátékozás",
@@ -410,20 +424,6 @@
    "source": "Józsefváros Újság",
    "url": "https://jozsefvarosujsag.hu/jozsefvarose-a-fodij/",
    "date": "2026-11-30T09:20:00Z"
-  },
-  {
-   "id": "a5b8ea8adf2a",
-   "title": "The Winning Ideas for the 2026 Józsefváros Participatory Budgeting Have Been Announced!",
-   "source": "Józsefváros",
-   "url": "https://jozsefvaros.hu/english/news-in-the-district/2026/11/the-winning-ideas-for-the-2026-jozsefvaros-participatory-budgeting-have-been-announced/",
-   "date": "2026-11-30T09:03:47Z"
-  },
-  {
-   "id": "0a824ef94b17",
-   "title": "A rövid távú szálláshelyek új szabályozása",
-   "source": "Józsefváros Újság",
-   "url": "https://jozsefvarosujsag.hu/a-rovid-tavu-szallashelyek-uj-szabalyozasa/",
-   "date": "2026-11-30T06:28:00Z"
   }
  ]
 }

@@ -1,23 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-29T23:38:41Z",
+ "updated": "2026-12-30T23:38:26Z",
  "items": [
-  {
-   "id": "1e2846c7db99",
-   "title": "Samba de Peste",
-   "venue": "Kerge Kulturklub",
-   "start": "2026-12-30T00:00+01:00",
-   "source": "calendar:Kerge Kulturklub",
-   "spot": "kerge"
-  },
-  {
-   "id": "644367f26ae3",
-   "title": "Misznyik koncert",
-   "venue": "Kék Ló",
-   "start": "2026-12-30T00:00+01:00",
-   "source": "sheet:Kék Ló",
-   "link": "https://www.facebook.com/share/1FRpnywuoZ/?mibextid=wwXIfr"
-  },
   {
    "id": "10b45c44e941",
    "title": "Kanada kaosz szilveszter",

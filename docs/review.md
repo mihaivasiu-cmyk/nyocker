@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Több ezren emlékeznek a Zalaszentbalázson meggyilkolt 9 éves roma származú kislányra a Parlament előtt: országszerte gyertyagyújtást tartanak — budapestkornyeke.hu (2027-01-01) <https://budapestkornyeke.hu/tobb-ezren-emlekeznek-a-zalaszentbalazson-meggyilkolt-9-eves-roma-szarmazu-kislanyra-a-parlament-elott-orszagszerte-gyertyagyujtast-tartanak/> `5482e2430234`
 - [ ] MOL Bubi Budapesten: 1,6 millió kilométer, e-Bubik és több mint 850 bringapont — budappest.hu (2027-01-01) <https://budappest.hu/mol-bubi-budapesten-16-millio-kilometer-e-bubik-es-tobb-mint-850-bringapont/> `5ec3fef066b0`
 - [ ] Négy Hősök tere, kilenc Kossuth utca – Miért ismétlődnek az utcanevek Budapesten? — We Love Budapest (2026-12-31) <https://welovebudapest.com/cikk/2027/01/01/budapesti-utcanevek-tortenete/> `b53b995ae462`
 - [ ] Több mint 1,6 millió kilométert tekertek a felhasználók a megújult MOL Bubival — Hírstart (2026-12-30) <https://www.hirstart.hu/hk/20261230_tobb_mint_16_millio_kilometert_tekertek_a_felhasznalok_a_megujult_mol_bubival> `690238d74487`

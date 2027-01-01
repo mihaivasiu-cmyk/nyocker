@@ -3,6 +3,7 @@
 Change `[ ]` to `[x]` to publish a story, or to `[n]` to drop it.
 Untouched stories disappear after 14 days.
 
+- [ ] Négy Hősök tere, kilenc Kossuth utca – Miért ismétlődnek az utcanevek Budapesten? — We Love Budapest (2026-12-31) <https://welovebudapest.com/cikk/2027/01/01/budapesti-utcanevek-tortenete/> `b53b995ae462`
 - [ ] Több mint 1,6 millió kilométert tekertek a felhasználók a megújult MOL Bubival — Hírstart (2026-12-30) <https://www.hirstart.hu/hk/20261230_tobb_mint_16_millio_kilometert_tekertek_a_felhasznalok_a_megujult_mol_bubival> `690238d74487`
 - [ ] Szécsi Pál tragikus sorsa: A bálvány, akinek üres maradt a lelke — hirnavigator.hu (2026-12-29) <https://hirnavigator.hu/hir/11195516-szecsi-pal-tragikus-sorsa-a-balvany-akinek-ures-maradt-a-lelke> `854467282452`
 - [ ] Szilveszter Budapesten 2026: programok, közlekedés, parkolás és minden, amit érdemes tudni — budappest.hu (2026-12-29) <https://budappest.hu/szilveszter-budapesten-2026-programok-kozlekedes-parkolas-es-minden-amit-erdemes-tudni/> `017d7b8c326a`
@@ -34,8 +35,5 @@ Untouched stories disappear after 14 days.
 - [ ] Pikó András a józsefvárosi spórolás okát és módját magyarázza: magukon kezdték, másokon folytatják — hirnavigator.hu (2026-12-18) <https://hirnavigator.hu/hir/11161521-piko-andras-a-jozsefvarosi-sporolas-okat-es-modjat-magyarazza-magukon-kezdtek-masokon-folytatjak> `511da2960d93`
 - [ ] A Fidesz és a DK is nekiment Karácsonynak a 20 milliárdos spórolásról szóló intézkedések miatt a Fővárosi Közgyűlésben — Hírstart (2026-12-18) <https://www.hirstart.hu/hk/20261218_budapest_aranykora_emberek_kirugasaval_kezdodott_es_dijemelesekkel_folytatodik_heves_vita_volt_a_20_milliardos_sporolasrol_a_fovarosi_kozgyulesb> `4d91c0452844`
 - [ ] Kiderült, milyen utód váltja a budai oldal egyik legidősebb, bontás alatt álló házát — 444 (2026-12-18) <https://444.hu/category/budapest> `953b688ac211`
-- [ ] Kilenc embert vittek kórházba szén-monoxid-mérgezés miatt Józsefvárosból — Hírstart (2026-12-17) <https://www.hirstart.hu/hk/20261217_kilenc_embert_vittek_korhazba_szen-monoxid-mergezes_miatt_jozsefvarosbol> `88dff2b5d231`
-- [ ] A vasúthálózat közel 44 százalékán van sebességkorlátozás – jövőre 80 milliárd forint jut pálya- és állomásfelújításra — magyarepitok.hu (2026-12-17) <https://magyarepitok.hu/kotott-palya/2026/12/a-vasuthalozat-kozel-44-szazalekan-van-sebessegkorlatozas-jovore-80-milliard-forint-jut-palya-es-allomasfelujitasra> `be25f35b33b6`
-- [ ] Intézménybezárás is jöhet a józsefvárosi önkormányzatnál, miközben novemberben még új dolgozókat vettek fel — Portfolio (2026-12-17) <https://www.portfolio.hu/gazdasag/20261217/intezmenybezaras-is-johet-a-jozsefvarosi-onkormanyzatnal-mikozben-novemberben-meg-uj-dolgozokat-vettek-fel-884304> `39b068234077`
 
 <!-- rejected:  -->
